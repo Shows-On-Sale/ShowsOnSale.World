@@ -52,6 +52,13 @@ dotnet_analyzer_diagnostic.category-StyleCop.CSharp.NamingRules.severity = none
 dotnet_analyzer_diagnostic.category-StyleCop.CSharp.ReadabilityRules.severity = none
 dotnet_analyzer_diagnostic.category-StyleCop.CSharp.SpecialRules.severity = none
 dotnet_diagnostic.SA0001.severity = none
+# Picked rules from the categories that are off.
+# SA1302 interface I prefix, SA1400 access modifier, SA1132 one field per declaration, SA1125 T? not Nullable<T>, SA1134 attribute on its own line.
+dotnet_diagnostic.SA1302.severity = warning
+dotnet_diagnostic.SA1400.severity = warning
+dotnet_diagnostic.SA1132.severity = warning
+dotnet_diagnostic.SA1125.severity = warning
+dotnet_diagnostic.SA1134.severity = warning
 # One type per file. Warning until the repo is clean, then error.
 dotnet_diagnostic.SA1402.severity = warning
 dotnet_diagnostic.SA1649.severity = warning
