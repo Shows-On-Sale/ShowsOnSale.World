@@ -50,7 +50,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["fr"] = "Îles Vierges britanniques",
                 ["ja"] = "イギリス領ヴァージン諸島",
                 ["it"] = "Isole Vergini Britanniche",
-                ["zh-CN"] = "圣文森特和格林纳丁斯",
+                ["zh-CN"] = "英属维尔京群岛",
                 ["tr"] = "Britanya Virjin Adalari",
                 ["ru"] = "Виргинские острова (Британские)",
                 ["uk"] = "Віргінські острови (Британські)",
