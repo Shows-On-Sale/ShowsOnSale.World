@@ -1,8 +1,7 @@
-﻿namespace ShowsOnSale.World.Tests;
+namespace ShowsOnSale.World.Tests;
 
 public class WorldDataMethodsTests
 {
-    
     [Theory]
     [InlineData("US", "New York")]
     [InlineData("us", "new york")]
@@ -11,12 +10,12 @@ public class WorldDataMethodsTests
     public void GetStateByName_ReturnsMatchingState_WhenValidCountryCodeAndStateNameProvided(string countryCode, string stateName)
     {
         var result = WorldData.GetStateByName(countryCode, stateName);
-        
+
         Assert.NotNull(result);
         Assert.Equal("New York", result.Name);
         Assert.Equal("NY", result.StateCode);
     }
-    
+
     [Theory]
     [InlineData("US", "")]
     [InlineData("US", null)]
@@ -26,19 +25,19 @@ public class WorldDataMethodsTests
     public void GetStateByName_ReturnsNull_WhenCountryCodeOrStateNameIsNullOrWhitespace(string countryCode, string stateName)
     {
         var result = WorldData.GetStateByName(countryCode, stateName);
-        
+
         Assert.Null(result);
     }
 
     [Theory]
     [InlineData("US", "Not a state")]
-    [InlineData("XX", "New York")] 
+    [InlineData("XX", "New York")]
     public void GetStateByName_ReturnsNull_WhenStateOrCountryCodeIsInvalid(string countryCode, string stateName)
     {
         var result = WorldData.GetStateByName(countryCode, stateName);
         Assert.Null(result);
     }
-    
+
     [Theory]
     [InlineData("US", "NY")]
     [InlineData("us", "ny")]
@@ -47,12 +46,12 @@ public class WorldDataMethodsTests
     public void GetStateByCode_ReturnsMatchingState_WhenValidCountryCodeAndStateNameProvided(string countryCode, string stateCode)
     {
         var result = WorldData.GetStateByCode(countryCode, stateCode);
-        
+
         Assert.NotNull(result);
         Assert.Equal("New York", result.Name);
         Assert.Equal("NY", result.StateCode);
     }
-    
+
     [Theory]
     [InlineData("US", "")]
     [InlineData("US", null)]
@@ -62,13 +61,13 @@ public class WorldDataMethodsTests
     public void GetStateByCode_ReturnsNull_WhenCountryCodeOrStateNameIsNullOrWhitespace(string countryCode, string stateCode)
     {
         var result = WorldData.GetStateByCode(countryCode, stateCode);
-        
+
         Assert.Null(result);
     }
-    
+
     [Theory]
-    [InlineData("US", "XX")] 
-    [InlineData("XX", "NY")] 
+    [InlineData("US", "XX")]
+    [InlineData("XX", "NY")]
     public void GetStateByCode_ReturnsNull_WhenStateOrCountryCodeIsInvalid(string countryCode, string stateCode)
     {
         var result = WorldData.GetStateByCode(countryCode, stateCode);

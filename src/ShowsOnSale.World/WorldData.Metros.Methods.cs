@@ -10,7 +10,9 @@ public partial class WorldData
     public static Models.MetroArea? GetMetroAreaById(string id)
     {
         if (string.IsNullOrWhiteSpace(id))
+        {
             return null;
+        }
 
         id = id.Trim();
 
@@ -28,7 +30,9 @@ public partial class WorldData
     public static IEnumerable<Models.MetroArea> GetMetroAreasByCountry(string countryCode)
     {
         if (string.IsNullOrWhiteSpace(countryCode))
+        {
             return Enumerable.Empty<Models.MetroArea>();
+        }
 
         // Normalize ISO3 -> ISO2 so callers can pass either form.
         var country = GetCountryByCode(countryCode);
@@ -62,7 +66,9 @@ public partial class WorldData
     public static Models.State? ResolveState(Models.MetroMember member)
     {
         if (member?.StateId is null)
+        {
             return null;
+        }
 
         // States are scoped to the member's country first (cheap, unambiguous); fall back to a
         // global search if the country can't be resolved.
@@ -81,7 +87,9 @@ public partial class WorldData
     public static Models.City? ResolveCity(Models.MetroMember member)
     {
         if (member is null || member.Type != Models.MetroMemberType.City || member.CityId is null)
+        {
             return null;
+        }
 
         var state = ResolveState(member);
         return state?.Cities.FirstOrDefault(c => c.Id == member.CityId.Value);
@@ -96,7 +104,9 @@ public partial class WorldData
     public static IReadOnlyList<Models.City> GetMetroCities(Models.MetroArea metro)
     {
         if (metro is null)
+        {
             return System.Array.Empty<Models.City>();
+        }
 
         return metro.Members
             .Where(m => m.Type == Models.MetroMemberType.City)
@@ -113,7 +123,9 @@ public partial class WorldData
     public static IReadOnlyList<Models.Country> GetMetroCountries(Models.MetroArea metro)
     {
         if (metro is null)
+        {
             return System.Array.Empty<Models.Country>();
+        }
 
         return metro.Countries
             .Select(GetCountryByCode)
@@ -137,7 +149,9 @@ public partial class WorldData
     public static Models.Timezone? GetMetroTimezone(Models.MetroArea metro)
     {
         if (string.IsNullOrEmpty(metro?.TimeZoneId))
+        {
             return null;
+        }
 
         // The resolved IANA zone belongs to one of the metro's countries; fall back to the global
         // set so a metro whose primary country list is incomplete still resolves.
@@ -159,11 +173,15 @@ public partial class WorldData
     public static IEnumerable<Models.Timezone> GetMetroTimezones(Models.MetroArea metro)
     {
         if (metro is null)
+        {
             return Enumerable.Empty<Models.Timezone>();
+        }
 
         var resolved = GetMetroTimezone(metro);
         if (resolved is not null)
+        {
             return new[] { resolved };
+        }
 
         return GetMetroCountries(metro)
             .SelectMany(c => c.Timezones)

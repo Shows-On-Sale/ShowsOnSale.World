@@ -10,7 +10,9 @@ public partial class WorldData
     public static Models.CombinedStatisticalArea? GetCombinedStatisticalAreaById(string id)
     {
         if (string.IsNullOrWhiteSpace(id))
+        {
             return null;
+        }
 
         id = id.Trim();
 
@@ -26,7 +28,9 @@ public partial class WorldData
     public static Models.CombinedStatisticalArea? GetCsaForMetro(string metroId)
     {
         if (string.IsNullOrWhiteSpace(metroId))
+        {
             return null;
+        }
 
         metroId = metroId.Trim();
 
@@ -43,7 +47,9 @@ public partial class WorldData
     public static IReadOnlyList<Models.MetroArea> GetCsaMetros(Models.CombinedStatisticalArea csa)
     {
         if (csa is null)
+        {
             return System.Array.Empty<Models.MetroArea>();
+        }
 
         return csa.MetroIds
             .Select(GetMetroAreaById)
