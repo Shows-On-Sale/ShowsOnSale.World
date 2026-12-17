@@ -72,3 +72,24 @@ dotnet_diagnostic.SA1633.severity = none
 # Generated code is not ours to fix.
 [**/{Migrations,obj}/**.cs]
 generated_code = true
+
+# ---- Repo overrides (this repo only) ----
+# Shared base above is the master copy (edth dotnet-guide). Put repo-only rules here.
+
+# SOS-3814: the format sweep left these StyleCop rules clean, so they are errors.
+[*.cs]
+dotnet_analyzer_diagnostic.category-StyleCop.CSharp.LayoutRules.severity = error
+dotnet_analyzer_diagnostic.category-StyleCop.CSharp.OrderingRules.severity = error
+dotnet_analyzer_diagnostic.category-StyleCop.CSharp.SpacingRules.severity = error
+dotnet_diagnostic.SA1302.severity = error
+dotnet_diagnostic.SA1400.severity = error
+dotnet_diagnostic.SA1132.severity = error
+dotnet_diagnostic.SA1125.severity = error
+dotnet_diagnostic.SA1134.severity = error
+dotnet_diagnostic.SA1402.severity = error
+dotnet_diagnostic.SA1649.severity = error
+
+# Written by scripts/generate-world.ps1 and rewritten by the daily
+# update-world-data job: keep analyzers and dotnet format off them.
+[src/ShowsOnSale.World/{Data/Countries/**.cs,WorldData.cs}]
+generated_code = true

@@ -1,0 +1,4 @@
+# Formatting-only commits. Use with: git config blame.ignoreRevsFile .git-blame-ignore-revs
+
+# SOS-3814 dotnet format sweep
+dffad980d1b26c1a6218435919a335152221bfa4

@@ -36,10 +36,10 @@ public class MetroAreaTests
     }
 
     [Theory]
-    [InlineData("us-nyc", new[] { 35, 33 })]          // New York, New Jersey
-    [InlineData("us-chi", new[] { 16, 17, 56 })]      // Illinois, Indiana, Wisconsin
-    [InlineData("nl-randstad", new[] { 8, 10, 11 })]  // North Holland, South Holland, Utrecht
-    [InlineData("mx-cdmx", new[] { 7, 11 })]          // Ciudad de México, Estado de México
+    [InlineData("us-nyc", new[] { 35, 33 })] // New York, New Jersey
+    [InlineData("us-chi", new[] { 16, 17, 56 })] // Illinois, Indiana, Wisconsin
+    [InlineData("nl-randstad", new[] { 8, 10, 11 })] // North Holland, South Holland, Utrecht
+    [InlineData("mx-cdmx", new[] { 7, 11 })] // Ciudad de México, Estado de México
     public void Metro_SpansExpectedCityStates(string id, int[] expectedStateIds)
     {
         var metro = WorldData.GetMetroAreaById(id)!;
@@ -104,6 +104,7 @@ public class MetroAreaTests
 
         Assert.Contains(london.Members, m => m.Type == MetroMemberType.City);
         Assert.Contains(london.Members, m => m.Type == MetroMemberType.County);
+
         // County members carry no city id.
         Assert.All(
             london.Members.Where(m => m.Type == MetroMemberType.County),
@@ -189,10 +190,14 @@ public class MetroAreaTests
             foreach (var member in metro.Members)
             {
                 if (member.Type != MetroMemberType.City || member.StateId is null || member.CityId is null)
+                {
                     continue;
+                }
 
                 if (WorldData.ResolveCity(member) is null)
+                {
                     unresolved.Add($"{metro.Id}: {member.Name} (state {member.StateId}, city {member.CityId})");
+                }
             }
         }
 
@@ -280,6 +285,7 @@ public class MetroAreaTests
         var timezones = WorldData.GetMetroTimezones(basel).ToList();
 
         Assert.NotEmpty(timezones);
+
         // Distinct by zone name.
         Assert.Equal(
             timezones.Select(t => t.ZoneName).Distinct().Count(),
@@ -291,7 +297,7 @@ public class MetroAreaTests
     [InlineData("us-la", "America/Los_Angeles")]
     [InlineData("us-chi", "America/Chicago")]
     [InlineData("us-den", "America/Denver")]
-    [InlineData("us-phx", "America/Phoenix")]   // Arizona: no DST, distinct zone
+    [InlineData("us-phx", "America/Phoenix")] // Arizona: no DST, distinct zone
     [InlineData("us-sea", "America/Los_Angeles")]
     [InlineData("fr-paris", "Europe/Paris")]
     [InlineData("jp-tokyo", "Asia/Tokyo")]
@@ -387,10 +393,18 @@ public class MetroAreaTests
         var bad = new List<string>();
 
         foreach (var metro in WorldData.MetroAreas)
+        {
             foreach (var member in metro.Members)
+            {
                 if (member.Type == MetroMemberType.City && member.CountryIso2 == "US")
+                {
                     if (member.StateId is null || WorldData.ResolveState(member) is null)
+                    {
                         bad.Add($"{metro.Id}: {member.Name}");
+                    }
+                }
+            }
+        }
 
         Assert.True(bad.Count == 0, "US city members with unresolvable state: " + string.Join("; ", bad));
     }
