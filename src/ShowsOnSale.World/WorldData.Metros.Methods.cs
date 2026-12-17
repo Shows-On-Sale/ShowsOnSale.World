@@ -1,6 +1,6 @@
 namespace ShowsOnSale.World;
 
-public partial class WorldData
+public static partial class WorldData
 {
     /// <summary>
     /// Gets a metro area by its stable id slug (e.g. "us-nyc").

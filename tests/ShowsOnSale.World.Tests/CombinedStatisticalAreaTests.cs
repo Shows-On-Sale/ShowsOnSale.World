@@ -6,15 +6,15 @@ namespace ShowsOnSale.World.Tests;
 
 public class CombinedStatisticalAreaTests
 {
+    // The New York CSA's slug is derived from its full OMB title.
+    private const string NyCsaId = "csa-new-york-newark-ny-nj-ct-pa";
+
     [Fact]
     public void CombinedStatisticalAreas_ReturnsNonEmptyList()
     {
         Assert.NotNull(WorldData.CombinedStatisticalAreas);
         Assert.NotEmpty(WorldData.CombinedStatisticalAreas);
     }
-
-    // The New York CSA's slug is derived from its full OMB title.
-    private const string NyCsaId = "csa-new-york-newark-ny-nj-ct-pa";
 
     [Fact]
     public void GetCsaById_ReturnsCsa()
@@ -35,6 +35,7 @@ public class CombinedStatisticalAreaTests
         Assert.True(csa.MetroIds.Count >= 5);
         Assert.Contains("us-nyc", csa.MetroIds);
         var metros = WorldData.GetCsaMetros(csa);
+
         // Ordered by population descending — NYC is the largest.
         Assert.Equal("us-nyc", metros[0].Id);
     }
@@ -59,6 +60,7 @@ public class CombinedStatisticalAreaTests
     {
         Assert.True(WorldData.MetroAreas.Count(m => m.Type == MetroAreaType.Msa) >= 380);
         Assert.True(WorldData.CombinedStatisticalAreas.Count >= 150);
+
         // A representative imported MSA exists and resolved its principal cities.
         var sanJose = WorldData.GetMetroAreaById("san-jose-sunnyvale-santa-clara-ca");
         Assert.NotNull(sanJose);

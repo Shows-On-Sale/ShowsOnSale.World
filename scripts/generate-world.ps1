@@ -177,6 +177,8 @@ If you need to modify the world data:
 // DO NOT modify this file manually as it will be overwritten when the script is run again.
 // To update the data, modify the source data in countries-states-cities-database and run the script.
 
+#nullable enable
+
 using System.Collections.Generic;
 using ShowsOnSale.World.Models;
 

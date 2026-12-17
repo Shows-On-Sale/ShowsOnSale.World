@@ -6,7 +6,7 @@ namespace ShowsOnSale.World;
 /// statistical areas (<see cref="CombinedStatisticalAreas"/>). All data is embedded — no external
 /// API or database calls.
 /// </summary>
-public partial class WorldData
+public static partial class WorldData
 {
     /// <summary>
     /// Gets a list of all unique timezones across all countries.
