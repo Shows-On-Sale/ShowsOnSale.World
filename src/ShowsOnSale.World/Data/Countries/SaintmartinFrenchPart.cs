@@ -44,13 +44,13 @@ namespace ShowsOnSale.World.Data.Countries
                 ["pt"] = "Ilha São Martinho",
                 ["nl"] = "Saint-Martin",
                 ["hr"] = "Sveti Martin",
-                ["fa"] = "سینت مارتن",
+                ["fa"] = "سنت مارتین",
                 ["de"] = "Saint Martin",
                 ["es"] = "Saint Martin",
                 ["fr"] = "Saint-Martin",
                 ["ja"] = "サン・マルタン（フランス領）",
                 ["it"] = "Saint Martin",
-                ["zh-CN"] = "密克罗尼西亚",
+                ["zh-CN"] = "法属圣马丁",
                 ["tr"] = "Saint Martin",
                 ["ru"] = "Сен-Мартен (французская часть)",
                 ["uk"] = "Сен-Мартен (французька частина)",
@@ -60,6 +60,22 @@ namespace ShowsOnSale.World.Data.Countries
             },
             States = new()
             {
+
+                new()
+                {
+                    Id = 1,
+                    Name = "Saint-Martin",
+                    StateCode = "01",
+                    Iso3166_2 = "FR-MF",
+                    TimeZoneId = "America/Marigot",
+                    Latitude = "18.07310000",
+                    Longitude = "-63.08220000",
+                    Type = "overseas collectivity",
+                    Cities = new()
+                    {
+                        new() { Id = 1, Name = "Marigot", Latitude = "18.07310000", Longitude = "-63.08220000" }
+                    }
+                }
             }
         };
     }
