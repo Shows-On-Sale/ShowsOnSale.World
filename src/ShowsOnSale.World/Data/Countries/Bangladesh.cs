@@ -73,7 +73,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Bagerhat", Latitude = "22.34880590", Longitude = "89.07470250" }
+                        new() { Id = 1, Name = "Bagerhat", Latitude = "22.65657000", Longitude = "89.79123000" }
                     }
                 },
 
@@ -105,7 +105,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Barguna", Latitude = "22.17167870", Longitude = "89.79740240" }
+                        new() { Id = 1, Name = "Barguna", Latitude = "22.15672000", Longitude = "90.11758000" }
                     }
                 },
 
@@ -136,7 +136,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Barisal", Latitude = "22.42035790", Longitude = "89.78250340" }
+                        new() { Id = 1, Name = "Barisal", Latitude = "22.70497000", Longitude = "90.37013000" },
+                        new() { Id = 2, Name = "Gaurnadi", Latitude = "22.97372000", Longitude = "90.22376000" },
+                        new() { Id = 3, Name = "Mehendiganj", Latitude = "22.82257000", Longitude = "90.52859000" }
                     }
                 },
 
@@ -152,7 +154,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Bhola", Latitude = "22.32452480", Longitude = "90.10568470" }
+                        new() { Id = 1, Name = "Bhola", Latitude = "22.68759000", Longitude = "90.64403000" },
+                        new() { Id = 2, Name = "Burhānuddin", Latitude = "22.49518000", Longitude = "90.72391000" }
                     }
                 },
 
@@ -232,7 +235,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Chittagong", Latitude = "22.48750000", Longitude = "91.96333000" }
+                        new() { Id = 1, Name = "Chittagong", Latitude = "22.48750000", Longitude = "91.96333000" },
+                        new() { Id = 2, Name = "Dohazari", Latitude = "22.16385000", Longitude = "92.07333000" },
+                        new() { Id = 3, Name = "Fatikchhari", Latitude = "22.68347000", Longitude = "91.79058000" }
                     }
                 },
 
@@ -263,7 +268,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Chuadanga", Latitude = "23.60352730", Longitude = "88.48732400" }
+                        new() { Id = 1, Name = "Chuadanga", Latitude = "23.64299000", Longitude = "88.85291000" }
                     }
                 },
 
@@ -279,7 +284,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Cox's Bazar", Latitude = "21.58389000", Longitude = "92.01528000" }
+                        new() { Id = 1, Name = "Cox's Bazar", Latitude = "21.43973000", Longitude = "92.00955000" }
                     }
                 },
 
@@ -311,7 +316,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Dhaka", Latitude = "23.78417980", Longitude = "89.92859830" }
+                        new() { Id = 1, Name = "Dhaka", Latitude = "23.71040000", Longitude = "90.40744000" },
+                        new() { Id = 2, Name = "Savar", Latitude = "23.84820000", Longitude = "90.25770100" }
                     }
                 },
 
@@ -327,6 +333,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "division",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Mātuail", Latitude = "23.71211000", Longitude = "90.45983000" }
                     }
                 },
 
@@ -342,7 +349,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Dinajpur", Latitude = "25.64261030", Longitude = "88.18344620" }
+                        new() { Id = 1, Name = "Dinajpur", Latitude = "25.62745000", Longitude = "88.63779000" }
                     }
                 },
 
@@ -358,7 +365,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Faridpur", Latitude = "23.45115240", Longitude = "89.52820380" }
+                        new() { Id = 1, Name = "Faridpur", Latitude = "23.60612000", Longitude = "89.84064000" }
                     }
                 },
 
@@ -374,7 +381,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Feni", Latitude = "22.96667000", Longitude = "91.31667000" }
+                        new() { Id = 1, Name = "Chhāgalnāiya", Latitude = "23.02475000", Longitude = "91.51091000" },
+                        new() { Id = 2, Name = "Feni", Latitude = "23.01440000", Longitude = "91.39660000" }
                     }
                 },
 
@@ -390,7 +398,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Gaibandha", Latitude = "25.34315570", Longitude = "89.13978570" }
+                        new() { Id = 1, Name = "Gaibandha", Latitude = "25.32970000", Longitude = "89.54350000" }
                     }
                 },
 
@@ -406,7 +414,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Gazipur", Latitude = "24.10914520", Longitude = "90.09596140" }
+                        new() { Id = 1, Name = "Gazipur", Latitude = "23.99844000", Longitude = "90.42234000" },
+                        new() { Id = 2, Name = "Tungi", Latitude = "23.89154000", Longitude = "90.40232000" }
                     }
                 },
 
@@ -422,7 +431,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Gopalganj", Latitude = "23.10660120", Longitude = "89.57802710" }
+                        new() { Id = 1, Name = "Gopalganj", Latitude = "23.01018000", Longitude = "89.83278000" }
                     }
                 },
 
@@ -438,7 +447,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Habiganj", Latitude = "24.33481970", Longitude = "90.74899010" }
+                        new() { Id = 1, Name = "Habiganj", Latitude = "24.38044000", Longitude = "91.41299000" },
+                        new() { Id = 2, Name = "Habiganj", Latitude = "24.38044000", Longitude = "91.41299000" }
                     }
                 },
 
@@ -454,7 +464,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Jamalpur", Latitude = "25.00108250", Longitude = "89.26050130" }
+                        new() { Id = 1, Name = "Jamalpur", Latitude = "24.91965000", Longitude = "89.94812000" }
                     }
                 },
 
@@ -486,7 +496,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Jhalokati", Latitude = "22.56303520", Longitude = "89.87191590" }
+                        new() { Id = 1, Name = "Jhalokati", Latitude = "22.64265000", Longitude = "90.20109000" },
+                        new() { Id = 2, Name = "Nālchiti", Latitude = "22.63696000", Longitude = "90.27195000" }
                     }
                 },
 
@@ -502,7 +513,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Jhenaidah", Latitude = "23.49521270", Longitude = "88.70694930" }
+                        new() { Id = 1, Name = "Jhenaidah", Latitude = "23.54254000", Longitude = "89.17486000" }
                     }
                 },
 
@@ -518,7 +529,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Joypurhat", Latitude = "25.06567070", Longitude = "88.76832650" }
+                        new() { Id = 1, Name = "Joypurhat", Latitude = "25.10147000", Longitude = "89.02734000" }
                     }
                 },
 
@@ -550,7 +561,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Khulna", Latitude = "22.35351390", Longitude = "88.83407090" }
+                        new() { Id = 1, Name = "Khulna", Latitude = "22.80979000", Longitude = "89.56439000" }
                     }
                 },
 
@@ -566,6 +577,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "division",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Uttar Char Fasson", Latitude = "22.22647000", Longitude = "90.71275000" }
                     }
                 },
 
@@ -581,7 +593,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Kishoreganj", Latitude = "24.33888030", Longitude = "90.58499800" }
+                        new() { Id = 1, Name = "Bhairab", Latitude = "24.05240000", Longitude = "90.97640000" },
+                        new() { Id = 2, Name = "Kishoreganj", Latitude = "24.43944000", Longitude = "90.78291000" }
                     }
                 },
 
@@ -597,7 +610,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Kurigram", Latitude = "25.80827220", Longitude = "89.00915030" }
+                        new() { Id = 1, Name = "Kurigram", Latitude = "25.81158000", Longitude = "89.64284000" }
                     }
                 },
 
@@ -613,7 +626,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Kushtia", Latitude = "23.94595240", Longitude = "88.70179290" }
+                        new() { Id = 1, Name = "Kushtia", Latitude = "23.90280000", Longitude = "89.11943000" }
                     }
                 },
 
@@ -645,7 +658,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Lalmonirhat", Latitude = "26.12442390", Longitude = "88.91060900" }
+                        new() { Id = 1, Name = "Lalmonirhat", Latitude = "25.91719000", Longitude = "89.44595000" }
                     }
                 },
 
@@ -661,7 +674,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Madaripur", Latitude = "23.23455490", Longitude = "89.81089030" }
+                        new() { Id = 1, Name = "Madaripur", Latitude = "23.17097000", Longitude = "90.20935000" }
                     }
                 },
 
@@ -677,7 +690,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Magura", Latitude = "23.46557740", Longitude = "89.11547300" }
+                        new() { Id = 1, Name = "Magura", Latitude = "23.48702000", Longitude = "89.41592000" }
                     }
                 },
 
@@ -693,7 +706,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Manikganj", Latitude = "23.83174080", Longitude = "89.64097890" }
+                        new() { Id = 1, Name = "Manikganj", Latitude = "23.85768000", Longitude = "90.00957000" }
                     }
                 },
 
@@ -709,7 +722,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Meherpur", Latitude = "23.78972180", Longitude = "88.39319490" }
+                        new() { Id = 1, Name = "Meherpur", Latitude = "23.77687000", Longitude = "88.63033000" }
                     }
                 },
 
@@ -725,7 +738,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Moulvibazar", Latitude = "24.48617710", Longitude = "91.28742410" }
+                        new() { Id = 1, Name = "Moulvibazar", Latitude = "24.48888000", Longitude = "91.77075000" }
                     }
                 },
 
@@ -741,7 +754,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Munshiganj", Latitude = "23.52615230", Longitude = "90.11590910" }
+                        new() { Id = 1, Name = "Munshiganj", Latitude = "23.55170000", Longitude = "90.53459000" }
                     }
                 },
 
@@ -757,7 +770,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Mymensingh", Latitude = "24.72309850", Longitude = "89.78411730" }
+                        new() { Id = 1, Name = "Muktāgācha", Latitude = "24.76484000", Longitude = "90.25698000" },
+                        new() { Id = 2, Name = "Mymensingh", Latitude = "24.75636000", Longitude = "90.40646000" }
                     }
                 },
 
@@ -788,7 +802,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Naogaon", Latitude = "24.87425080", Longitude = "88.43751910" }
+                        new() { Id = 1, Name = "Naogaon", Latitude = "24.80418000", Longitude = "88.94875000" }
                     }
                 },
 
@@ -804,7 +818,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Narail", Latitude = "23.13175700", Longitude = "89.26258440" }
+                        new() { Id = 1, Name = "Narail", Latitude = "23.15509000", Longitude = "89.49515000" }
                     }
                 },
 
@@ -820,7 +834,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Narayanganj", Latitude = "23.74880130", Longitude = "90.25638500" }
+                        new() { Id = 1, Name = "Narayanganj", Latitude = "23.61352000", Longitude = "90.50298000" },
+                        new() { Id = 2, Name = "Sonārgaon", Latitude = "23.65000000", Longitude = "90.61667000" }
                     }
                 },
 
@@ -836,7 +851,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Narsingdi", Latitude = "24.00966000", Longitude = "90.44480420" }
+                        new() { Id = 1, Name = "Narsingdi", Latitude = "23.92298000", Longitude = "90.71768000" }
                     }
                 },
 
@@ -852,7 +867,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Natore", Latitude = "24.38021070", Longitude = "88.76302520" }
+                        new() { Id = 1, Name = "Natore", Latitude = "24.41112000", Longitude = "88.98673000" }
                     }
                 },
 
@@ -868,7 +883,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Netrokona", Latitude = "24.87204810", Longitude = "90.52293810" }
+                        new() { Id = 1, Name = "Netrokona", Latitude = "24.88352000", Longitude = "90.72898000" }
                     }
                 },
 
@@ -884,7 +899,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Nilphamari", Latitude = "26.02264250", Longitude = "88.63412710" }
+                        new() { Id = 1, Name = "Nilphamari", Latitude = "25.94167000", Longitude = "88.84667000" },
+                        new() { Id = 2, Name = "Saidpur", Latitude = "25.77769000", Longitude = "88.89169000" }
                     }
                 },
 
@@ -948,7 +964,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Patuakhali", Latitude = "22.18709170", Longitude = "89.71647060" }
+                        new() { Id = 1, Name = "Patuakhali", Latitude = "22.36833000", Longitude = "90.34580000" }
                     }
                 },
 
@@ -964,7 +980,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Pirojpur", Latitude = "22.50937910", Longitude = "89.36434220" }
+                        new() { Id = 1, Name = "Mathba", Latitude = "22.28616000", Longitude = "89.95883000" },
+                        new() { Id = 2, Name = "Pirojpur", Latitude = "22.57965000", Longitude = "89.97521000" }
                     }
                 },
 
@@ -980,7 +997,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Rajbari", Latitude = "23.73843000", Longitude = "89.25547000" }
+                        new() { Id = 1, Name = "Rajbari", Latitude = "23.75726000", Longitude = "89.64632000" }
                     }
                 },
 
@@ -996,7 +1013,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Rajshahi", Latitude = "24.42073360", Longitude = "88.29602140" }
+                        new() { Id = 1, Name = "Rajshahi", Latitude = "24.37400000", Longitude = "88.60114000" }
                     }
                 },
 
@@ -1058,7 +1075,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Rangpur", Latitude = "25.62390240", Longitude = "88.90094980" }
+                        new() { Id = 1, Name = "Rangpur", Latitude = "25.74664000", Longitude = "89.25166000" }
                     }
                 },
 
@@ -1074,7 +1091,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Satkhira", Latitude = "22.29898590", Longitude = "88.47540870" }
+                        new() { Id = 1, Name = "Satkhira", Latitude = "22.70817000", Longitude = "89.07185000" }
                     }
                 },
 
@@ -1090,7 +1107,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Shariatpur", Latitude = "23.23124340", Longitude = "90.08293470" }
+                        new() { Id = 1, Name = "Shariatpur", Latitude = "23.21000000", Longitude = "90.35000000" }
                     }
                 },
 
@@ -1106,7 +1123,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Sherpur", Latitude = "25.09260380", Longitude = "89.76352070" }
+                        new() { Id = 1, Name = "Sherpur", Latitude = "25.01881000", Longitude = "90.01751000" }
                     }
                 },
 
@@ -1122,7 +1139,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Sirajganj", Latitude = "24.39876240", Longitude = "88.87641810" }
+                        new() { Id = 1, Name = "Sirajganj", Latitude = "24.45771000", Longitude = "89.70802000" }
                     }
                 },
 
@@ -1138,7 +1155,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Sunamganj", Latitude = "24.88905540", Longitude = "91.00248270" }
+                        new() { Id = 1, Name = "Chhātak", Latitude = "25.03852000", Longitude = "91.66958000" },
+                        new() { Id = 2, Name = "Sunamganj", Latitude = "25.06889000", Longitude = "91.40243000" }
                     }
                 },
 
@@ -1185,7 +1203,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Tangail", Latitude = "24.37630700", Longitude = "89.35804610" }
+                        new() { Id = 1, Name = "Mirzāpur", Latitude = "24.10287000", Longitude = "90.09841000" },
+                        new() { Id = 2, Name = "Sakhipur", Latitude = "24.31988000", Longitude = "90.16943000" },
+                        new() { Id = 3, Name = "Tangail", Latitude = "24.24984000", Longitude = "89.91655000" }
                     }
                 },
 
@@ -1201,7 +1221,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Thakurgaon", Latitude = "25.93648420", Longitude = "88.03366640" }
+                        new() { Id = 1, Name = "Thakurgaon", Latitude = "26.03097000", Longitude = "88.46989000" }
                     }
                 }
             }
