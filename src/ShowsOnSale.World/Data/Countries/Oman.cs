@@ -20,7 +20,7 @@ namespace ShowsOnSale.World.Data.Countries
             Capital = "Muscat",
             Currency = "OMR",
             CurrencyName = "Omani rial",
-            CurrencySymbol = ".ع.ر",
+            CurrencySymbol = "ر.ع",
             Tld = ".om",
             Native = "عمان",
             Region = "Asia",
