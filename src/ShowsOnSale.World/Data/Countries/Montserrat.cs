@@ -44,7 +44,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["pt"] = "Monserrate",
                 ["nl"] = "Montserrat",
                 ["hr"] = "Montserrat",
-                ["fa"] = "مایوت",
+                ["fa"] = "مونت‌سرات",
                 ["de"] = "Montserrat",
                 ["es"] = "Montserrat",
                 ["fr"] = "Montserrat",
