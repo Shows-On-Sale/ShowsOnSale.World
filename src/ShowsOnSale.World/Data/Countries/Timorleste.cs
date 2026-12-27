@@ -56,7 +56,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["uk"] = "Тимор-Лешті",
                 ["pl"] = "Timor Wschodni",
                 ["hi"] = "तिमोर-लेस्ते",
-                ["ar"] = "تيمور قراءة"
+                ["ar"] = "تيمور الشرقية"
             },
             States = new()
             {

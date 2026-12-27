@@ -56,7 +56,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["uk"] = "Острови Кука",
                 ["pl"] = "Wyspy Cooka",
                 ["hi"] = "कुक आइलैंड्स",
-                ["ar"] = "كوك جزر"
+                ["ar"] = "جزر كوك"
             },
             States = new()
             {

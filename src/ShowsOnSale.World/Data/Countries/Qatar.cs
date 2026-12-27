@@ -20,7 +20,7 @@ namespace ShowsOnSale.World.Data.Countries
             Capital = "Doha",
             Currency = "QAR",
             CurrencyName = "Qatari riyal",
-            CurrencySymbol = "ق.ر",
+            CurrencySymbol = "ر.ق",
             Tld = ".qa",
             Native = "قطر",
             Region = "Asia",
