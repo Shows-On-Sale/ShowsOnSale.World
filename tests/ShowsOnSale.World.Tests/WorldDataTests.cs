@@ -1,4 +1,5 @@
-﻿using ShowsOnSale.World.Models;
+using System.Reflection;
+using ShowsOnSale.World.Models;
 using Xunit;
 
 namespace ShowsOnSale.World.Tests;
@@ -310,6 +311,17 @@ public class WorldDataTests
             .ToList();
 
         Assert.True(redundant.Count == 0, $"Aliases duplicating the country Name: {string.Join(", ", redundant)}");
+    }
+
+    [Fact]
+    public void All_IsAnnotatedNotNull()
+    {
+        // WorldData.cs is generated code, where nullable is off unless the file turns it on.
+        var property = typeof(WorldData).GetProperty(nameof(WorldData.All))!;
+        var nullability = new NullabilityInfoContext().Create(property);
+
+        Assert.Equal(NullabilityState.NotNull, nullability.ReadState);
+        Assert.Equal(NullabilityState.NotNull, nullability.GenericTypeArguments[0].ReadState);
     }
 
     private static bool IsUpperLetters(string value, int length) =>

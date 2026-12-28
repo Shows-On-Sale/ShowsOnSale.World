@@ -6,6 +6,10 @@ namespace ShowsOnSale.World;
 
 public static partial class WorldData
 {
+    private static readonly string[][] LeadingStateWords = [["federal", "territory", "of"], ["county", "of"], ["region", "of"], ["province", "of"], ["state", "of"], ["county"], ["the"]];
+
+    private static readonly HashSet<string> TrailingStateWords = ["county", "voivodeship", "district", "municipality", "city", "region", "province", "prefecture", "state", "department", "governorate"];
+
     /// <summary>
     /// Resolves a free-form state value, such as a geocoder returns it (sometimes a code, sometimes a full
     /// name, in any language or spelling), to a first-level region of the country. Only
@@ -35,11 +39,15 @@ public static partial class WorldData
     public static State? ResolveState(string countryCode, string codeOrName)
     {
         if (string.IsNullOrWhiteSpace(countryCode) || string.IsNullOrWhiteSpace(codeOrName))
+        {
             return null;
+        }
 
         var country = GetCountryByCode(countryCode);
         if (country == null)
+        {
             return null;
+        }
 
         var value = codeOrName.Trim();
         var regions = country.TopLevelStates;
@@ -52,32 +60,6 @@ public static partial class WorldData
                ?? FindByFoldedName(regions, key);
     }
 
-    // Alternate names are compared with their generic words kept: "Mexico City" is "mexicocity", never
-    // "mexico", which the State of México also folds to.
-    private static State? FindByAlternateName(IReadOnlyList<State> regions, string key)
-    {
-        if (key.Length == 0)
-            return null;
-
-        return regions.FirstOrDefault(s => s.AlternateNames.Any(a => FoldStateName(a, removeGenericWords: false) == key));
-    }
-
-    // A folded match is only taken when it is unambiguous: "Sofia City Province" folds to "sofia", like both
-    // Sofia and Sofia City, so neither is picked that way.
-    private static State? FindByFoldedName(IReadOnlyList<State> regions, string key)
-    {
-        if (key.Length == 0)
-            return null;
-
-        var matches = regions.Where(s => FoldStateName(s.Name) == key).Take(2).ToList();
-
-        return matches.Count == 1 ? matches[0] : null;
-    }
-
-    private static readonly string[][] LeadingStateWords = [["federal", "territory", "of"], ["county", "of"], ["region", "of"], ["province", "of"], ["state", "of"], ["county"], ["the"]];
-
-    private static readonly HashSet<string> TrailingStateWords = ["county", "voivodeship", "district", "municipality", "city", "region", "province", "prefecture", "state", "department", "governorate"];
-
     // The state name with case, accents, punctuation and generic words ("County", "Voivodeship") removed, so
     // "Zürich" / "Zurich", "İstanbul" / "Istanbul", "County Dublin" / "Dublin" and
     // "Provence-Alpes-Côte d'Azur" / "Provence-Alpes-Côte-d’Azur" compare equal. A lone generic word is kept,
@@ -88,7 +70,10 @@ public static partial class WorldData
 
         foreach (var c in name.Normalize(NormalizationForm.FormD))
         {
-            if (CharUnicodeInfo.GetUnicodeCategory(c) == UnicodeCategory.NonSpacingMark) continue;
+            if (CharUnicodeInfo.GetUnicodeCategory(c) == UnicodeCategory.NonSpacingMark)
+            {
+                continue;
+            }
 
             builder.Append(char.ToLowerInvariant(c) switch
             {
@@ -104,7 +89,10 @@ public static partial class WorldData
         }
 
         var words = builder.ToString().Split(' ', StringSplitOptions.RemoveEmptyEntries).ToList();
-        if (!removeGenericWords) return string.Concat(words);
+        if (!removeGenericWords)
+        {
+            return string.Concat(words);
+        }
 
         foreach (var leading in LeadingStateWords)
         {
@@ -115,8 +103,37 @@ public static partial class WorldData
             }
         }
 
-        while (words.Count > 1 && TrailingStateWords.Contains(words[^1])) words.RemoveAt(words.Count - 1);
+        while (words.Count > 1 && TrailingStateWords.Contains(words[^1]))
+        {
+            words.RemoveAt(words.Count - 1);
+        }
 
         return string.Concat(words);
+    }
+
+    // Alternate names are compared with their generic words kept: "Mexico City" is "mexicocity", never
+    // "mexico", which the State of México also folds to.
+    private static State? FindByAlternateName(IReadOnlyList<State> regions, string key)
+    {
+        if (key.Length == 0)
+        {
+            return null;
+        }
+
+        return regions.FirstOrDefault(s => s.AlternateNames.Any(a => FoldStateName(a, removeGenericWords: false) == key));
+    }
+
+    // A folded match is only taken when it is unambiguous: "Sofia City Province" folds to "sofia", like both
+    // Sofia and Sofia City, so neither is picked that way.
+    private static State? FindByFoldedName(IReadOnlyList<State> regions, string key)
+    {
+        if (key.Length == 0)
+        {
+            return null;
+        }
+
+        var matches = regions.Where(s => FoldStateName(s.Name) == key).Take(2).ToList();
+
+        return matches.Count == 1 ? matches[0] : null;
     }
 }

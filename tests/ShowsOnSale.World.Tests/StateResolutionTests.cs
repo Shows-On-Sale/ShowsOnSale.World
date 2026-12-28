@@ -53,10 +53,11 @@ public class StateResolutionTests
         Assert.Equal(code, resolved.StateCode, ignoreCase: true);
     }
 
-    [Theory]
     // The country itself is not one of its regions. World used to name Denmark's Capital Region "Denmark".
+    [Theory]
     [InlineData("DK", "Denmark")]
     [InlineData("DE", "Germany")]
+
     // DK is the country code, not a Danish region code.
     [InlineData("DK", "DK")]
     [InlineData("DE", "Somewhere Else")]
@@ -69,10 +70,10 @@ public class StateResolutionTests
         Assert.Null(WorldData.ResolveState(country, state));
     }
 
-    [Theory]
     // A city in the state column must not match a level below the region: World also lists London (LND),
     // Paris (75C), the province of Madrid (M) and the province of Rome (RM). Cities are not mapped to their
     // region either, so these resolve to nothing.
+    [Theory]
     [InlineData("GB", "London")]
     [InlineData("GB", "Manchester")]
     [InlineData("FR", "Paris")]
@@ -87,8 +88,8 @@ public class StateResolutionTests
         Assert.Null(WorldData.ResolveState(country, state));
     }
 
-    [Theory]
     // The lower-level codes are not top-level regions either.
+    [Theory]
     [InlineData("GB", "LND")]
     [InlineData("FR", "75C")]
     [InlineData("FR", "69M")]
@@ -108,8 +109,8 @@ public class StateResolutionTests
         Assert.Equal("M", WorldData.GetStateByName("ES", "Madrid")?.StateCode);
     }
 
-    [Theory]
     // Accents, punctuation and generic words ("County", "Voivodeship", "District") do not stop a match.
+    [Theory]
     [InlineData("CH", "Zurich", "ZH")]
     [InlineData("CH", "Zürich", "ZH")]
     [InlineData("IE", "County Dublin", "D")]
@@ -131,8 +132,8 @@ public class StateResolutionTests
         Assert.Equal(expectedCode, WorldData.ResolveState(country, state)?.StateCode);
     }
 
-    [Theory]
     // Names that do not fold to World's, and conventional abbreviations.
+    [Theory]
     [InlineData("DE", "NRW", "NW")]
     [InlineData("DE", "NDS", "NI")]
     [InlineData("DE", "Nds.", "NI")]
@@ -197,6 +198,7 @@ public class StateResolutionTests
     [InlineData("Region of Murcia", "murcia")]
     [InlineData("Łódź", "lodz")]
     [InlineData("Federal Territory of Kuala Lumpur", "kualalumpur")]
+
     // A lone generic word is kept, so it never folds to nothing.
     [InlineData("City", "city")]
     public void FoldStateName_RemovesCaseAccentsPunctuationAndGenericWords(string name, string expected)
@@ -248,8 +250,8 @@ public class StateResolutionTests
         Assert.All(ireland.TopLevelStates, s => Assert.Equal("county", s.Type));
     }
 
-    [Theory]
     // The municipalities are below the counties, and several share their county's name.
+    [Theory]
     [InlineData("LT", "Vilnius", "VL")]
     [InlineData("LT", "Vilnius County", "VL")]
     [InlineData("LT", "Kaunas County", "KU")]
@@ -282,10 +284,11 @@ public class StateResolutionTests
         Assert.Empty(repeats);
     }
 
-    [Theory]
     // "province" is the top level here, unlike in the countries that list provinces below their regions.
+    [Theory]
     [InlineData("CA")]
     [InlineData("CN")]
+
     // No overlay: every state is top level.
     [InlineData("US")]
     [InlineData("DE")]
@@ -308,8 +311,8 @@ public class StateResolutionTests
         Assert.Equal(expectedName, WorldData.GetStateByCode(country, code)?.Name);
     }
 
-    [Theory]
     // The upstream names of the renamed states are kept as alternate names, so these still resolve.
+    [Theory]
     [InlineData("CZ", "Praha, Hlavní město", "10")]
     [InlineData("CZ", "Středočeský kraj", "20")]
     [InlineData("PH", "National Capital Region (Metro Manila)", "00")]

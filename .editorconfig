@@ -12,13 +12,16 @@ indent_size = 4
 charset = utf-8
 insert_final_newline = true
 trim_trailing_whitespace = true
+max_line_length = 120
 
 # ---- Layout (matches the existing code) ----
 csharp_new_line_before_open_brace = all
 csharp_new_line_before_else = true
 csharp_new_line_before_catch = true
 csharp_new_line_before_finally = true
-csharp_prefer_braces = true:suggestion
+# Braces: one simple statement that fits in 120 characters sits on the if/else/for/foreach/while/using line
+# without braces (`if (x) return;`); one that does not fit gets a { } block on its own lines.
+csharp_prefer_braces = when_multiline:suggestion
 csharp_style_namespace_declarations = file_scoped:suggestion
 csharp_using_directive_placement = outside_namespace:suggestion
 dotnet_sort_system_directives_first = true
@@ -63,12 +66,35 @@ dotnet_diagnostic.SA1134.severity = warning
 dotnet_diagnostic.SA1402.severity = warning
 dotnet_diagnostic.SA1649.severity = warning
 # Off on purpose: they conflict with the house style (also off by category above).
-# SA1101 this. prefix, SA1309 _field prefix, SA1600 XML docs on every member, SA1633 file header.
+# SA1101 this. prefix, SA1309 _field prefix, SA1600 XML docs on every member, SA1633 file header,
+# SA1503 braces always (the house rule allows a one-line if without braces).
 dotnet_diagnostic.SA1101.severity = none
 dotnet_diagnostic.SA1309.severity = none
 dotnet_diagnostic.SA1600.severity = none
 dotnet_diagnostic.SA1633.severity = none
+dotnet_diagnostic.SA1503.severity = none
 
 # Generated code is not ours to fix.
 [**/{Migrations,obj}/**.cs]
+generated_code = true
+
+# ---- Repo overrides (this repo only) ----
+# Shared base above is the master copy (edth dotnet-guide). Put repo-only rules here.
+
+# SOS-3814: the format sweep left these StyleCop rules clean, so they are errors.
+[*.cs]
+dotnet_analyzer_diagnostic.category-StyleCop.CSharp.LayoutRules.severity = error
+dotnet_analyzer_diagnostic.category-StyleCop.CSharp.OrderingRules.severity = error
+dotnet_analyzer_diagnostic.category-StyleCop.CSharp.SpacingRules.severity = error
+dotnet_diagnostic.SA1302.severity = error
+dotnet_diagnostic.SA1400.severity = error
+dotnet_diagnostic.SA1132.severity = error
+dotnet_diagnostic.SA1125.severity = error
+dotnet_diagnostic.SA1134.severity = error
+dotnet_diagnostic.SA1402.severity = error
+dotnet_diagnostic.SA1649.severity = error
+
+# Written by scripts/generate-world.ps1 and rewritten by the daily
+# update-world-data job: keep analyzers and dotnet format off them.
+[src/ShowsOnSale.World/{Data/Countries/**.cs,WorldData.cs}]
 generated_code = true
