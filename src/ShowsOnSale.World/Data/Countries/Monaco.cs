@@ -53,9 +53,10 @@ namespace ShowsOnSale.World.Data.Countries
                 ["tr"] = "Monako",
                 ["ru"] = "Монако",
                 ["uk"] = "Монако",
-                ["pl"] = "Monabr",
+                ["pl"] = "Monako",
                 ["hi"] = "मोनाको",
-                ["ar"] = "موناكو"
+                ["ar"] = "موناكو",
+                ["br"] = "Monaco"
             },
             States = new()
             {

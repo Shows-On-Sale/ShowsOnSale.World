@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "セルビア",
                 ["it"] = "Serbia",
                 ["zh-CN"] = "塞尔维亚",
-                ["tr"] = "Sirbistan",
+                ["tr"] = "Sırbistan",
                 ["ru"] = "Сербия",
                 ["uk"] = "Сербія",
                 ["pl"] = "Serbia",
@@ -75,24 +75,26 @@ namespace ShowsOnSale.World.Data.Countries
                     {
                         new() { Id = 1, Name = "Barič", Latitude = "44.65070000", Longitude = "20.25941000" },
                         new() { Id = 2, Name = "Bečmen", Latitude = "44.77983000", Longitude = "20.20577000" },
-                        new() { Id = 3, Name = "Dobanovci", Latitude = "44.82631000", Longitude = "20.22487000" },
-                        new() { Id = 4, Name = "Lazarevac", Latitude = "44.38534000", Longitude = "20.25570000" },
-                        new() { Id = 5, Name = "Mala Moštanica", Latitude = "44.63834000", Longitude = "20.30600000" },
-                        new() { Id = 6, Name = "Obrenovac", Latitude = "44.65486000", Longitude = "20.20017000" },
-                        new() { Id = 7, Name = "Ostružnica", Latitude = "44.72769000", Longitude = "20.31845000" },
-                        new() { Id = 8, Name = "Ovča", Latitude = "44.88349000", Longitude = "20.53336000" },
-                        new() { Id = 9, Name = "Rušanj", Latitude = "44.68477000", Longitude = "20.44993000" },
-                        new() { Id = 10, Name = "Sremčica", Latitude = "44.67653000", Longitude = "20.39232000" },
-                        new() { Id = 11, Name = "Stepojevac", Latitude = "44.51278000", Longitude = "20.29500000" },
-                        new() { Id = 12, Name = "Stubline", Latitude = "44.57476000", Longitude = "20.13477000" },
-                        new() { Id = 13, Name = "Surčin", Latitude = "44.79306000", Longitude = "20.28028000" },
-                        new() { Id = 14, Name = "Tabanović", Latitude = "44.82018000", Longitude = "19.64128000" },
-                        new() { Id = 15, Name = "Ugrinovci", Latitude = "44.87635000", Longitude = "20.18763000" },
-                        new() { Id = 16, Name = "Umka", Latitude = "44.67806000", Longitude = "20.30472000" },
-                        new() { Id = 17, Name = "Velika Moštanica", Latitude = "44.66486000", Longitude = "20.35395000" },
-                        new() { Id = 18, Name = "Vranić", Latitude = "44.60237000", Longitude = "20.32872000" },
-                        new() { Id = 19, Name = "Zemun", Latitude = "44.84580000", Longitude = "20.40116000" },
-                        new() { Id = 20, Name = "Zvečka", Latitude = "44.64025000", Longitude = "20.16432000" }
+                        new() { Id = 3, Name = "Belgrade", Latitude = "44.80401000", Longitude = "20.46513000" },
+                        new() { Id = 4, Name = "Boljevci", Latitude = "44.72355000", Longitude = "20.22348000" },
+                        new() { Id = 5, Name = "Dobanovci", Latitude = "44.82631000", Longitude = "20.22487000" },
+                        new() { Id = 6, Name = "Grabovac", Latitude = "44.60049000", Longitude = "20.08539000" },
+                        new() { Id = 7, Name = "Lazarevac", Latitude = "44.38534000", Longitude = "20.25570000" },
+                        new() { Id = 8, Name = "Mala Moštanica", Latitude = "44.63834000", Longitude = "20.30600000" },
+                        new() { Id = 9, Name = "Obrenovac", Latitude = "44.65486000", Longitude = "20.20017000" },
+                        new() { Id = 10, Name = "Ostružnica", Latitude = "44.72769000", Longitude = "20.31845000" },
+                        new() { Id = 11, Name = "Ovča", Latitude = "44.88349000", Longitude = "20.53336000" },
+                        new() { Id = 12, Name = "Rušanj", Latitude = "44.68477000", Longitude = "20.44993000" },
+                        new() { Id = 13, Name = "Sremčica", Latitude = "44.67653000", Longitude = "20.39232000" },
+                        new() { Id = 14, Name = "Stepojevac", Latitude = "44.51278000", Longitude = "20.29500000" },
+                        new() { Id = 15, Name = "Stubline", Latitude = "44.57476000", Longitude = "20.13477000" },
+                        new() { Id = 16, Name = "Surčin", Latitude = "44.79306000", Longitude = "20.28028000" },
+                        new() { Id = 17, Name = "Ugrinovci", Latitude = "44.87635000", Longitude = "20.18763000" },
+                        new() { Id = 18, Name = "Umka", Latitude = "44.67806000", Longitude = "20.30472000" },
+                        new() { Id = 19, Name = "Velika Moštanica", Latitude = "44.66486000", Longitude = "20.35395000" },
+                        new() { Id = 20, Name = "Vranić", Latitude = "44.60237000", Longitude = "20.32872000" },
+                        new() { Id = 21, Name = "Zemun", Latitude = "44.84580000", Longitude = "20.40116000" },
+                        new() { Id = 22, Name = "Zvečka", Latitude = "44.64025000", Longitude = "20.16432000" }
                     }
                 },
 
@@ -108,11 +110,11 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Bor", Latitude = "44.36667000", Longitude = "22.25000000" },
+                        new() { Id = 1, Name = "Bor", Latitude = "44.08333333", Longitude = "22.10000000" },
                         new() { Id = 2, Name = "Donji Milanovac", Latitude = "44.46593000", Longitude = "22.15170000" },
-                        new() { Id = 3, Name = "Kladovo", Latitude = "44.60439890", Longitude = "22.50819420" },
-                        new() { Id = 4, Name = "Majdanpek", Latitude = "44.42525470", Longitude = "21.80927330" },
-                        new() { Id = 5, Name = "Negotin", Latitude = "44.21816180", Longitude = "22.45162060" }
+                        new() { Id = 3, Name = "Kladovo", Latitude = "44.60636000", Longitude = "22.61673000" },
+                        new() { Id = 4, Name = "Majdanpek", Latitude = "44.41666667", Longitude = "21.93333333" },
+                        new() { Id = 5, Name = "Negotin", Latitude = "44.22620000", Longitude = "22.52910000" }
                     }
                 },
 
@@ -128,17 +130,18 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Golubac", Latitude = "44.63552160", Longitude = "21.59525590" },
-                        new() { Id = 2, Name = "Klenje", Latitude = "44.80794000", Longitude = "19.43508000" },
-                        new() { Id = 3, Name = "Kučevo", Latitude = "44.48938750", Longitude = "21.63499770" },
-                        new() { Id = 4, Name = "Malo Crniće", Latitude = "44.54013980", Longitude = "21.19802620" },
+                        new() { Id = 1, Name = "Duboka", Latitude = "44.52223000", Longitude = "21.76030000" },
+                        new() { Id = 2, Name = "Golubac", Latitude = "44.65312000", Longitude = "21.63028000" },
+                        new() { Id = 3, Name = "Kučevo", Latitude = "44.47293000", Longitude = "21.66452000" },
+                        new() { Id = 4, Name = "Malo Crniće", Latitude = "44.55834000", Longitude = "21.28511000" },
                         new() { Id = 5, Name = "Petrovac na Mlavi", Latitude = "44.35397370", Longitude = "21.28050670" },
                         new() { Id = 6, Name = "Požarevac", Latitude = "44.62133000", Longitude = "21.18782000" },
                         new() { Id = 7, Name = "Radenka", Latitude = "44.58345000", Longitude = "21.76469000" },
                         new() { Id = 8, Name = "Ševica", Latitude = "44.50883000", Longitude = "21.72296000" },
-                        new() { Id = 9, Name = "Veliko Gradište", Latitude = "44.75196410", Longitude = "21.46282130" },
-                        new() { Id = 10, Name = "Žabari", Latitude = "44.38522130", Longitude = "21.04498720" },
-                        new() { Id = 11, Name = "Žagubica", Latitude = "44.15544450", Longitude = "21.69317990" }
+                        new() { Id = 9, Name = "Turija", Latitude = "44.52273000", Longitude = "21.63945000" },
+                        new() { Id = 10, Name = "Veliko Gradište", Latitude = "44.76112000", Longitude = "21.51861000" },
+                        new() { Id = 11, Name = "Žabari", Latitude = "44.35366600", Longitude = "21.20900000" },
+                        new() { Id = 12, Name = "Žagubica", Latitude = "44.19066600", Longitude = "21.78933300" }
                     }
                 },
 
@@ -154,54 +157,55 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Aradac", Latitude = "45.38346000", Longitude = "20.30137000" },
-                        new() { Id = 2, Name = "Banatski Despotovac", Latitude = "45.36606000", Longitude = "20.66407000" },
-                        new() { Id = 3, Name = "Banatski Dvor", Latitude = "45.51866000", Longitude = "20.51146000" },
-                        new() { Id = 4, Name = "Banatsko Karađorđevo", Latitude = "45.58693000", Longitude = "20.56421000" },
-                        new() { Id = 5, Name = "Belo Blato", Latitude = "45.27278000", Longitude = "20.37500000" },
-                        new() { Id = 6, Name = "Bočar", Latitude = "45.76994000", Longitude = "20.28390000" },
-                        new() { Id = 7, Name = "Boka", Latitude = "45.35540000", Longitude = "20.82987000" },
-                        new() { Id = 8, Name = "Botoš", Latitude = "45.30837000", Longitude = "20.63514000" },
-                        new() { Id = 9, Name = "Čenta", Latitude = "45.10814000", Longitude = "20.38947000" },
-                        new() { Id = 10, Name = "Čestereg", Latitude = "45.56361000", Longitude = "20.53194000" },
-                        new() { Id = 11, Name = "Ečka", Latitude = "45.32328000", Longitude = "20.44294000" },
-                        new() { Id = 12, Name = "Elemir", Latitude = "45.44263000", Longitude = "20.30003000" },
-                        new() { Id = 13, Name = "Farkaždin", Latitude = "45.19172000", Longitude = "20.47239000" },
-                        new() { Id = 14, Name = "Hetin", Latitude = "45.66202000", Longitude = "20.79138000" },
-                        new() { Id = 15, Name = "Jarkovac", Latitude = "45.26985000", Longitude = "20.76078000" },
-                        new() { Id = 16, Name = "Jaša Tomić", Latitude = "45.44725000", Longitude = "20.85546000" },
-                        new() { Id = 17, Name = "Klek", Latitude = "45.42254000", Longitude = "20.48049000" },
-                        new() { Id = 18, Name = "Knićanin", Latitude = "45.18675000", Longitude = "20.31900000" },
-                        new() { Id = 19, Name = "Konak", Latitude = "45.31575000", Longitude = "20.91468000" },
-                        new() { Id = 20, Name = "Krajišnik", Latitude = "45.45283000", Longitude = "20.72976000" },
-                        new() { Id = 21, Name = "Kumane", Latitude = "45.53946000", Longitude = "20.22902000" },
-                        new() { Id = 22, Name = "Lazarevo", Latitude = "45.38893000", Longitude = "20.53999000" },
-                        new() { Id = 23, Name = "Lukićevo", Latitude = "45.33815000", Longitude = "20.49895000" },
-                        new() { Id = 24, Name = "Međa", Latitude = "45.53815000", Longitude = "20.80677000" },
-                        new() { Id = 25, Name = "Melenci", Latitude = "45.51680000", Longitude = "20.31961000" },
-                        new() { Id = 26, Name = "Mihajlovo", Latitude = "45.47085000", Longitude = "20.41508000" },
-                        new() { Id = 27, Name = "Neuzina", Latitude = "45.34460000", Longitude = "20.71418000" },
-                        new() { Id = 28, Name = "Nova Crnja", Latitude = "45.68712540", Longitude = "20.51005280" },
-                        new() { Id = 29, Name = "Novi Bečej", Latitude = "45.59435150", Longitude = "20.18852580" },
-                        new() { Id = 30, Name = "Novi Itebej", Latitude = "45.55918000", Longitude = "20.70030000" },
-                        new() { Id = 31, Name = "Novo Miloševo", Latitude = "45.71916000", Longitude = "20.30364000" },
-                        new() { Id = 32, Name = "Orlovat", Latitude = "45.24171000", Longitude = "20.58089000" },
-                        new() { Id = 33, Name = "Perlez", Latitude = "45.20813000", Longitude = "20.38197000" },
-                        new() { Id = 34, Name = "Radojevo", Latitude = "45.74617000", Longitude = "20.78917000" },
-                        new() { Id = 35, Name = "Ravni Topolovac", Latitude = "45.46082000", Longitude = "20.56939000" },
-                        new() { Id = 36, Name = "Sečanj", Latitude = "45.32387000", Longitude = "20.67233210" },
-                        new() { Id = 37, Name = "Srpska Crnja", Latitude = "45.72538000", Longitude = "20.69008000" },
-                        new() { Id = 38, Name = "Srpski Itebej", Latitude = "45.56715000", Longitude = "20.71350000" },
-                        new() { Id = 39, Name = "Stajićevo", Latitude = "45.29489000", Longitude = "20.45845000" },
-                        new() { Id = 40, Name = "Sutjeska", Latitude = "45.38312000", Longitude = "20.69620000" },
-                        new() { Id = 41, Name = "Taraš", Latitude = "45.46737000", Longitude = "20.19867000" },
-                        new() { Id = 42, Name = "Toba", Latitude = "45.68943000", Longitude = "20.55714000" },
-                        new() { Id = 43, Name = "Tomaševac", Latitude = "45.26855000", Longitude = "20.62272000" },
-                        new() { Id = 44, Name = "Torak", Latitude = "45.50928000", Longitude = "20.60900000" },
-                        new() { Id = 45, Name = "Torda", Latitude = "45.58423000", Longitude = "20.45900000" },
-                        new() { Id = 46, Name = "Vojvoda Stepa", Latitude = "45.68537000", Longitude = "20.65536000" },
-                        new() { Id = 47, Name = "Žitište", Latitude = "45.54150190", Longitude = "20.29310490" },
-                        new() { Id = 48, Name = "Zrenjanin", Latitude = "45.38361000", Longitude = "20.38194000" }
+                        new() { Id = 1, Name = "Aleksandrovo", Latitude = "45.63755000", Longitude = "20.59288000" },
+                        new() { Id = 2, Name = "Aradac", Latitude = "45.38346000", Longitude = "20.30137000" },
+                        new() { Id = 3, Name = "Banatski Despotovac", Latitude = "45.36606000", Longitude = "20.66407000" },
+                        new() { Id = 4, Name = "Banatski Dvor", Latitude = "45.51866000", Longitude = "20.51146000" },
+                        new() { Id = 5, Name = "Banatsko Karađorđevo", Latitude = "45.58693000", Longitude = "20.56421000" },
+                        new() { Id = 6, Name = "Belo Blato", Latitude = "45.27278000", Longitude = "20.37500000" },
+                        new() { Id = 7, Name = "Bočar", Latitude = "45.76994000", Longitude = "20.28390000" },
+                        new() { Id = 8, Name = "Boka", Latitude = "45.35540000", Longitude = "20.82987000" },
+                        new() { Id = 9, Name = "Botoš", Latitude = "45.30837000", Longitude = "20.63514000" },
+                        new() { Id = 10, Name = "Čenta", Latitude = "45.10814000", Longitude = "20.38947000" },
+                        new() { Id = 11, Name = "Čestereg", Latitude = "45.56361000", Longitude = "20.53194000" },
+                        new() { Id = 12, Name = "Ečka", Latitude = "45.32328000", Longitude = "20.44294000" },
+                        new() { Id = 13, Name = "Elemir", Latitude = "45.44263000", Longitude = "20.30003000" },
+                        new() { Id = 14, Name = "Farkaždin", Latitude = "45.19172000", Longitude = "20.47239000" },
+                        new() { Id = 15, Name = "Hetin", Latitude = "45.66202000", Longitude = "20.79138000" },
+                        new() { Id = 16, Name = "Jarkovac", Latitude = "45.26985000", Longitude = "20.76078000" },
+                        new() { Id = 17, Name = "Jaša Tomić", Latitude = "45.44725000", Longitude = "20.85546000" },
+                        new() { Id = 18, Name = "Klek", Latitude = "45.42254000", Longitude = "20.48049000" },
+                        new() { Id = 19, Name = "Knićanin", Latitude = "45.18675000", Longitude = "20.31900000" },
+                        new() { Id = 20, Name = "Konak", Latitude = "45.31575000", Longitude = "20.91468000" },
+                        new() { Id = 21, Name = "Krajišnik", Latitude = "45.45283000", Longitude = "20.72976000" },
+                        new() { Id = 22, Name = "Kumane", Latitude = "45.53946000", Longitude = "20.22902000" },
+                        new() { Id = 23, Name = "Lazarevo", Latitude = "45.38893000", Longitude = "20.53999000" },
+                        new() { Id = 24, Name = "Lukićevo", Latitude = "45.33815000", Longitude = "20.49895000" },
+                        new() { Id = 25, Name = "Međa", Latitude = "45.53815000", Longitude = "20.80677000" },
+                        new() { Id = 26, Name = "Melenci", Latitude = "45.51680000", Longitude = "20.31961000" },
+                        new() { Id = 27, Name = "Mihajlovo", Latitude = "45.47085000", Longitude = "20.41508000" },
+                        new() { Id = 28, Name = "Neuzina", Latitude = "45.34460000", Longitude = "20.71418000" },
+                        new() { Id = 29, Name = "Nova Crnja", Latitude = "45.66703000", Longitude = "20.60263000" },
+                        new() { Id = 30, Name = "Novi Bečej", Latitude = "45.59435150", Longitude = "20.18852580" },
+                        new() { Id = 31, Name = "Novi Itebej", Latitude = "45.55918000", Longitude = "20.70030000" },
+                        new() { Id = 32, Name = "Novo Miloševo", Latitude = "45.71916000", Longitude = "20.30364000" },
+                        new() { Id = 33, Name = "Orlovat", Latitude = "45.24171000", Longitude = "20.58089000" },
+                        new() { Id = 34, Name = "Perlez", Latitude = "45.20813000", Longitude = "20.38197000" },
+                        new() { Id = 35, Name = "Radojevo", Latitude = "45.74617000", Longitude = "20.78917000" },
+                        new() { Id = 36, Name = "Ravni Topolovac", Latitude = "45.46082000", Longitude = "20.56939000" },
+                        new() { Id = 37, Name = "Sečanj", Latitude = "45.32387000", Longitude = "20.67233210" },
+                        new() { Id = 38, Name = "Srpska Crnja", Latitude = "45.72538000", Longitude = "20.69008000" },
+                        new() { Id = 39, Name = "Srpski Itebej", Latitude = "45.56715000", Longitude = "20.71350000" },
+                        new() { Id = 40, Name = "Stajićevo", Latitude = "45.29489000", Longitude = "20.45845000" },
+                        new() { Id = 41, Name = "Sutjeska", Latitude = "45.38312000", Longitude = "20.69620000" },
+                        new() { Id = 42, Name = "Taraš", Latitude = "45.46737000", Longitude = "20.19867000" },
+                        new() { Id = 43, Name = "Toba", Latitude = "45.68943000", Longitude = "20.55714000" },
+                        new() { Id = 44, Name = "Tomaševac", Latitude = "45.26855000", Longitude = "20.62272000" },
+                        new() { Id = 45, Name = "Torak", Latitude = "45.50928000", Longitude = "20.60900000" },
+                        new() { Id = 46, Name = "Torda", Latitude = "45.58423000", Longitude = "20.45900000" },
+                        new() { Id = 47, Name = "Vojvoda Stepa", Latitude = "45.68537000", Longitude = "20.65536000" },
+                        new() { Id = 48, Name = "Žitište", Latitude = "45.48500000", Longitude = "20.54972000" },
+                        new() { Id = 49, Name = "Zrenjanin", Latitude = "45.38361000", Longitude = "20.38194000" }
                     }
                 },
 
@@ -212,18 +216,17 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "23",
                     Iso3166_2 = "RS-23",
                     TimeZoneId = "Europe/Belgrade",
-                    Latitude = "43.45298250",
-                    Longitude = "21.26883870",
+                    Latitude = "43.00000000",
+                    Longitude = "21.95000000",
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Bojnik", Latitude = "43.03962330", Longitude = "21.50229300" },
-                        new() { Id = 2, Name = "Crna Trava", Latitude = "42.81226490", Longitude = "22.26885720" },
-                        new() { Id = 3, Name = "Kamenica", Latitude = "44.34300000", Longitude = "19.72333000" },
-                        new() { Id = 4, Name = "Lebane", Latitude = "42.92312940", Longitude = "21.71589360" },
-                        new() { Id = 5, Name = "Leskovac", Latitude = "42.99806000", Longitude = "21.94611000" },
-                        new() { Id = 6, Name = "Medveđa", Latitude = "42.83278560", Longitude = "21.53388900" },
-                        new() { Id = 7, Name = "Vlasotince", Latitude = "42.96648980", Longitude = "22.09399660" }
+                        new() { Id = 1, Name = "Bojnik", Latitude = "43.01243000", Longitude = "21.71980000" },
+                        new() { Id = 2, Name = "Crna Trava", Latitude = "42.81058000", Longitude = "22.29873000" },
+                        new() { Id = 3, Name = "Lebane", Latitude = "42.91765000", Longitude = "21.73542000" },
+                        new() { Id = 4, Name = "Leskovac", Latitude = "42.99806000", Longitude = "21.94611000" },
+                        new() { Id = 5, Name = "Medveđa", Latitude = "42.84073000", Longitude = "21.58565000" },
+                        new() { Id = 6, Name = "Vlasotince", Latitude = "42.96648980", Longitude = "22.09399660" }
                     }
                 },
 
@@ -240,12 +243,12 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Gornja Bukovica", Latitude = "44.33987000", Longitude = "19.81368000" },
-                        new() { Id = 2, Name = "Joševa", Latitude = "44.58772000", Longitude = "19.40967000" },
+                        new() { Id = 2, Name = "Kamenica", Latitude = "44.34300000", Longitude = "19.72333000" },
                         new() { Id = 3, Name = "Lajkovac", Latitude = "44.36809950", Longitude = "20.14110360" },
-                        new() { Id = 4, Name = "Ljig", Latitude = "44.22281040", Longitude = "20.21389960" },
-                        new() { Id = 5, Name = "Mionica", Latitude = "44.25595280", Longitude = "20.05966170" },
-                        new() { Id = 6, Name = "Osečina", Latitude = "44.37202670", Longitude = "19.57926740" },
-                        new() { Id = 7, Name = "Ub", Latitude = "44.45594110", Longitude = "20.04489880" },
+                        new() { Id = 4, Name = "Ljig", Latitude = "44.22171000", Longitude = "20.23819000" },
+                        new() { Id = 5, Name = "Mionica", Latitude = "44.25092000", Longitude = "20.08163000" },
+                        new() { Id = 6, Name = "Osečina", Latitude = "44.37369000", Longitude = "19.59549000" },
+                        new() { Id = 7, Name = "Ub", Latitude = "44.45762000", Longitude = "20.07657000" },
                         new() { Id = 8, Name = "Valjevo", Latitude = "44.27513000", Longitude = "19.89821000" }
                     }
                 },
@@ -325,7 +328,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 1, Name = "Badovinci", Latitude = "44.78534000", Longitude = "19.37146000" },
                         new() { Id = 2, Name = "Banovo Polje", Latitude = "44.91040000", Longitude = "19.44916000" },
                         new() { Id = 3, Name = "Belotić", Latitude = "44.81782000", Longitude = "19.54801000" },
-                        new() { Id = 4, Name = "Bogatić", Latitude = "44.84997410", Longitude = "19.40134990" },
+                        new() { Id = 4, Name = "Bogatić", Latitude = "44.83950000", Longitude = "19.48408000" },
                         new() { Id = 5, Name = "Bogosavac", Latitude = "44.71799000", Longitude = "19.59533000" },
                         new() { Id = 6, Name = "Brdarica", Latitude = "44.55376000", Longitude = "19.77150000" },
                         new() { Id = 7, Name = "Bukor", Latitude = "44.49523000", Longitude = "19.57116000" },
@@ -334,35 +337,41 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 10, Name = "Dobrić", Latitude = "44.70224000", Longitude = "19.57931000" },
                         new() { Id = 11, Name = "Donji Dobrić", Latitude = "44.61183000", Longitude = "19.33109000" },
                         new() { Id = 12, Name = "Draginje", Latitude = "44.53302000", Longitude = "19.76250000" },
-                        new() { Id = 13, Name = "Glušci", Latitude = "44.89021000", Longitude = "19.54913000" },
-                        new() { Id = 14, Name = "Jadranska Lešnica", Latitude = "44.59730000", Longitude = "19.35209000" },
-                        new() { Id = 15, Name = "Jelenča", Latitude = "44.72700000", Longitude = "19.73500000" },
-                        new() { Id = 16, Name = "Jevremovac", Latitude = "44.72172000", Longitude = "19.66364000" },
-                        new() { Id = 17, Name = "Koceljeva", Latitude = "44.46299340", Longitude = "19.78680540" },
-                        new() { Id = 18, Name = "Kozjak", Latitude = "45.18264000", Longitude = "20.86381000" },
-                        new() { Id = 19, Name = "Krupanj", Latitude = "44.36556000", Longitude = "19.36194000" },
-                        new() { Id = 20, Name = "Lešnica", Latitude = "44.65250000", Longitude = "19.31000000" },
-                        new() { Id = 21, Name = "Lipnički Šor", Latitude = "44.58058000", Longitude = "19.26572000" },
-                        new() { Id = 22, Name = "Lipolist", Latitude = "44.69783000", Longitude = "19.50101000" },
-                        new() { Id = 23, Name = "Ljubovija", Latitude = "44.18944000", Longitude = "19.37667000" },
-                        new() { Id = 24, Name = "Mačva", Latitude = "44.61472000", Longitude = "19.47222000" },
-                        new() { Id = 25, Name = "Majur", Latitude = "44.77105000", Longitude = "19.65512000" },
-                        new() { Id = 26, Name = "Mali Zvornik", Latitude = "44.37344000", Longitude = "19.10651000" },
-                        new() { Id = 27, Name = "Metković", Latitude = "44.85617000", Longitude = "19.54654000" },
-                        new() { Id = 28, Name = "Novo Selo", Latitude = "44.67041000", Longitude = "19.34495000" },
-                        new() { Id = 29, Name = "Petkovica", Latitude = "44.66627000", Longitude = "19.43923000" },
-                        new() { Id = 30, Name = "Pocerski Pričinović", Latitude = "44.72222000", Longitude = "19.70722000" },
-                        new() { Id = 31, Name = "Ribari", Latitude = "44.70961000", Longitude = "19.42472000" },
-                        new() { Id = 32, Name = "Rumska", Latitude = "44.57261000", Longitude = "19.58988000" },
-                        new() { Id = 33, Name = "Šabac", Latitude = "44.74667000", Longitude = "19.69000000" },
-                        new() { Id = 34, Name = "Salaš Crnobarski", Latitude = "44.82843000", Longitude = "19.39437000" },
-                        new() { Id = 35, Name = "Ševarice", Latitude = "44.86704000", Longitude = "19.66006000" },
-                        new() { Id = 36, Name = "Sinošević", Latitude = "44.61503000", Longitude = "19.63601000" },
-                        new() { Id = 37, Name = "Štitar", Latitude = "44.79415000", Longitude = "19.59529000" },
-                        new() { Id = 38, Name = "Tršić", Latitude = "44.49502000", Longitude = "19.26490000" },
-                        new() { Id = 39, Name = "Uzveće", Latitude = "44.87861000", Longitude = "19.60356000" },
-                        new() { Id = 40, Name = "Vladimirci", Latitude = "44.61472000", Longitude = "19.78528000" },
-                        new() { Id = 41, Name = "Zminjak", Latitude = "44.75711000", Longitude = "19.47070000" }
+                        new() { Id = 13, Name = "Drenovac", Latitude = "44.86649000", Longitude = "19.70943000" },
+                        new() { Id = 14, Name = "Dublje", Latitude = "44.80117000", Longitude = "19.50902000" },
+                        new() { Id = 15, Name = "Glušci", Latitude = "44.89021000", Longitude = "19.54913000" },
+                        new() { Id = 16, Name = "Jadranska Lešnica", Latitude = "44.59730000", Longitude = "19.35209000" },
+                        new() { Id = 17, Name = "Jarebice", Latitude = "44.53995000", Longitude = "19.42418000" },
+                        new() { Id = 18, Name = "Jelenča", Latitude = "44.72700000", Longitude = "19.73500000" },
+                        new() { Id = 19, Name = "Jevremovac", Latitude = "44.72172000", Longitude = "19.66364000" },
+                        new() { Id = 20, Name = "Joševa", Latitude = "44.58772000", Longitude = "19.40967000" },
+                        new() { Id = 21, Name = "Klenje", Latitude = "44.80794000", Longitude = "19.43508000" },
+                        new() { Id = 22, Name = "Koceljeva", Latitude = "44.46827000", Longitude = "19.81925000" },
+                        new() { Id = 23, Name = "Krivaja", Latitude = "44.55021000", Longitude = "19.59153000" },
+                        new() { Id = 24, Name = "Krupanj", Latitude = "44.36556000", Longitude = "19.36194000" },
+                        new() { Id = 25, Name = "Lešnica", Latitude = "44.65250000", Longitude = "19.31000000" },
+                        new() { Id = 26, Name = "Lipnički Šor", Latitude = "44.58058000", Longitude = "19.26572000" },
+                        new() { Id = 27, Name = "Lipolist", Latitude = "44.69783000", Longitude = "19.50101000" },
+                        new() { Id = 28, Name = "Ljubovija", Latitude = "44.18944000", Longitude = "19.37667000" },
+                        new() { Id = 29, Name = "Mačva", Latitude = "44.61472000", Longitude = "19.47222000" },
+                        new() { Id = 30, Name = "Majur", Latitude = "44.77105000", Longitude = "19.65512000" },
+                        new() { Id = 31, Name = "Mali Zvornik", Latitude = "44.37344000", Longitude = "19.10651000" },
+                        new() { Id = 32, Name = "Metković", Latitude = "44.85617000", Longitude = "19.54654000" },
+                        new() { Id = 33, Name = "Novo Selo", Latitude = "44.67041000", Longitude = "19.34495000" },
+                        new() { Id = 34, Name = "Petkovica", Latitude = "44.66627000", Longitude = "19.43923000" },
+                        new() { Id = 35, Name = "Pocerski Pričinović", Latitude = "44.72222000", Longitude = "19.70722000" },
+                        new() { Id = 36, Name = "Ribari", Latitude = "44.70961000", Longitude = "19.42472000" },
+                        new() { Id = 37, Name = "Rumska", Latitude = "44.57261000", Longitude = "19.58988000" },
+                        new() { Id = 38, Name = "Šabac", Latitude = "44.74667000", Longitude = "19.69000000" },
+                        new() { Id = 39, Name = "Salaš Crnobarski", Latitude = "44.82843000", Longitude = "19.39437000" },
+                        new() { Id = 40, Name = "Ševarice", Latitude = "44.86704000", Longitude = "19.66006000" },
+                        new() { Id = 41, Name = "Sinošević", Latitude = "44.61503000", Longitude = "19.63601000" },
+                        new() { Id = 42, Name = "Štitar", Latitude = "44.79415000", Longitude = "19.59529000" },
+                        new() { Id = 43, Name = "Tabanović", Latitude = "44.82018000", Longitude = "19.64128000" },
+                        new() { Id = 44, Name = "Tršić", Latitude = "44.49502000", Longitude = "19.26490000" },
+                        new() { Id = 45, Name = "Uzveće", Latitude = "44.87861000", Longitude = "19.60356000" },
+                        new() { Id = 46, Name = "Vladimirci", Latitude = "44.61472000", Longitude = "19.78528000" },
+                        new() { Id = 47, Name = "Zminjak", Latitude = "44.75711000", Longitude = "19.47070000" }
                     }
                 },
 
@@ -373,15 +382,15 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "17",
                     Iso3166_2 = "RS-17",
                     TimeZoneId = "Europe/Belgrade",
-                    Latitude = "42.38726820",
-                    Longitude = "21.72182130",
+                    Latitude = "43.88333333",
+                    Longitude = "20.35000000",
                     Type = "district",
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Čačak", Latitude = "43.89139000", Longitude = "20.34972000" },
                         new() { Id = 2, Name = "Gornji Milanovac", Latitude = "44.02603000", Longitude = "20.46152000" },
-                        new() { Id = 3, Name = "Ivanjica", Latitude = "43.58366500", Longitude = "20.21556940" },
-                        new() { Id = 4, Name = "Lučani", Latitude = "43.85854930", Longitude = "20.11661750" },
+                        new() { Id = 3, Name = "Ivanjica", Latitude = "43.57933000", Longitude = "20.23244000" },
+                        new() { Id = 4, Name = "Lučani", Latitude = "43.85830000", Longitude = "20.13966000" },
                         new() { Id = 5, Name = "Prislonica", Latitude = "43.95223000", Longitude = "20.43521000" }
                     }
                 },
@@ -393,19 +402,18 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "20",
                     Iso3166_2 = "RS-20",
                     TimeZoneId = "Europe/Belgrade",
-                    Latitude = "43.21781290",
-                    Longitude = "22.47957860",
+                    Latitude = "43.30000000",
+                    Longitude = "21.90000000",
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Aleksandrovo", Latitude = "45.63755000", Longitude = "20.59288000" },
-                        new() { Id = 2, Name = "Aleksinac", Latitude = "43.55255480", Longitude = "21.63113320" },
-                        new() { Id = 3, Name = "Doljevac", Latitude = "43.22262650", Longitude = "21.76288330" },
-                        new() { Id = 4, Name = "Gadžin Han", Latitude = "43.23053490", Longitude = "22.01312530" },
-                        new() { Id = 5, Name = "Merošina", Latitude = "43.30158010", Longitude = "21.52993050" },
-                        new() { Id = 6, Name = "Niš", Latitude = "43.32472000", Longitude = "21.90333000" },
-                        new() { Id = 7, Name = "Ražanj", Latitude = "43.70924730", Longitude = "21.41131260" },
-                        new() { Id = 8, Name = "Svrljig", Latitude = "43.46937580", Longitude = "21.80472770" }
+                        new() { Id = 1, Name = "Aleksinac", Latitude = "43.54310000", Longitude = "21.70285000" },
+                        new() { Id = 2, Name = "Doljevac", Latitude = "43.20000000", Longitude = "21.83333300" },
+                        new() { Id = 3, Name = "Gadžin Han", Latitude = "43.22319000", Longitude = "22.03321000" },
+                        new() { Id = 4, Name = "Merošina", Latitude = "43.28336000", Longitude = "21.72126000" },
+                        new() { Id = 5, Name = "Niš", Latitude = "43.32472000", Longitude = "21.90333000" },
+                        new() { Id = 6, Name = "Ražanj", Latitude = "43.67365000", Longitude = "21.54779000" },
+                        new() { Id = 7, Name = "Svrljig", Latitude = "43.41453000", Longitude = "22.12432000" }
                     }
                 },
 
@@ -422,9 +430,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Bačka Topola", Latitude = "45.81516000", Longitude = "19.63180000" },
-                        new() { Id = 2, Name = "Krivaja", Latitude = "44.55021000", Longitude = "19.59153000" },
-                        new() { Id = 3, Name = "Mali Iđoš", Latitude = "45.71406240", Longitude = "19.58678580" },
-                        new() { Id = 4, Name = "Subotica", Latitude = "46.10000000", Longitude = "19.66667000" }
+                        new() { Id = 2, Name = "Mali Iđoš", Latitude = "45.70672000", Longitude = "19.66664000" },
+                        new() { Id = 3, Name = "Subotica", Latitude = "46.10000000", Longitude = "19.66667000" }
                     }
                 },
 
@@ -440,28 +447,28 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Ada", Latitude = "45.78604090", Longitude = "19.84788560" },
+                        new() { Id = 1, Name = "Ada", Latitude = "45.80138889", Longitude = "20.12222222" },
                         new() { Id = 2, Name = "Adorjan", Latitude = "46.00333000", Longitude = "20.04007000" },
                         new() { Id = 3, Name = "Banatska Topola", Latitude = "45.67248000", Longitude = "20.46530000" },
                         new() { Id = 4, Name = "Banatsko Veliko Selo", Latitude = "45.81961000", Longitude = "20.60772000" },
                         new() { Id = 5, Name = "Bašaid", Latitude = "45.64102000", Longitude = "20.41434000" },
                         new() { Id = 6, Name = "Čoka", Latitude = "45.94250000", Longitude = "20.14333000" },
                         new() { Id = 7, Name = "Gornji Breg", Latitude = "45.91995000", Longitude = "20.01766000" },
-                        new() { Id = 8, Name = "Jazovo", Latitude = "45.89876000", Longitude = "20.22130000" },
-                        new() { Id = 9, Name = "Kanjiža", Latitude = "46.06667000", Longitude = "20.05000000" },
-                        new() { Id = 10, Name = "Kikinda", Latitude = "45.82972000", Longitude = "20.46528000" },
-                        new() { Id = 11, Name = "Mokrin", Latitude = "45.93362000", Longitude = "20.41215000" },
-                        new() { Id = 12, Name = "Mol", Latitude = "45.76457000", Longitude = "20.13286000" },
-                        new() { Id = 13, Name = "Nakovo", Latitude = "45.87503000", Longitude = "20.56709000" },
-                        new() { Id = 14, Name = "Novi Kneževac", Latitude = "46.05000000", Longitude = "20.10000000" },
-                        new() { Id = 15, Name = "Novi Kozarci", Latitude = "45.78241000", Longitude = "20.62289000" },
-                        new() { Id = 16, Name = "Ostojićevo", Latitude = "45.88863000", Longitude = "20.16642000" },
-                        new() { Id = 17, Name = "Padej", Latitude = "45.82756000", Longitude = "20.16279000" },
-                        new() { Id = 18, Name = "Rusko Selo", Latitude = "45.76291000", Longitude = "20.57117000" },
-                        new() { Id = 19, Name = "Sajan", Latitude = "45.84227000", Longitude = "20.27815000" },
-                        new() { Id = 20, Name = "Sanad", Latitude = "45.97596000", Longitude = "20.10816000" },
-                        new() { Id = 21, Name = "Senta", Latitude = "45.92750000", Longitude = "20.07722000" },
-                        new() { Id = 22, Name = "Tiszahegyes", Latitude = "45.82648000", Longitude = "20.31791000" }
+                        new() { Id = 8, Name = "Iđoš", Latitude = "45.82648000", Longitude = "20.31791000" },
+                        new() { Id = 9, Name = "Jazovo", Latitude = "45.89876000", Longitude = "20.22130000" },
+                        new() { Id = 10, Name = "Kanjiža", Latitude = "46.06667000", Longitude = "20.05000000" },
+                        new() { Id = 11, Name = "Kikinda", Latitude = "45.82972000", Longitude = "20.46528000" },
+                        new() { Id = 12, Name = "Mokrin", Latitude = "45.93362000", Longitude = "20.41215000" },
+                        new() { Id = 13, Name = "Mol", Latitude = "45.76457000", Longitude = "20.13286000" },
+                        new() { Id = 14, Name = "Nakovo", Latitude = "45.87503000", Longitude = "20.56709000" },
+                        new() { Id = 15, Name = "Novi Kneževac", Latitude = "46.05000000", Longitude = "20.10000000" },
+                        new() { Id = 16, Name = "Novi Kozarci", Latitude = "45.78241000", Longitude = "20.62289000" },
+                        new() { Id = 17, Name = "Ostojićevo", Latitude = "45.88863000", Longitude = "20.16642000" },
+                        new() { Id = 18, Name = "Padej", Latitude = "45.82756000", Longitude = "20.16279000" },
+                        new() { Id = 19, Name = "Rusko Selo", Latitude = "45.76291000", Longitude = "20.57117000" },
+                        new() { Id = 20, Name = "Sajan", Latitude = "45.84227000", Longitude = "20.27815000" },
+                        new() { Id = 21, Name = "Sanad", Latitude = "45.97596000", Longitude = "20.10816000" },
+                        new() { Id = 22, Name = "Senta", Latitude = "45.92750000", Longitude = "20.07722000" }
                     }
                 },
 
@@ -478,18 +485,19 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Biljača", Latitude = "42.35518000", Longitude = "21.74781000" },
-                        new() { Id = 2, Name = "Bosilegrad", Latitude = "42.50233740", Longitude = "22.41940440" },
-                        new() { Id = 3, Name = "Bujanovac", Latitude = "42.45675480", Longitude = "21.74726470" },
+                        new() { Id = 2, Name = "Bosilegrad", Latitude = "42.50111100", Longitude = "22.47406400" },
+                        new() { Id = 3, Name = "Bujanovac", Latitude = "42.45956000", Longitude = "21.76851000" },
                         new() { Id = 4, Name = "Miratovac", Latitude = "42.25846000", Longitude = "21.66456000" },
-                        new() { Id = 5, Name = "Preševo", Latitude = "42.31581340", Longitude = "21.57144860" },
+                        new() { Id = 5, Name = "Preševo", Latitude = "42.30673600", Longitude = "21.64987600" },
                         new() { Id = 6, Name = "Radovnica", Latitude = "42.43364000", Longitude = "22.22861000" },
                         new() { Id = 7, Name = "Rajince", Latitude = "42.37870000", Longitude = "21.69591000" },
                         new() { Id = 8, Name = "Samoljica", Latitude = "42.38445000", Longitude = "21.73708000" },
-                        new() { Id = 9, Name = "Surdulica", Latitude = "42.69008190", Longitude = "22.15599050" },
-                        new() { Id = 10, Name = "Trgovište", Latitude = "42.35659850", Longitude = "22.02351020" },
-                        new() { Id = 11, Name = "Vladičin Han", Latitude = "42.70738320", Longitude = "22.04413920" },
-                        new() { Id = 12, Name = "Vranje", Latitude = "42.55139000", Longitude = "21.90028000" },
-                        new() { Id = 13, Name = "Žujince", Latitude = "42.31568000", Longitude = "21.70212000" }
+                        new() { Id = 9, Name = "Sumulicë", Latitude = "42.38682000", Longitude = "21.73400000" },
+                        new() { Id = 10, Name = "Surdulica", Latitude = "42.69038000", Longitude = "22.17384000" },
+                        new() { Id = 11, Name = "Trgovište", Latitude = "42.36368000", Longitude = "22.08321000" },
+                        new() { Id = 12, Name = "Vladičin Han", Latitude = "42.70670200", Longitude = "22.06217400" },
+                        new() { Id = 13, Name = "Vranje", Latitude = "42.55139000", Longitude = "21.90028000" },
+                        new() { Id = 14, Name = "Žujince", Latitude = "42.31568000", Longitude = "21.70212000" }
                     }
                 },
 
@@ -520,11 +528,10 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Babušnica", Latitude = "43.06573340", Longitude = "22.38719690" },
-                        new() { Id = 2, Name = "Bela Palanka", Latitude = "43.21421070", Longitude = "22.29898440" },
-                        new() { Id = 3, Name = "Dimitrovgrad", Latitude = "43.02140830", Longitude = "22.73950980" },
-                        new() { Id = 4, Name = "Pirot", Latitude = "43.17528000", Longitude = "22.59278000" },
-                        new() { Id = 5, Name = "Sumulicë", Latitude = "42.38682000", Longitude = "21.73400000" }
+                        new() { Id = 1, Name = "Babušnica", Latitude = "43.06569000", Longitude = "22.41271000" },
+                        new() { Id = 2, Name = "Bela Palanka", Latitude = "43.22088000", Longitude = "22.31752000" },
+                        new() { Id = 3, Name = "Dimitrovgrad", Latitude = "43.01532000", Longitude = "22.78007000" },
+                        new() { Id = 4, Name = "Pirot", Latitude = "43.17528000", Longitude = "22.59278000" }
                     }
                 },
 
@@ -543,7 +550,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 1, Name = "Lugavčina", Latitude = "44.52314000", Longitude = "21.07083000" },
                         new() { Id = 2, Name = "Smederevo", Latitude = "44.66436000", Longitude = "20.92763000" },
                         new() { Id = 3, Name = "Smederevska Palanka", Latitude = "44.36548000", Longitude = "20.95885000" },
-                        new() { Id = 4, Name = "Velika Plana", Latitude = "44.32578760", Longitude = "20.97032280" }
+                        new() { Id = 4, Name = "Velika Plana", Latitude = "44.33505000", Longitude = "21.07682000" }
                     }
                 },
 
@@ -560,15 +567,11 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Ćuprija", Latitude = "43.92750000", Longitude = "21.37000000" },
-                        new() { Id = 2, Name = "Despotovac", Latitude = "44.09472620", Longitude = "21.39913490" },
-                        new() { Id = 3, Name = "Drenovac", Latitude = "44.86649000", Longitude = "19.70943000" },
-                        new() { Id = 4, Name = "Dublje", Latitude = "44.80117000", Longitude = "19.50902000" },
-                        new() { Id = 5, Name = "Duboka", Latitude = "44.52223000", Longitude = "21.76030000" },
-                        new() { Id = 6, Name = "Grabovac", Latitude = "44.60049000", Longitude = "20.08539000" },
-                        new() { Id = 7, Name = "Jagodina", Latitude = "43.97713000", Longitude = "21.26121000" },
-                        new() { Id = 8, Name = "Paraćin", Latitude = "43.86083000", Longitude = "21.40778000" },
-                        new() { Id = 9, Name = "Rekovac", Latitude = "43.86577250", Longitude = "21.02877540" },
-                        new() { Id = 10, Name = "Svilajnac", Latitude = "44.24526320", Longitude = "21.15803640" }
+                        new() { Id = 2, Name = "Despotovac", Latitude = "44.09412000", Longitude = "21.44342000" },
+                        new() { Id = 3, Name = "Jagodina", Latitude = "43.97713000", Longitude = "21.26121000" },
+                        new() { Id = 4, Name = "Paraćin", Latitude = "43.86083000", Longitude = "21.40778000" },
+                        new() { Id = 5, Name = "Rekovac", Latitude = "43.86331000", Longitude = "21.09298000" },
+                        new() { Id = 6, Name = "Svilajnac", Latitude = "44.23379000", Longitude = "21.19567000" }
                     }
                 },
 
@@ -599,12 +602,12 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Aleksandrovac", Latitude = "43.45989420", Longitude = "21.03087890" },
-                        new() { Id = 2, Name = "Brus", Latitude = "43.38376200", Longitude = "21.00656730" },
+                        new() { Id = 1, Name = "Aleksandrovac", Latitude = "43.45878000", Longitude = "21.04852000" },
+                        new() { Id = 2, Name = "Brus", Latitude = "43.38546000", Longitude = "21.03298000" },
                         new() { Id = 3, Name = "Ćićevac", Latitude = "43.71882000", Longitude = "21.44085000" },
                         new() { Id = 4, Name = "Kruševac", Latitude = "43.58000000", Longitude = "21.33389000" },
                         new() { Id = 5, Name = "Trstenik", Latitude = "43.61694000", Longitude = "21.00250000" },
-                        new() { Id = 6, Name = "Varvarin", Latitude = "43.72306940", Longitude = "21.34098520" }
+                        new() { Id = 6, Name = "Varvarin", Latitude = "43.72285000", Longitude = "21.36274000" }
                     }
                 },
 
@@ -620,12 +623,11 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Jarebice", Latitude = "44.53995000", Longitude = "19.42418000" },
-                        new() { Id = 2, Name = "Kraljevo", Latitude = "43.72583000", Longitude = "20.68944000" },
-                        new() { Id = 3, Name = "Novi Pazar", Latitude = "43.13667000", Longitude = "20.51222000" },
-                        new() { Id = 4, Name = "Raška", Latitude = "43.26694000", Longitude = "20.65278000" },
-                        new() { Id = 5, Name = "Tutin", Latitude = "42.99028000", Longitude = "20.33139000" },
-                        new() { Id = 6, Name = "Vrnjačka Banja", Latitude = "43.62725000", Longitude = "20.89634000" }
+                        new() { Id = 1, Name = "Kraljevo", Latitude = "43.72583000", Longitude = "20.68944000" },
+                        new() { Id = 2, Name = "Novi Pazar", Latitude = "43.13667000", Longitude = "20.51222000" },
+                        new() { Id = 3, Name = "Raška", Latitude = "43.26694000", Longitude = "20.65278000" },
+                        new() { Id = 4, Name = "Tutin", Latitude = "42.99028000", Longitude = "20.33139000" },
+                        new() { Id = 5, Name = "Vrnjačka Banja", Latitude = "43.62725000", Longitude = "20.89634000" }
                     }
                 },
 
@@ -641,13 +643,13 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Bač", Latitude = "45.35619150", Longitude = "19.14208630" },
+                        new() { Id = 1, Name = "Bač", Latitude = "45.39074000", Longitude = "19.23328000" },
                         new() { Id = 2, Name = "Bačka Palanka", Latitude = "45.24966000", Longitude = "19.39664000" },
                         new() { Id = 3, Name = "Bački Petrovac", Latitude = "45.36056000", Longitude = "19.59167000" },
                         new() { Id = 4, Name = "Bačko Gradište", Latitude = "45.53271000", Longitude = "20.03082000" },
                         new() { Id = 5, Name = "Bačko Petrovo Selo", Latitude = "45.70681000", Longitude = "20.07928000" },
                         new() { Id = 6, Name = "Bečej", Latitude = "45.61632000", Longitude = "20.03331000" },
-                        new() { Id = 7, Name = "Beočin", Latitude = "45.19420630", Longitude = "19.68125510" },
+                        new() { Id = 7, Name = "Beočin", Latitude = "45.20000000", Longitude = "19.73333300" },
                         new() { Id = 8, Name = "Čelarevo", Latitude = "45.26999000", Longitude = "19.52484000" },
                         new() { Id = 9, Name = "Čurug", Latitude = "45.47221000", Longitude = "20.06861000" },
                         new() { Id = 10, Name = "Despotovo", Latitude = "45.45983000", Longitude = "19.52653000" },
@@ -666,17 +668,16 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 23, Name = "Ravno Selo", Latitude = "45.44967000", Longitude = "19.62097000" },
                         new() { Id = 24, Name = "Rumenka", Latitude = "45.29400000", Longitude = "19.74306000" },
                         new() { Id = 25, Name = "Šajkaš", Latitude = "45.27315000", Longitude = "20.09051000" },
-                        new() { Id = 26, Name = "Srbobran", Latitude = "45.59515130", Longitude = "19.71831060" },
+                        new() { Id = 26, Name = "Srbobran", Latitude = "45.55174000", Longitude = "19.80226000" },
                         new() { Id = 27, Name = "Sremski Karlovci", Latitude = "45.20285000", Longitude = "19.93373000" },
                         new() { Id = 28, Name = "Stepanovićevo", Latitude = "45.41369000", Longitude = "19.70000000" },
-                        new() { Id = 29, Name = "Temerin", Latitude = "45.42817430", Longitude = "19.81379480" },
+                        new() { Id = 29, Name = "Temerin", Latitude = "45.41056000", Longitude = "19.90167000" },
                         new() { Id = 30, Name = "Titel", Latitude = "45.20611000", Longitude = "20.29444000" },
-                        new() { Id = 31, Name = "Turija", Latitude = "44.52273000", Longitude = "21.63945000" },
-                        new() { Id = 32, Name = "Veternik", Latitude = "45.25446000", Longitude = "19.75880000" },
-                        new() { Id = 33, Name = "Vilovo", Latitude = "45.24859000", Longitude = "20.15521000" },
-                        new() { Id = 34, Name = "Vrbas", Latitude = "45.57139000", Longitude = "19.64083000" },
-                        new() { Id = 35, Name = "Žabalj", Latitude = "45.37222000", Longitude = "20.06389000" },
-                        new() { Id = 36, Name = "Zmajevo", Latitude = "45.45408000", Longitude = "19.69050000" }
+                        new() { Id = 31, Name = "Veternik", Latitude = "45.25446000", Longitude = "19.75880000" },
+                        new() { Id = 32, Name = "Vilovo", Latitude = "45.24859000", Longitude = "20.15521000" },
+                        new() { Id = 33, Name = "Vrbas", Latitude = "45.57139000", Longitude = "19.64083000" },
+                        new() { Id = 34, Name = "Žabalj", Latitude = "45.37222000", Longitude = "20.06389000" },
+                        new() { Id = 35, Name = "Zmajevo", Latitude = "45.45408000", Longitude = "19.69050000" }
                     }
                 },
 
@@ -709,28 +710,29 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 15, Name = "Jermenovci", Latitude = "45.18635000", Longitude = "21.04550000" },
                         new() { Id = 16, Name = "Kovačica", Latitude = "45.11167000", Longitude = "20.62139000" },
                         new() { Id = 17, Name = "Kovin", Latitude = "44.74750000", Longitude = "20.97611000" },
-                        new() { Id = 18, Name = "Kuštilj", Latitude = "45.03487000", Longitude = "21.37989000" },
-                        new() { Id = 19, Name = "Lokve", Latitude = "45.15198000", Longitude = "21.03073000" },
-                        new() { Id = 20, Name = "Margita", Latitude = "45.21598000", Longitude = "21.17527000" },
-                        new() { Id = 21, Name = "Nikolinci", Latitude = "45.05245000", Longitude = "21.06695000" },
-                        new() { Id = 22, Name = "Opovo", Latitude = "45.05222000", Longitude = "20.43028000" },
-                        new() { Id = 23, Name = "Padina", Latitude = "45.11988000", Longitude = "20.72860000" },
-                        new() { Id = 24, Name = "Pančevo", Latitude = "44.87177000", Longitude = "20.64167000" },
-                        new() { Id = 25, Name = "Pavliš", Latitude = "45.10569000", Longitude = "21.23952000" },
-                        new() { Id = 26, Name = "Plandište", Latitude = "45.22722000", Longitude = "21.12167000" },
-                        new() { Id = 27, Name = "Sakule", Latitude = "45.14667000", Longitude = "20.48619000" },
-                        new() { Id = 28, Name = "Samoš", Latitude = "45.20255000", Longitude = "20.77392000" },
-                        new() { Id = 29, Name = "Sefkerin", Latitude = "45.00501000", Longitude = "20.48256000" },
-                        new() { Id = 30, Name = "Seleuš", Latitude = "45.12770000", Longitude = "20.91461000" },
-                        new() { Id = 31, Name = "Stari Lec", Latitude = "45.28401000", Longitude = "20.96433000" },
-                        new() { Id = 32, Name = "Uljma", Latitude = "45.04213000", Longitude = "21.15393000" },
-                        new() { Id = 33, Name = "Uzdin", Latitude = "45.20512000", Longitude = "20.62342000" },
-                        new() { Id = 34, Name = "Velika Greda", Latitude = "45.24376000", Longitude = "21.03498000" },
-                        new() { Id = 35, Name = "Veliki Gaj", Latitude = "45.28849000", Longitude = "21.17057000" },
-                        new() { Id = 36, Name = "Veliko Središte", Latitude = "45.17919000", Longitude = "21.40353000" },
-                        new() { Id = 37, Name = "Vladimirovac", Latitude = "45.03122000", Longitude = "20.86566000" },
-                        new() { Id = 38, Name = "Vlajkovac", Latitude = "45.07207000", Longitude = "21.19945000" },
-                        new() { Id = 39, Name = "Vršac", Latitude = "45.11667000", Longitude = "21.30361000" }
+                        new() { Id = 18, Name = "Kozjak", Latitude = "45.18264000", Longitude = "20.86381000" },
+                        new() { Id = 19, Name = "Kuštilj", Latitude = "45.03487000", Longitude = "21.37989000" },
+                        new() { Id = 20, Name = "Lokve", Latitude = "45.15198000", Longitude = "21.03073000" },
+                        new() { Id = 21, Name = "Margita", Latitude = "45.21598000", Longitude = "21.17527000" },
+                        new() { Id = 22, Name = "Nikolinci", Latitude = "45.05245000", Longitude = "21.06695000" },
+                        new() { Id = 23, Name = "Opovo", Latitude = "45.05222000", Longitude = "20.43028000" },
+                        new() { Id = 24, Name = "Padina", Latitude = "45.11988000", Longitude = "20.72860000" },
+                        new() { Id = 25, Name = "Pančevo", Latitude = "44.87177000", Longitude = "20.64167000" },
+                        new() { Id = 26, Name = "Pavliš", Latitude = "45.10569000", Longitude = "21.23952000" },
+                        new() { Id = 27, Name = "Plandište", Latitude = "45.22722000", Longitude = "21.12167000" },
+                        new() { Id = 28, Name = "Sakule", Latitude = "45.14667000", Longitude = "20.48619000" },
+                        new() { Id = 29, Name = "Samoš", Latitude = "45.20255000", Longitude = "20.77392000" },
+                        new() { Id = 30, Name = "Sefkerin", Latitude = "45.00501000", Longitude = "20.48256000" },
+                        new() { Id = 31, Name = "Seleuš", Latitude = "45.12770000", Longitude = "20.91461000" },
+                        new() { Id = 32, Name = "Stari Lec", Latitude = "45.28401000", Longitude = "20.96433000" },
+                        new() { Id = 33, Name = "Uljma", Latitude = "45.04213000", Longitude = "21.15393000" },
+                        new() { Id = 34, Name = "Uzdin", Latitude = "45.20512000", Longitude = "20.62342000" },
+                        new() { Id = 35, Name = "Velika Greda", Latitude = "45.24376000", Longitude = "21.03498000" },
+                        new() { Id = 36, Name = "Veliki Gaj", Latitude = "45.28849000", Longitude = "21.17057000" },
+                        new() { Id = 37, Name = "Veliko Središte", Latitude = "45.17919000", Longitude = "21.40353000" },
+                        new() { Id = 38, Name = "Vladimirovac", Latitude = "45.03122000", Longitude = "20.86566000" },
+                        new() { Id = 39, Name = "Vlajkovac", Latitude = "45.07207000", Longitude = "21.19945000" },
+                        new() { Id = 40, Name = "Vršac", Latitude = "45.11667000", Longitude = "21.30361000" }
                     }
                 },
 
@@ -759,30 +761,31 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 11, Name = "Jarak", Latitude = "44.91843000", Longitude = "19.75477000" },
                         new() { Id = 12, Name = "Klenak", Latitude = "44.78846000", Longitude = "19.71004000" },
                         new() { Id = 13, Name = "Krčedin", Latitude = "45.13871000", Longitude = "20.13308000" },
-                        new() { Id = 14, Name = "Ljukovo", Latitude = "45.02604000", Longitude = "20.02737000" },
-                        new() { Id = 15, Name = "Mačvanska Mitrovica", Latitude = "44.96739000", Longitude = "19.59314000" },
-                        new() { Id = 16, Name = "Nikinci", Latitude = "44.85017000", Longitude = "19.82321000" },
-                        new() { Id = 17, Name = "Nova Pazova", Latitude = "44.94366000", Longitude = "20.21931000" },
-                        new() { Id = 18, Name = "Novi Banovci", Latitude = "44.95691000", Longitude = "20.28076000" },
-                        new() { Id = 19, Name = "Novi Karlovci", Latitude = "45.07636000", Longitude = "20.17948000" },
-                        new() { Id = 20, Name = "Novi Slankamen", Latitude = "45.12554000", Longitude = "20.23914000" },
-                        new() { Id = 21, Name = "Pećinci", Latitude = "44.90889000", Longitude = "19.96639000" },
-                        new() { Id = 22, Name = "Platičevo", Latitude = "44.82213000", Longitude = "19.79487000" },
-                        new() { Id = 23, Name = "Putinci", Latitude = "44.99259000", Longitude = "19.97102000" },
-                        new() { Id = 24, Name = "Radenković", Latitude = "44.92191000", Longitude = "19.49543000" },
-                        new() { Id = 25, Name = "Ravnje", Latitude = "44.94326000", Longitude = "19.42280000" },
-                        new() { Id = 26, Name = "Ruma", Latitude = "45.00806000", Longitude = "19.82222000" },
-                        new() { Id = 27, Name = "Salaš Noćajski", Latitude = "44.94722000", Longitude = "19.58611000" },
-                        new() { Id = 28, Name = "Šašinci", Latitude = "44.96514000", Longitude = "19.74151000" },
-                        new() { Id = 29, Name = "Šid", Latitude = "45.14969220", Longitude = "19.12844990" },
-                        new() { Id = 30, Name = "Šimanovci", Latitude = "44.87393000", Longitude = "20.09175000" },
-                        new() { Id = 31, Name = "Sremska Mitrovica", Latitude = "44.97639000", Longitude = "19.61222000" },
-                        new() { Id = 32, Name = "Stara Pazova", Latitude = "44.98500000", Longitude = "20.16083000" },
-                        new() { Id = 33, Name = "Stari Banovci", Latitude = "44.98420000", Longitude = "20.28382000" },
-                        new() { Id = 34, Name = "Surduk", Latitude = "45.07118000", Longitude = "20.32510000" },
-                        new() { Id = 35, Name = "Višnjićevo", Latitude = "44.96731000", Longitude = "19.28993000" },
-                        new() { Id = 36, Name = "Vojka", Latitude = "44.93713000", Longitude = "20.15236000" },
-                        new() { Id = 37, Name = "Vrdnik", Latitude = "45.12174000", Longitude = "19.79227000" }
+                        new() { Id = 14, Name = "Kupinovo", Latitude = "44.70708000", Longitude = "20.04959000" },
+                        new() { Id = 15, Name = "Ljukovo", Latitude = "45.02604000", Longitude = "20.02737000" },
+                        new() { Id = 16, Name = "Mačvanska Mitrovica", Latitude = "44.96739000", Longitude = "19.59314000" },
+                        new() { Id = 17, Name = "Nikinci", Latitude = "44.85017000", Longitude = "19.82321000" },
+                        new() { Id = 18, Name = "Nova Pazova", Latitude = "44.94366000", Longitude = "20.21931000" },
+                        new() { Id = 19, Name = "Novi Banovci", Latitude = "44.95691000", Longitude = "20.28076000" },
+                        new() { Id = 20, Name = "Novi Karlovci", Latitude = "45.07636000", Longitude = "20.17948000" },
+                        new() { Id = 21, Name = "Novi Slankamen", Latitude = "45.12554000", Longitude = "20.23914000" },
+                        new() { Id = 22, Name = "Pećinci", Latitude = "44.90889000", Longitude = "19.96639000" },
+                        new() { Id = 23, Name = "Platičevo", Latitude = "44.82213000", Longitude = "19.79487000" },
+                        new() { Id = 24, Name = "Putinci", Latitude = "44.99259000", Longitude = "19.97102000" },
+                        new() { Id = 25, Name = "Radenković", Latitude = "44.92191000", Longitude = "19.49543000" },
+                        new() { Id = 26, Name = "Ravnje", Latitude = "44.94326000", Longitude = "19.42280000" },
+                        new() { Id = 27, Name = "Ruma", Latitude = "45.00806000", Longitude = "19.82222000" },
+                        new() { Id = 28, Name = "Salaš Noćajski", Latitude = "44.94722000", Longitude = "19.58611000" },
+                        new() { Id = 29, Name = "Šašinci", Latitude = "44.96514000", Longitude = "19.74151000" },
+                        new() { Id = 30, Name = "Šid", Latitude = "45.12762000", Longitude = "19.22530000" },
+                        new() { Id = 31, Name = "Šimanovci", Latitude = "44.87393000", Longitude = "20.09175000" },
+                        new() { Id = 32, Name = "Sremska Mitrovica", Latitude = "44.97639000", Longitude = "19.61222000" },
+                        new() { Id = 33, Name = "Stara Pazova", Latitude = "44.98500000", Longitude = "20.16083000" },
+                        new() { Id = 34, Name = "Stari Banovci", Latitude = "44.98420000", Longitude = "20.28382000" },
+                        new() { Id = 35, Name = "Surduk", Latitude = "45.07118000", Longitude = "20.32510000" },
+                        new() { Id = 36, Name = "Višnjićevo", Latitude = "44.96731000", Longitude = "19.28993000" },
+                        new() { Id = 37, Name = "Vojka", Latitude = "44.93713000", Longitude = "20.15236000" },
+                        new() { Id = 38, Name = "Vrdnik", Latitude = "45.12174000", Longitude = "19.79227000" }
                     }
                 },
 
@@ -793,19 +796,19 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "12",
                     Iso3166_2 = "RS-12",
                     TimeZoneId = "Europe/Belgrade",
-                    Latitude = "44.61780280",
-                    Longitude = "20.27718840",
+                    Latitude = "43.98333333",
+                    Longitude = "20.88333333",
                     Type = "district",
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Aranđelovac", Latitude = "44.30694000", Longitude = "20.56000000" },
                         new() { Id = 2, Name = "Batočina", Latitude = "44.15465720", Longitude = "21.02491300" },
-                        new() { Id = 3, Name = "Knić", Latitude = "43.92755740", Longitude = "20.67905830" },
+                        new() { Id = 3, Name = "Knić", Latitude = "43.92646000", Longitude = "20.71979000" },
                         new() { Id = 4, Name = "Kragujevac", Latitude = "44.01667000", Longitude = "20.91667000" },
                         new() { Id = 5, Name = "Lapovo", Latitude = "44.18424000", Longitude = "21.09727000" },
-                        new() { Id = 6, Name = "Rača", Latitude = "44.23344940", Longitude = "20.96074500" },
+                        new() { Id = 6, Name = "Rača", Latitude = "44.22687000", Longitude = "20.97891000" },
                         new() { Id = 7, Name = "Sokolovo Brdo", Latitude = "43.13694000", Longitude = "19.80556000" },
-                        new() { Id = 8, Name = "Topola", Latitude = "44.25204890", Longitude = "20.66863050" }
+                        new() { Id = 8, Name = "Topola", Latitude = "44.25313000", Longitude = "20.68331000" }
                     }
                 },
 
@@ -821,12 +824,11 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Blace", Latitude = "43.29874190", Longitude = "21.24844850" },
+                        new() { Id = 1, Name = "Blace", Latitude = "43.29889000", Longitude = "21.28333000" },
                         new() { Id = 2, Name = "Ðurići", Latitude = "43.82533000", Longitude = "19.41233000" },
-                        new() { Id = 3, Name = "Kupinovo", Latitude = "44.70708000", Longitude = "20.04959000" },
-                        new() { Id = 4, Name = "Kuršumlija", Latitude = "43.13784280", Longitude = "21.24309210" },
-                        new() { Id = 5, Name = "Prokuplje", Latitude = "43.23417000", Longitude = "21.58806000" },
-                        new() { Id = 6, Name = "Žitorađa", Latitude = "43.18492750", Longitude = "21.61641320" }
+                        new() { Id = 3, Name = "Kuršumlija", Latitude = "43.14194000", Longitude = "21.27806000" },
+                        new() { Id = 4, Name = "Prokuplje", Latitude = "43.23417000", Longitude = "21.58806000" },
+                        new() { Id = 5, Name = "Žitorađa", Latitude = "43.19091000", Longitude = "21.71448000" }
                     }
                 },
 
@@ -863,7 +865,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 4, Name = "Doroslovo", Latitude = "45.60699000", Longitude = "19.18868000" },
                         new() { Id = 5, Name = "Gakovo", Latitude = "45.90078000", Longitude = "19.06138000" },
                         new() { Id = 6, Name = "Kolut", Latitude = "45.89292000", Longitude = "18.92760000" },
-                        new() { Id = 7, Name = "Kula", Latitude = "45.60706310", Longitude = "19.46056640" },
+                        new() { Id = 7, Name = "Kula", Latitude = "45.60861000", Longitude = "19.52556000" },
                         new() { Id = 8, Name = "Kupusina", Latitude = "45.73759000", Longitude = "19.01082000" },
                         new() { Id = 9, Name = "Odžaci", Latitude = "45.50206560", Longitude = "19.20487140" },
                         new() { Id = 10, Name = "Prigrevica", Latitude = "45.67636000", Longitude = "19.08809000" },
@@ -886,11 +888,10 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Boljevac", Latitude = "43.83114320", Longitude = "21.92158620" },
-                        new() { Id = 2, Name = "Boljevci", Latitude = "44.72355000", Longitude = "20.22348000" },
-                        new() { Id = 3, Name = "Knjazevac", Latitude = "43.56634000", Longitude = "22.25701000" },
-                        new() { Id = 4, Name = "Sokobanja", Latitude = "43.63431460", Longitude = "21.82442590" },
-                        new() { Id = 5, Name = "Zaječar", Latitude = "43.69917000", Longitude = "21.98778000" }
+                        new() { Id = 1, Name = "Boljevac", Latitude = "43.83081000", Longitude = "21.95910000" },
+                        new() { Id = 2, Name = "Knjazevac", Latitude = "43.56634000", Longitude = "22.25701000" },
+                        new() { Id = 3, Name = "Sokobanja", Latitude = "43.64429800", Longitude = "21.87119800" },
+                        new() { Id = 4, Name = "Zaječar", Latitude = "43.90358000", Longitude = "22.26405000" }
                     }
                 },
 
@@ -909,10 +910,10 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 1, Name = "Arilje", Latitude = "43.75306000", Longitude = "20.09556000" },
                         new() { Id = 2, Name = "Bajina Bašta", Latitude = "43.97083000", Longitude = "19.56750000" },
                         new() { Id = 3, Name = "Čajetina", Latitude = "43.74977000", Longitude = "19.71273000" },
-                        new() { Id = 4, Name = "Kosjerić", Latitude = "43.99992150", Longitude = "19.89156760" },
-                        new() { Id = 5, Name = "Nova Varoš", Latitude = "43.46568110", Longitude = "19.76736470" },
+                        new() { Id = 4, Name = "Kosjerić", Latitude = "43.99751000", Longitude = "19.90693000" },
+                        new() { Id = 5, Name = "Nova Varoš", Latitude = "43.46052000", Longitude = "19.81848000" },
                         new() { Id = 6, Name = "Osječenik", Latitude = "43.14528000", Longitude = "19.85889000" },
-                        new() { Id = 7, Name = "Požega", Latitude = "43.84033580", Longitude = "19.99691900" },
+                        new() { Id = 7, Name = "Požega", Latitude = "43.84660000", Longitude = "20.03580000" },
                         new() { Id = 8, Name = "Priboj", Latitude = "43.58306000", Longitude = "19.52519000" },
                         new() { Id = 9, Name = "Prijepolje", Latitude = "43.38996000", Longitude = "19.64870000" },
                         new() { Id = 10, Name = "Sjenica", Latitude = "43.27306000", Longitude = "19.99944000" },

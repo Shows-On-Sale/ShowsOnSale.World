@@ -53,7 +53,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "フランス領ポリネシア",
                 ["it"] = "Polinesia Francese",
                 ["zh-CN"] = "法属波利尼西亚",
-                ["tr"] = "Fransiz Polinezyasi",
+                ["tr"] = "Fransız Polinezyası",
                 ["ru"] = "Французская Полинезия",
                 ["uk"] = "Французька Полінезія",
                 ["pl"] = "Polinezja Francuska",
@@ -69,17 +69,17 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Austral Islands",
                     StateCode = "01",
                     Iso3166_2 = "PF-01",
-                    TimeZoneId = "Pacific/Gambier",
+                    TimeZoneId = "Pacific/Tahiti",
                     Latitude = "-23.36556170",
                     Longitude = "-149.46208160",
                     Type = "division",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Raivavae", Latitude = "-23.86946330", Longitude = "-147.73244720" },
+                        new() { Id = 1, Name = "Raivavae", Latitude = "-23.87000000", Longitude = "-147.64916700" },
                         new() { Id = 2, Name = "Rapa", Latitude = "-27.60822390", Longitude = "-144.38427770" },
-                        new() { Id = 3, Name = "Rimatara", Latitude = "-22.64382540", Longitude = "-152.83120520" },
-                        new() { Id = 4, Name = "Rurutu", Latitude = "-22.46958690", Longitude = "-151.39113710" },
-                        new() { Id = 5, Name = "Tubuai", Latitude = "-23.36850430", Longitude = "-149.54496480" }
+                        new() { Id = 3, Name = "Rimatara", Latitude = "-22.65138900", Longitude = "-152.80444400" },
+                        new() { Id = 4, Name = "Rurutu", Latitude = "-22.45111100", Longitude = "-151.34194400" },
+                        new() { Id = 5, Name = "Tubuai", Latitude = "-23.37305600", Longitude = "-149.47194400" }
                     }
                 },
 
@@ -89,19 +89,19 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Leeward Islands",
                     StateCode = "02",
                     Iso3166_2 = "PF-02",
-                    TimeZoneId = "Pacific/Gambier",
+                    TimeZoneId = "Pacific/Tahiti",
                     Latitude = "-16.63083480",
                     Longitude = "-151.50391590",
                     Type = "division",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Bora-Bora", Latitude = "-16.39169250", Longitude = "-151.93003350" },
+                        new() { Id = 1, Name = "Bora-Bora", Latitude = "-16.48194400", Longitude = "-151.75000000" },
                         new() { Id = 2, Name = "Huahine", Latitude = "-16.75212330", Longitude = "-151.07889500" },
-                        new() { Id = 3, Name = "Maupiti", Latitude = "-16.31438490", Longitude = "-154.79908630" },
-                        new() { Id = 4, Name = "Tahaa", Latitude = "-16.61957120", Longitude = "-151.57215390" },
-                        new() { Id = 5, Name = "Taputapuatea", Latitude = "-16.82062470", Longitude = "-151.47741330" },
+                        new() { Id = 3, Name = "Maupiti", Latitude = "-16.44194400", Longitude = "-152.26861100" },
+                        new() { Id = 4, Name = "Tahaa", Latitude = "-16.60722200", Longitude = "-151.48750000" },
+                        new() { Id = 5, Name = "Taputapuatea", Latitude = "-16.84650000", Longitude = "-151.38010000" },
                         new() { Id = 6, Name = "Tumaraa", Latitude = "-16.82985330", Longitude = "-151.53381840" },
-                        new() { Id = 7, Name = "Uturoa", Latitude = "-16.73858290", Longitude = "-151.49549020" }
+                        new() { Id = 7, Name = "Uturoa", Latitude = "-16.72388900", Longitude = "-151.45055600" }
                     }
                 },
 
@@ -118,11 +118,11 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Fatu-Hiva", Latitude = "-10.48604740", Longitude = "-138.69188860" },
-                        new() { Id = 2, Name = "Hiva-Oa", Latitude = "-9.72631690", Longitude = "-139.30998880" },
-                        new() { Id = 3, Name = "Nuku-Hiva", Latitude = "-8.41030010", Longitude = "-141.02327110" },
-                        new() { Id = 4, Name = "Tahuata", Latitude = "-9.95732410", Longitude = "-139.16563470" },
-                        new() { Id = 5, Name = "Ua-Huka", Latitude = "-8.90967990", Longitude = "-139.63171970" },
-                        new() { Id = 6, Name = "Ua-Pou", Latitude = "-9.40892440", Longitude = "-140.15553770" }
+                        new() { Id = 2, Name = "Hiva-Oa", Latitude = "-9.77527800", Longitude = "-139.01750000" },
+                        new() { Id = 3, Name = "Nuku-Hiva", Latitude = "-8.85861100", Longitude = "-140.12166700" },
+                        new() { Id = 4, Name = "Tahuata", Latitude = "-9.95166700", Longitude = "-139.07777800" },
+                        new() { Id = 5, Name = "Ua-Huka", Latitude = "-8.90944400", Longitude = "-139.55000000" },
+                        new() { Id = 6, Name = "Ua-Pou", Latitude = "-9.39527800", Longitude = "-140.06416700" }
                     }
                 },
 
@@ -132,28 +132,28 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Tuamotu-Gambier",
                     StateCode = "04",
                     Iso3166_2 = "PF-04",
-                    TimeZoneId = "Pacific/Gambier",
+                    TimeZoneId = "Pacific/Tahiti",
                     Latitude = "-18.80276870",
                     Longitude = "-141.90549290",
                     Type = "division",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Anaa", Latitude = "-17.41194390", Longitude = "-145.66284990" },
+                        new() { Id = 1, Name = "Anaa", Latitude = "-17.41109000", Longitude = "-145.49414000" },
                         new() { Id = 2, Name = "Arutua", Latitude = "-15.31203340", Longitude = "-146.91262850" },
-                        new() { Id = 3, Name = "Fakarava", Latitude = "-16.29845160", Longitude = "-145.92218890" },
+                        new() { Id = 3, Name = "Fakarava", Latitude = "-16.29510000", Longitude = "-145.61966000" },
                         new() { Id = 4, Name = "Fangatau", Latitude = "-15.82097880", Longitude = "-140.90810600" },
                         new() { Id = 5, Name = "Gambier", Latitude = "-23.10088440", Longitude = "-135.07922550" },
-                        new() { Id = 6, Name = "Hao", Latitude = "-18.74532930", Longitude = "-145.33383850" },
-                        new() { Id = 7, Name = "Hikueru", Latitude = "-17.58767480", Longitude = "-142.69120590" },
-                        new() { Id = 8, Name = "Makemo", Latitude = "-16.59334420", Longitude = "-144.01756280" },
+                        new() { Id = 6, Name = "Hao", Latitude = "-18.25777800", Longitude = "-140.87333300" },
+                        new() { Id = 7, Name = "Hikueru", Latitude = "-17.59277800", Longitude = "-142.60250000" },
+                        new() { Id = 8, Name = "Makemo", Latitude = "-16.59836000", Longitude = "-143.72349000" },
                         new() { Id = 9, Name = "Manihi", Latitude = "-14.39757810", Longitude = "-146.12217070" },
                         new() { Id = 10, Name = "Napuka", Latitude = "-14.17342310", Longitude = "-141.30676690" },
-                        new() { Id = 11, Name = "Nukutavake", Latitude = "-18.97808660", Longitude = "-139.29284520" },
+                        new() { Id = 11, Name = "Nukutavake", Latitude = "-19.28076000", Longitude = "-138.78556000" },
                         new() { Id = 12, Name = "Puka-Puka", Latitude = "-14.81902510", Longitude = "-138.86100870" },
                         new() { Id = 13, Name = "Rangiroa", Latitude = "-15.12282920", Longitude = "-147.91140150" },
-                        new() { Id = 14, Name = "Reao", Latitude = "-18.51946500", Longitude = "-136.46088500" },
-                        new() { Id = 15, Name = "Takaroa", Latitude = "-14.67263940", Longitude = "-145.22680410" },
-                        new() { Id = 16, Name = "Tatakoto", Latitude = "-17.34173160", Longitude = "-138.47584630" },
+                        new() { Id = 14, Name = "Reao", Latitude = "-18.46647000", Longitude = "-136.46328000" },
+                        new() { Id = 15, Name = "Takaroa", Latitude = "-14.45055600", Longitude = "-144.96250000" },
+                        new() { Id = 16, Name = "Tatakoto", Latitude = "-17.33972200", Longitude = "-138.39305600" },
                         new() { Id = 17, Name = "Tureia", Latitude = "-20.82803180", Longitude = "-138.58163900" }
                     }
                 },
@@ -164,25 +164,25 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Windward Islands",
                     StateCode = "05",
                     Iso3166_2 = "PF-05",
-                    TimeZoneId = "Pacific/Gambier",
+                    TimeZoneId = "Pacific/Tahiti",
                     Latitude = "-17.68734390",
                     Longitude = "-149.44516810",
                     Type = "division",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Arue", Latitude = "-17.27738940", Longitude = "-149.87199430" },
-                        new() { Id = 2, Name = "Faaa", Latitude = "-17.58391940", Longitude = "-149.64609260" },
-                        new() { Id = 3, Name = "Hitiaa O Te Ra", Latitude = "-17.59142580", Longitude = "-149.47324810" },
-                        new() { Id = 4, Name = "Mahina", Latitude = "-17.55747420", Longitude = "-149.51647820" },
-                        new() { Id = 5, Name = "Moorea-Maiao", Latitude = "-17.57566530", Longitude = "-150.86188770" },
+                        new() { Id = 1, Name = "Arue", Latitude = "-17.52764000", Longitude = "-149.53437000" },
+                        new() { Id = 2, Name = "Faaa", Latitude = "-17.55000000", Longitude = "-149.60000000" },
+                        new() { Id = 3, Name = "Hitiaa O Te Ra", Latitude = "-17.60000000", Longitude = "-149.30000000" },
+                        new() { Id = 4, Name = "Mahina", Latitude = "-17.50648000", Longitude = "-149.48899000" },
+                        new() { Id = 5, Name = "Moorea-Maiao", Latitude = "-17.53027800", Longitude = "-149.83805600" },
                         new() { Id = 6, Name = "Paea", Latitude = "-17.69616980", Longitude = "-149.58969660" },
                         new() { Id = 7, Name = "Papara", Latitude = "-17.71187630", Longitude = "-149.59042950" },
-                        new() { Id = 8, Name = "Papeete", Latitude = "-17.55713870", Longitude = "-149.59660090" },
-                        new() { Id = 9, Name = "Pirae", Latitude = "-17.56986380", Longitude = "-149.56352800" },
+                        new() { Id = 8, Name = "Papeete", Latitude = "-17.53972200", Longitude = "-149.56888900" },
+                        new() { Id = 9, Name = "Pirae", Latitude = "-17.52444400", Longitude = "-149.52305600" },
                         new() { Id = 10, Name = "Punaauia", Latitude = "-17.61796960", Longitude = "-149.63102240" },
                         new() { Id = 11, Name = "Taiarapu-Est", Latitude = "-17.75551280", Longitude = "-149.39533960" },
                         new() { Id = 12, Name = "Taiarapu-Ouest", Latitude = "-17.81004520", Longitude = "-149.32700520" },
-                        new() { Id = 13, Name = "Teva I Uta", Latitude = "-17.72250080", Longitude = "-149.48196150" }
+                        new() { Id = 13, Name = "Teva I Uta", Latitude = "-17.73956000", Longitude = "-149.40917000" }
                     }
                 }
             }

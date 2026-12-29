@@ -16,7 +16,7 @@ namespace ShowsOnSale.World.Data.Countries
             Iso3 = "PCN",
             Iso2 = "PN",
             NumericCode = "612",
-            PhoneCode = "870",
+            PhoneCode = "64",
             Capital = "Adamstown",
             Currency = "NZD",
             CurrencyName = "New Zealand dollar",
@@ -34,7 +34,7 @@ namespace ShowsOnSale.World.Data.Countries
             EmojiU = "U+1F1F5 U+1F1F3",
             Timezones = new()
             {
-                new() { ZoneName = "Pacific/Pitcairn", GmtOffset = -28800, GmtOffsetName = "UTC-08:00", Abbreviation = "PST", TzName = "Pacific Standard Time (North America" }
+                new() { ZoneName = "Pacific/Pitcairn", GmtOffset = -28800, GmtOffsetName = "UTC-08:00", Abbreviation = "PST", TzName = "Pitcairn Time" }
             },
             Translations = new()
             {
@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "ピトケアン",
                 ["it"] = "Isole Pitcairn",
                 ["zh-CN"] = "皮特凯恩群岛",
-                ["tr"] = "Pitcairn Adalari",
+                ["tr"] = "Pitcairn Adaları",
                 ["ru"] = "Остров Питкэрн",
                 ["uk"] = "Острів Піткерн",
                 ["pl"] = "Wyspa Pitcairn",

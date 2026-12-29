@@ -176,10 +176,9 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 15, Name = "Riviere Des Creoles", Latitude = "-20.39084000", Longitude = "57.69696000" },
                         new() { Id = 16, Name = "Rose Belle", Latitude = "-20.40028000", Longitude = "57.59667000" },
                         new() { Id = 17, Name = "Saint Hubert", Latitude = "-20.36417000", Longitude = "57.63833000" },
-                        new() { Id = 18, Name = "Seizieme Mille", Latitude = "-20.34211100", Longitude = "57.54924400" },
-                        new() { Id = 19, Name = "Trois Boutiques", Latitude = "-20.45046100", Longitude = "57.64682900" },
-                        new() { Id = 20, Name = "Union Park", Latitude = "-20.38629400", Longitude = "57.58068000" },
-                        new() { Id = 21, Name = "Vieux Grand Port", Latitude = "-20.37406600", Longitude = "57.71607700" }
+                        new() { Id = 18, Name = "Trois Boutiques", Latitude = "-20.45046100", Longitude = "57.64682900" },
+                        new() { Id = 19, Name = "Union Park", Latitude = "-20.38629400", Longitude = "57.58068000" },
+                        new() { Id = 20, Name = "Vieux Grand Port", Latitude = "-20.37406600", Longitude = "57.71607700" }
                     }
                 },
 
@@ -279,7 +278,8 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 17, Name = "Phoenix", Latitude = "-20.28584460", Longitude = "57.50291860" },
                         new() { Id = 18, Name = "Quatre Bornes", Latitude = "-20.26381000", Longitude = "57.47910000" },
                         new() { Id = 19, Name = "Rose Hill", Latitude = "-20.24347800", Longitude = "57.46985500" },
-                        new() { Id = 20, Name = "Vacoas", Latitude = "-20.29806000", Longitude = "57.47833000" }
+                        new() { Id = 20, Name = "Seizieme Mille", Latitude = "-20.34211100", Longitude = "57.54924400" },
+                        new() { Id = 21, Name = "Vacoas", Latitude = "-20.29806000", Longitude = "57.47833000" }
                     }
                 },
 

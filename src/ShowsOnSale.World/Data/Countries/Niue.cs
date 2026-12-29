@@ -56,7 +56,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["uk"] = "Ніуе",
                 ["pl"] = "Niue",
                 ["hi"] = "नियू",
-                ["ar"] = "نيو"
+                ["ar"] = "نيوي"
             },
             States = new()
             {

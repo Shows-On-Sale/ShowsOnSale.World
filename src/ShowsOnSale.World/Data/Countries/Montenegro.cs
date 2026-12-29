@@ -292,6 +292,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Petnjica", Latitude = "42.90966000", Longitude = "19.96364000" }
                     }
                 },
 
@@ -423,7 +424,7 @@ namespace ShowsOnSale.World.Data.Countries
                     {
                         new() { Id = 1, Name = "Dinoša", Latitude = "42.38333000", Longitude = "19.38333000" },
                         new() { Id = 2, Name = "Mataguži", Latitude = "42.35000000", Longitude = "19.41667000" },
-                        new() { Id = 3, Name = "Tuzi", Latitude = "42.36667000", Longitude = "19.40000000" }
+                        new() { Id = 3, Name = "Tuzi", Latitude = "42.36578000", Longitude = "19.32970000" }
                     }
                 },
 

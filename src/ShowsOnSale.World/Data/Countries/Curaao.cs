@@ -18,9 +18,9 @@ namespace ShowsOnSale.World.Data.Countries
             NumericCode = "531",
             PhoneCode = "599",
             Capital = "Willemstad",
-            Currency = "ANG",
-            CurrencyName = "Netherlands Antillean guilder",
-            CurrencySymbol = "ƒ",
+            Currency = "XCG",
+            CurrencyName = "Caribbean guilder",
+            CurrencySymbol = "Cg",
             Tld = ".cw",
             Native = "Curaçao",
             Region = "Americas",
@@ -53,7 +53,10 @@ namespace ShowsOnSale.World.Data.Countries
                 ["uk"] = "Кюрасао",
                 ["pl"] = "Curaçao",
                 ["hi"] = "कुराकाओ",
-                ["ar"] = "كوراساو"
+                ["ar"] = "كوراساو",
+                ["hr"] = "Curaçao",
+                ["es"] = "Curazao",
+                ["ja"] = "キュラソー"
             },
             States = new()
             {

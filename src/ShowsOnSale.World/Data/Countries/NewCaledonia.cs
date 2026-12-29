@@ -55,7 +55,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ru"] = "Новая Каледония",
                 ["uk"] = "Нова Каледонія",
                 ["pl"] = "Nowa Kaledonia",
-                ["hi"] = "नया केलडोनिया",
+                ["hi"] = "न्यू कैलेडोनिया",
                 ["ar"] = "كاليدونيا الجديدة"
             },
             States = new()
@@ -110,7 +110,7 @@ namespace ShowsOnSale.World.Data.Countries
                     {
                         new() { Id = 1, Name = "Bourail", Latitude = "-21.57010000", Longitude = "165.48040000" },
                         new() { Id = 2, Name = "Dumbéa", Latitude = "-22.15000000", Longitude = "166.45000000" },
-                        new() { Id = 3, Name = "Le Mont-Dore", Latitude = "-22.21570000", Longitude = "166.46650000" },
+                        new() { Id = 3, Name = "Le Mont-Dore", Latitude = "-22.27988000", Longitude = "166.58054000" },
                         new() { Id = 4, Name = "Nouméa", Latitude = "-22.27580000", Longitude = "166.45800000" },
                         new() { Id = 5, Name = "Païta", Latitude = "-22.13370000", Longitude = "166.35050000" }
                     }
