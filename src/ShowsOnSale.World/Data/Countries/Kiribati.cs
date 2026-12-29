@@ -34,7 +34,7 @@ namespace ShowsOnSale.World.Data.Countries
             EmojiU = "U+1F1F0 U+1F1EE",
             Timezones = new()
             {
-                new() { ZoneName = "Pacific/Enderbury", GmtOffset = 46800, GmtOffsetName = "UTC+13:00", Abbreviation = "PHOT", TzName = "Phoenix Island Time" },
+                new() { ZoneName = "Pacific/Kanton", GmtOffset = 46800, GmtOffsetName = "UTC+13:00", Abbreviation = "PHOT", TzName = "Phoenix Island Time" },
                 new() { ZoneName = "Pacific/Kiritimati", GmtOffset = 50400, GmtOffsetName = "UTC+14:00", Abbreviation = "LINT", TzName = "Line Islands Time" },
                 new() { ZoneName = "Pacific/Tarawa", GmtOffset = 43200, GmtOffsetName = "UTC+12:00", Abbreviation = "GILT", TzName = "Gilbert Island Time" }
             },
@@ -69,7 +69,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Gilbert",
                     StateCode = "G",
                     Iso3166_2 = "KI-G",
-                    TimeZoneId = "Pacific/Enderbury",
+                    TimeZoneId = "Pacific/Tarawa",
                     Latitude = "-1.23945560",
                     Longitude = "175.29694550",
                     Type = "island",
@@ -113,9 +113,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Line",
                     StateCode = "L",
                     Iso3166_2 = "KI-L",
-                    TimeZoneId = "Pacific/Enderbury",
-                    Latitude = "1.35897790",
-                    Longitude = "172.93112020",
+                    TimeZoneId = "Pacific/Kiritimati",
+                    Latitude = "1.94200000",
+                    Longitude = "-157.47400000",
                     Type = "island",
                     Cities = new()
                     {
@@ -135,7 +135,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Phoenix",
                     StateCode = "P",
                     Iso3166_2 = "KI-P",
-                    TimeZoneId = "Pacific/Enderbury",
+                    TimeZoneId = "Pacific/Kanton",
                     Latitude = "-3.72134440",
                     Longitude = "-170.71170520",
                     Type = "island",

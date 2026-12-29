@@ -22,7 +22,7 @@ namespace ShowsOnSale.World.Data.Countries
             CurrencyName = "North Korean Won",
             CurrencySymbol = "₩",
             Tld = ".kp",
-            Native = "북한",
+            Native = "조선",
             Region = "Asia",
             RegionId = 3,
             Subregion = "Eastern Asia",
@@ -44,7 +44,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["pt"] = "Coreia do Norte",
                 ["nl"] = "Noord-Korea",
                 ["hr"] = "Sjeverna Koreja",
-                ["fa"] = "کره جنوبی",
+                ["fa"] = "کرهٔ شمالی",
                 ["de"] = "Nordkorea",
                 ["es"] = "Corea del Norte",
                 ["fr"] = "Corée du Nord",
@@ -92,6 +92,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "metropolitan city",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Kaesŏng", Latitude = "37.97083000", Longitude = "126.55444000" }
                     }
                 },
 
@@ -127,6 +128,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "metropolitan city",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Namp’o", Latitude = "38.73750000", Longitude = "125.40778000" }
                     }
                 },
 
@@ -306,10 +308,9 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 2, Name = "Chaeryŏng-ŭp", Latitude = "38.39917000", Longitude = "125.61556000" },
                         new() { Id = 3, Name = "Changyŏn", Latitude = "38.25083000", Longitude = "125.09611000" },
                         new() { Id = 4, Name = "Haeju", Latitude = "38.04056000", Longitude = "125.71472000" },
-                        new() { Id = 5, Name = "Kaesŏng", Latitude = "37.97083000", Longitude = "126.55444000" },
-                        new() { Id = 6, Name = "Ongjin", Latitude = "37.93472000", Longitude = "125.36194000" },
-                        new() { Id = 7, Name = "Pyŏksŏng-ŭp", Latitude = "38.04750000", Longitude = "125.55667000" },
-                        new() { Id = 8, Name = "Yŏnan-ŭp", Latitude = "37.90889000", Longitude = "126.16111000" }
+                        new() { Id = 5, Name = "Ongjin", Latitude = "37.93472000", Longitude = "125.36194000" },
+                        new() { Id = 6, Name = "Pyŏksŏng-ŭp", Latitude = "38.04750000", Longitude = "125.55667000" },
+                        new() { Id = 7, Name = "Yŏnan-ŭp", Latitude = "37.90889000", Longitude = "126.16111000" }
                     }
                 },
 
@@ -326,13 +327,14 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Anju", Latitude = "39.61778000", Longitude = "125.66472000" },
-                        new() { Id = 2, Name = "Namp’o", Latitude = "38.73750000", Longitude = "125.40778000" },
+                        new() { Id = 2, Name = "Kaech’ŏn", Latitude = "39.70056000", Longitude = "125.89333000" },
                         new() { Id = 3, Name = "P’yŏngsŏng", Latitude = "39.24639000", Longitude = "125.87194000" },
                         new() { Id = 4, Name = "Sangsŏng-ni", Latitude = "39.16944000", Longitude = "126.88556000" },
                         new() { Id = 5, Name = "Sil-li", Latitude = "39.49472000", Longitude = "125.47361000" },
                         new() { Id = 6, Name = "Sinanju", Latitude = "39.59806000", Longitude = "125.60972000" },
                         new() { Id = 7, Name = "Sunch’ŏn", Latitude = "39.43167000", Longitude = "125.93278000" },
-                        new() { Id = 8, Name = "Yonggang-ŭp", Latitude = "38.85611000", Longitude = "125.42444000" }
+                        new() { Id = 8, Name = "Tŏkch’ŏn", Latitude = "39.75261000", Longitude = "126.25798000" },
+                        new() { Id = 9, Name = "Yonggang-ŭp", Latitude = "38.85611000", Longitude = "125.42444000" }
                     }
                 }
             }

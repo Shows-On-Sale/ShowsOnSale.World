@@ -27,7 +27,7 @@ namespace ShowsOnSale.World.Data.Countries
             RegionId = 1,
             Subregion = "Western Africa",
             SubregionId = 3,
-            Nationality = "Verdean",
+            Nationality = "Cape Verdean",
             Latitude = "16.00000000",
             Longitude = "-24.00000000",
             Emoji = "🇨🇻",
@@ -55,7 +55,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ru"] = "Кабо-Верде",
                 ["uk"] = "Кабо-Верде",
                 ["pl"] = "Republika Zielonego Przylądka",
-                ["hi"] = "ग्केप वर्ड",
+                ["hi"] = "केप वर्ड",
                 ["ar"] = "الرأس الأخضر"
             },
             States = new()
@@ -363,7 +363,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Calheta", Latitude = "15.18613000", Longitude = "-23.59228000" }
+                        new() { Id = 1, Name = "Calheta de São Miguel", Latitude = "15.18613000", Longitude = "-23.59228000" }
                     }
                 },
 

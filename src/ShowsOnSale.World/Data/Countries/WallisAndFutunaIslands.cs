@@ -43,7 +43,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["pt-BR"] = "Wallis e Futuna",
                 ["pt"] = "Wallis e Futuna",
                 ["nl"] = "Wallis en Futuna",
-                ["hr"] = "Wallis i Fortuna",
+                ["hr"] = "Wallis i Futuna",
                 ["fa"] = "والیس و فوتونا",
                 ["de"] = "Wallis und Futuna",
                 ["es"] = "Wallis y Futuna",
@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "ウォリス・フツナ",
                 ["it"] = "Wallis e Futuna",
                 ["zh-CN"] = "瓦利斯群岛和富图纳群岛",
-                ["tr"] = "Wallis Ve Futuna",
+                ["tr"] = "Wallis ve Futuna",
                 ["ru"] = "Острова Уоллис и Футуна",
                 ["uk"] = "Острови Уолліс і Футуна",
                 ["pl"] = "Wyspy Wallis i Futuna",
@@ -66,7 +66,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Id = 1,
                     Name = "Alo",
                     StateCode = "AL",
-                    Iso3166_2 = "",
+                    Iso3166_2 = "WF-AL",
                     TimeZoneId = "Pacific/Wallis",
                     Latitude = "-14.30938056",
                     Longitude = "-178.12355000",
@@ -82,7 +82,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Id = 2,
                     Name = "Sigave",
                     StateCode = "SG",
-                    Iso3166_2 = "",
+                    Iso3166_2 = "WF-SG",
                     TimeZoneId = "Pacific/Wallis",
                     Latitude = "-14.29610000",
                     Longitude = "-178.15850000",
@@ -98,14 +98,14 @@ namespace ShowsOnSale.World.Data.Countries
                     Id = 3,
                     Name = "Uvea",
                     StateCode = "UV",
-                    Iso3166_2 = "",
+                    Iso3166_2 = "WF-UV",
                     TimeZoneId = "Pacific/Wallis",
                     Latitude = "-13.28333333",
                     Longitude = "-176.20000000",
                     Type = "administrative precinct",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Mata Utu", Latitude = "-13.28333333", Longitude = "-176.18333333" }
+                        new() { Id = 1, Name = "Mata-Utu", Latitude = "-13.28333333", Longitude = "-176.18333333" }
                     }
                 }
             }

@@ -50,13 +50,13 @@ namespace ShowsOnSale.World.Data.Countries
                 ["fr"] = "Îles Heard-et-MacDonald",
                 ["ja"] = "ハード島とマクドナルド諸島",
                 ["it"] = "Isole Heard e McDonald",
-                ["zh-CN"] = "赫德·唐纳岛及麦唐纳岛",
-                ["tr"] = "Heard Adasi Ve Mcdonald Adalari",
+                ["zh-CN"] = "赫德岛和麦克唐纳群岛",
+                ["tr"] = "Heard Adası ve McDonald Adaları",
                 ["ru"] = "Остров Херд и острова Макдональд",
                 ["uk"] = "Острів Херд та острови Макдональд",
                 ["pl"] = "Wyspa Heard i Wyspy McDonalda",
                 ["hi"] = "हर्ड द्वीप और मैकडोनाल्ड द्वीप",
-                ["ar"] = "سمعت جزيرة وجزر ماكدونالد"
+                ["ar"] = "جزيرة هيرد وجزر ماكدونالد"
             },
             States = new()
             {

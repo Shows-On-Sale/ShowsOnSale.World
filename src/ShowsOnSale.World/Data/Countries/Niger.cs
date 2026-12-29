@@ -75,10 +75,10 @@ namespace ShowsOnSale.World.Data.Countries
                     {
                         new() { Id = 1, Name = "Agadez", Latitude = "16.97333000", Longitude = "7.99111000" },
                         new() { Id = 2, Name = "Alaghsas", Latitude = "17.01870000", Longitude = "8.01680000" },
-                        new() { Id = 3, Name = "Arlit", Latitude = "18.83409000", Longitude = "7.43327000" },
+                        new() { Id = 3, Name = "Arlit", Latitude = "18.73694444", Longitude = "7.38527778" },
                         new() { Id = 4, Name = "Bilma", Latitude = "18.68532000", Longitude = "12.91643000" },
-                        new() { Id = 5, Name = "Département de Bilma", Latitude = "20.50000000", Longitude = "13.25000000" },
-                        new() { Id = 6, Name = "Département de Tchirozérine", Latitude = "17.43293000", Longitude = "7.89321000" }
+                        new() { Id = 5, Name = "Bilma Department", Latitude = "20.50000000", Longitude = "13.25000000" },
+                        new() { Id = 6, Name = "Tchirozerine Department", Latitude = "17.43293000", Longitude = "7.89321000" }
                     }
                 },
 
@@ -94,11 +94,11 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Département de Diffa", Latitude = "13.66667000", Longitude = "12.50000000" },
-                        new() { Id = 2, Name = "Département de Maïné-Soroa", Latitude = "13.31206000", Longitude = "12.08321000" },
-                        new() { Id = 3, Name = "Département de Nguigmi", Latitude = "14.20753000", Longitude = "13.12177000" },
-                        new() { Id = 4, Name = "Diffa", Latitude = "13.31536000", Longitude = "12.61135000" },
-                        new() { Id = 5, Name = "Maïné Soroa", Latitude = "13.21139000", Longitude = "12.02410000" },
+                        new() { Id = 1, Name = "Diffa", Latitude = "13.31536000", Longitude = "12.61135000" },
+                        new() { Id = 2, Name = "Diffa Department", Latitude = "13.66667000", Longitude = "12.50000000" },
+                        new() { Id = 3, Name = "Maïné Soroa", Latitude = "13.21139000", Longitude = "12.02410000" },
+                        new() { Id = 4, Name = "Mainé-Soroa Department", Latitude = "13.31206000", Longitude = "12.08321000" },
+                        new() { Id = 5, Name = "N'guigmi Department", Latitude = "14.20753000", Longitude = "13.12177000" },
                         new() { Id = 6, Name = "Nguigmi", Latitude = "14.24953000", Longitude = "13.10921000" }
                     }
                 },
@@ -116,13 +116,13 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Boboye Department", Latitude = "13.08167000", Longitude = "2.91083000" },
-                        new() { Id = 2, Name = "Département de Dogondoutchi", Latitude = "13.50000000", Longitude = "4.00000000" },
-                        new() { Id = 3, Name = "Département de Dosso", Latitude = "12.83333000", Longitude = "3.33333000" },
-                        new() { Id = 4, Name = "Département de Gaya", Latitude = "11.95970000", Longitude = "3.46045000" },
-                        new() { Id = 5, Name = "Département de Loga", Latitude = "13.63333000", Longitude = "3.50000000" },
-                        new() { Id = 6, Name = "Dogondoutchi", Latitude = "13.64030000", Longitude = "4.02649000" },
-                        new() { Id = 7, Name = "Dosso", Latitude = "13.04900000", Longitude = "3.19370000" },
-                        new() { Id = 8, Name = "Gaya", Latitude = "11.88435000", Longitude = "3.44919000" }
+                        new() { Id = 2, Name = "Dogondoutchi", Latitude = "13.64030000", Longitude = "4.02649000" },
+                        new() { Id = 3, Name = "Dogondoutchi Department", Latitude = "13.50000000", Longitude = "4.00000000" },
+                        new() { Id = 4, Name = "Dosso", Latitude = "13.04900000", Longitude = "3.19370000" },
+                        new() { Id = 5, Name = "Dosso Department", Latitude = "12.83333000", Longitude = "3.33333000" },
+                        new() { Id = 6, Name = "Gaya", Latitude = "11.88435000", Longitude = "3.44919000" },
+                        new() { Id = 7, Name = "Gaya Department", Latitude = "11.95970000", Longitude = "3.46045000" },
+                        new() { Id = 8, Name = "Loga Department", Latitude = "13.63333000", Longitude = "3.50000000" }
                     }
                 },
 
@@ -140,15 +140,15 @@ namespace ShowsOnSale.World.Data.Countries
                     {
                         new() { Id = 1, Name = "Aguié", Latitude = "13.50601000", Longitude = "7.77863000" },
                         new() { Id = 2, Name = "Dakoro", Latitude = "14.51056000", Longitude = "6.76500000" },
-                        new() { Id = 3, Name = "Département d’Aguié", Latitude = "13.46976000", Longitude = "7.74219000" },
-                        new() { Id = 4, Name = "Département de Dakoro", Latitude = "14.75000000", Longitude = "7.00000000" },
-                        new() { Id = 5, Name = "Département de Mayahi", Latitude = "14.10000000", Longitude = "7.60000000" },
-                        new() { Id = 6, Name = "Département de Tessaoua", Latitude = "13.60000000", Longitude = "7.90000000" },
-                        new() { Id = 7, Name = "Guidan Roumdji Department", Latitude = "13.65750000", Longitude = "6.69583000" },
-                        new() { Id = 8, Name = "Madarounfa", Latitude = "13.28253000", Longitude = "7.15495000" },
-                        new() { Id = 9, Name = "Maradi", Latitude = "13.50000000", Longitude = "7.10174000" },
-                        new() { Id = 10, Name = "Mayahi", Latitude = "13.95532000", Longitude = "7.67122000" },
-                        new() { Id = 11, Name = "Tessaoua", Latitude = "13.75737000", Longitude = "7.98740000" },
+                        new() { Id = 3, Name = "Dakoro Department", Latitude = "14.75000000", Longitude = "7.00000000" },
+                        new() { Id = 4, Name = "Département d’Aguié", Latitude = "13.46976000", Longitude = "7.74219000" },
+                        new() { Id = 5, Name = "Guidan Roumdji Department", Latitude = "13.65750000", Longitude = "6.69583000" },
+                        new() { Id = 6, Name = "Madarounfa", Latitude = "13.28253000", Longitude = "7.15495000" },
+                        new() { Id = 7, Name = "Maradi", Latitude = "13.50000000", Longitude = "7.10174000" },
+                        new() { Id = 8, Name = "Mayahi", Latitude = "13.95532000", Longitude = "7.67122000" },
+                        new() { Id = 9, Name = "Mayahi Department", Latitude = "14.10000000", Longitude = "7.60000000" },
+                        new() { Id = 10, Name = "Tessaoua", Latitude = "13.75737000", Longitude = "7.98740000" },
+                        new() { Id = 11, Name = "Tessaoua Department", Latitude = "13.60000000", Longitude = "7.90000000" },
                         new() { Id = 12, Name = "Tibiri", Latitude = "13.56271000", Longitude = "7.04848000" }
                     }
                 },
@@ -181,21 +181,21 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Abalak", Latitude = "15.41618000", Longitude = "6.16975000" },
+                        new() { Id = 1, Name = "Abalak", Latitude = "15.45090000", Longitude = "6.27930000" },
                         new() { Id = 2, Name = "Birni N Konni", Latitude = "13.79599000", Longitude = "5.25026000" },
-                        new() { Id = 3, Name = "Bouza", Latitude = "14.42293000", Longitude = "6.04278000" },
-                        new() { Id = 4, Name = "Département d' Illéla", Latitude = "14.25000000", Longitude = "5.00000000" },
-                        new() { Id = 5, Name = "Département de Birni Nkonni", Latitude = "13.90000000", Longitude = "5.25000000" },
-                        new() { Id = 6, Name = "Département de Bouza", Latitude = "14.43333000", Longitude = "6.00000000" },
-                        new() { Id = 7, Name = "Département de Keïta", Latitude = "14.80000000", Longitude = "6.00000000" },
-                        new() { Id = 8, Name = "Département de Madaoua", Latitude = "13.99988000", Longitude = "6.10012000" },
-                        new() { Id = 9, Name = "Département de Tahoua", Latitude = "14.80000000", Longitude = "4.80000000" },
-                        new() { Id = 10, Name = "Département de Tchin-Tabaraden", Latitude = "15.86694000", Longitude = "5.71042000" },
-                        new() { Id = 11, Name = "Illéla", Latitude = "14.46050000", Longitude = "5.24370000" },
-                        new() { Id = 12, Name = "Keïta", Latitude = "14.75510000", Longitude = "5.77490000" },
-                        new() { Id = 13, Name = "Madaoua", Latitude = "14.07300000", Longitude = "5.96000000" },
-                        new() { Id = 14, Name = "Tahoua", Latitude = "14.88880000", Longitude = "5.26920000" },
-                        new() { Id = 15, Name = "Tchintabaraden", Latitude = "15.89690000", Longitude = "5.79850000" }
+                        new() { Id = 3, Name = "Birni-N'Konni Department", Latitude = "13.90000000", Longitude = "5.25000000" },
+                        new() { Id = 4, Name = "Bouza", Latitude = "14.42293000", Longitude = "6.04278000" },
+                        new() { Id = 5, Name = "Bouza Department", Latitude = "14.43333000", Longitude = "6.00000000" },
+                        new() { Id = 6, Name = "Illéla", Latitude = "14.46050000", Longitude = "5.24370000" },
+                        new() { Id = 7, Name = "Illela Department", Latitude = "14.25000000", Longitude = "5.00000000" },
+                        new() { Id = 8, Name = "Keïta", Latitude = "14.75510000", Longitude = "5.77490000" },
+                        new() { Id = 9, Name = "Keita Department", Latitude = "14.80000000", Longitude = "6.00000000" },
+                        new() { Id = 10, Name = "Madaoua", Latitude = "14.07300000", Longitude = "5.96000000" },
+                        new() { Id = 11, Name = "Madaoua Department", Latitude = "13.99988000", Longitude = "6.10012000" },
+                        new() { Id = 12, Name = "Tahoua", Latitude = "14.88880000", Longitude = "5.26920000" },
+                        new() { Id = 13, Name = "Tahoua Department", Latitude = "14.80000000", Longitude = "4.80000000" },
+                        new() { Id = 14, Name = "Tchintabaraden", Latitude = "15.89690000", Longitude = "5.79850000" },
+                        new() { Id = 15, Name = "Tchintabaraden Department", Latitude = "15.86694000", Longitude = "5.71042000" }
                     }
                 },
 
@@ -213,14 +213,14 @@ namespace ShowsOnSale.World.Data.Countries
                     {
                         new() { Id = 1, Name = "Ayorou", Latitude = "14.73075000", Longitude = "0.91739000" },
                         new() { Id = 2, Name = "Balleyara", Latitude = "13.72848000", Longitude = "2.87503000" },
-                        new() { Id = 3, Name = "Département de Filingué", Latitude = "14.31645000", Longitude = "3.23611000" },
-                        new() { Id = 4, Name = "Département de Ouallam", Latitude = "14.63333000", Longitude = "2.25000000" },
-                        new() { Id = 5, Name = "Département de Say", Latitude = "13.03579000", Longitude = "2.22112000" },
-                        new() { Id = 6, Name = "Filingué", Latitude = "14.35210000", Longitude = "3.31680000" },
-                        new() { Id = 7, Name = "Kollo", Latitude = "13.30430000", Longitude = "2.33900000" },
-                        new() { Id = 8, Name = "Kollo Department", Latitude = "13.57600000", Longitude = "2.45200000" },
-                        new() { Id = 9, Name = "Ouallam", Latitude = "14.31641000", Longitude = "2.08597000" },
-                        new() { Id = 10, Name = "Say", Latitude = "13.10070000", Longitude = "2.36890000" },
+                        new() { Id = 3, Name = "Filingué", Latitude = "14.35210000", Longitude = "3.31680000" },
+                        new() { Id = 4, Name = "Filingué Department", Latitude = "14.31645000", Longitude = "3.23611000" },
+                        new() { Id = 5, Name = "Kollo", Latitude = "13.30430000", Longitude = "2.33900000" },
+                        new() { Id = 6, Name = "Kollo Department", Latitude = "13.57600000", Longitude = "2.45200000" },
+                        new() { Id = 7, Name = "Ouallam", Latitude = "14.31641000", Longitude = "2.08597000" },
+                        new() { Id = 8, Name = "Ouallam Department", Latitude = "14.63333000", Longitude = "2.25000000" },
+                        new() { Id = 9, Name = "Say", Latitude = "13.10070000", Longitude = "2.36890000" },
+                        new() { Id = 10, Name = "Say Department", Latitude = "13.03579000", Longitude = "2.22112000" },
                         new() { Id = 11, Name = "Téra", Latitude = "14.00776000", Longitude = "0.75306000" },
                         new() { Id = 12, Name = "Tera Department", Latitude = "14.18600000", Longitude = "0.84300000" },
                         new() { Id = 13, Name = "Tillabéri", Latitude = "14.20711000", Longitude = "1.45418000" },
@@ -240,14 +240,14 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Département de Gouré", Latitude = "14.01618000", Longitude = "10.14722000" },
-                        new() { Id = 2, Name = "Département de Kantché", Latitude = "13.40000000", Longitude = "8.60000000" },
-                        new() { Id = 3, Name = "Département de Tânout", Latitude = "14.75000000", Longitude = "8.33333000" },
-                        new() { Id = 4, Name = "Gouré", Latitude = "13.98350000", Longitude = "10.27035000" },
-                        new() { Id = 5, Name = "Magaria", Latitude = "12.99826000", Longitude = "8.90991000" },
-                        new() { Id = 6, Name = "Matamey", Latitude = "13.42309000", Longitude = "8.47485000" },
-                        new() { Id = 7, Name = "Mirriah", Latitude = "13.70727000", Longitude = "9.15013000" },
-                        new() { Id = 8, Name = "Tanout", Latitude = "14.97089000", Longitude = "8.88786000" },
+                        new() { Id = 1, Name = "Gouré", Latitude = "13.98350000", Longitude = "10.27035000" },
+                        new() { Id = 2, Name = "Goure Department", Latitude = "14.01618000", Longitude = "10.14722000" },
+                        new() { Id = 3, Name = "Magaria", Latitude = "12.99826000", Longitude = "8.90991000" },
+                        new() { Id = 4, Name = "Matamey", Latitude = "13.42309000", Longitude = "8.47485000" },
+                        new() { Id = 5, Name = "Matameye Department", Latitude = "13.40000000", Longitude = "8.60000000" },
+                        new() { Id = 6, Name = "Mirriah", Latitude = "13.70727000", Longitude = "9.15013000" },
+                        new() { Id = 7, Name = "Tanout", Latitude = "14.97089000", Longitude = "8.88786000" },
+                        new() { Id = 8, Name = "Tanout Department", Latitude = "14.75000000", Longitude = "8.33333000" },
                         new() { Id = 9, Name = "Zinder", Latitude = "13.80716000", Longitude = "8.98810000" }
                     }
                 }

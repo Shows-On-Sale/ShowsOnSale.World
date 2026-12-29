@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "セントクリストファー・ネイビス",
                 ["it"] = "Saint Kitts e Nevis",
                 ["zh-CN"] = "圣基茨和尼维斯",
-                ["tr"] = "Saint Kitts Ve Nevis",
+                ["tr"] = "Saint Kitts ve Nevis",
                 ["ru"] = "Сент-Китс и Невис",
                 ["uk"] = "Сент-Кітс і Невіс",
                 ["pl"] = "Saint Kitts i Nevis",
@@ -120,6 +120,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "parish",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Basseterre", Latitude = "17.29550000", Longitude = "-62.72499000" }
                     }
                 },
 

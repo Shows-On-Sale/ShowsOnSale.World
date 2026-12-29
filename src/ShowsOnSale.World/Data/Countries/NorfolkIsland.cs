@@ -34,7 +34,7 @@ namespace ShowsOnSale.World.Data.Countries
             EmojiU = "U+1F1F3 U+1F1EB",
             Timezones = new()
             {
-                new() { ZoneName = "Pacific/Norfolk", GmtOffset = 43200, GmtOffsetName = "UTC+12:00", Abbreviation = "NFT", TzName = "Norfolk Time" }
+                new() { ZoneName = "Pacific/Norfolk", GmtOffset = 39600, GmtOffsetName = "UTC+11:00", Abbreviation = "NFT", TzName = "Norfolk Time" }
             },
             Translations = new()
             {
@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "ノーフォーク島",
                 ["it"] = "Isola Norfolk",
                 ["zh-CN"] = "诺福克岛",
-                ["tr"] = "Norfolk Adasi",
+                ["tr"] = "Norfolk Adası",
                 ["ru"] = "Остров Норфолк",
                 ["uk"] = "Острів Норфолк",
                 ["pl"] = "Wyspa Norfolk",

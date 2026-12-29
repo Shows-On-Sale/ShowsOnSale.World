@@ -52,11 +52,11 @@ namespace ShowsOnSale.World.Data.Countries
                 ["it"] = "Macao",
                 ["zh-CN"] = "中国澳门",
                 ["tr"] = "Makao",
-                ["ru"] = "Макао С.А.Р.",
-                ["uk"] = "САР Макао.",
-                ["pl"] = "Macau S.A.R.",
-                ["hi"] = "मकाऊ एस.ए.आर.",
-                ["ar"] = "ماكاو س."
+                ["ru"] = "Макао",
+                ["uk"] = "Макао",
+                ["pl"] = "Makau",
+                ["hi"] = "मकाऊ",
+                ["ar"] = "ماكاو"
             },
             States = new()
             {

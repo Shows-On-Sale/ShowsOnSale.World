@@ -284,8 +284,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "26",
                     Iso3166_2 = "SC-26",
                     TimeZoneId = "Indian/Mahe",
-                    Latitude = "-4.63000000",
-                    Longitude = "55.47000000",
+                    Latitude = "-4.60799000",
+                    Longitude = "55.46611000",
                     Type = "district",
                     Cities = new()
                     {
@@ -299,8 +299,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "27",
                     Iso3166_2 = "SC-27",
                     TimeZoneId = "Indian/Mahe",
-                    Latitude = "-4.63500000",
-                    Longitude = "55.47500000",
+                    Latitude = "-4.60222000",
+                    Longitude = "55.46315000",
                     Type = "district",
                     Cities = new()
                     {
@@ -466,8 +466,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "23",
                     Iso3166_2 = "SC-23",
                     TimeZoneId = "Indian/Mahe",
-                    Latitude = "-4.32508850",
-                    Longitude = "55.73120420",
+                    Latitude = "-4.78333333",
+                    Longitude = "55.51666667",
                     Type = "district",
                     Cities = new()
                     {

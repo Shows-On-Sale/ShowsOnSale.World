@@ -198,8 +198,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Aioun", Latitude = "16.66140000", Longitude = "-9.61490000" },
-                        new() { Id = 2, Name = "Ayoun el Atrous", Latitude = "16.66666667", Longitude = "-9.61666667" },
-                        new() { Id = 3, Name = "Togba", Latitude = "17.40000000", Longitude = "-10.36666667" }
+                        new() { Id = 2, Name = "Togba", Latitude = "17.40000000", Longitude = "-10.36666667" }
                     }
                 },
 
@@ -231,7 +230,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Dar-Naim", Latitude = "18.03333333", Longitude = "-15.96666667" },
+                        new() { Id = 1, Name = "Dar-Naim", Latitude = "18.10808000", Longitude = "-15.92666000" },
                         new() { Id = 2, Name = "Teyarett", Latitude = "18.12895720", Longitude = "-15.93778340" },
                         new() { Id = 3, Name = "Toujouonine", Latitude = "18.07169000", Longitude = "-15.90311000" }
                     }
@@ -284,9 +283,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Moudjeria", Latitude = "17.97955140", Longitude = "-13.39795340" },
-                        new() { Id = 2, Name = "Tichit", Latitude = "18.49686260", Longitude = "-12.12199350" },
-                        new() { Id = 3, Name = "Tijigja", Latitude = "18.51647870", Longitude = "-12.98264760" }
+                        new() { Id = 1, Name = "Moudjeria", Latitude = "17.88069400", Longitude = "-12.33255600" },
+                        new() { Id = 2, Name = "Tichit", Latitude = "18.44038900", Longitude = "-9.49411100" },
+                        new() { Id = 3, Name = "Tijigja", Latitude = "18.55475000", Longitude = "-11.43236111" }
                     }
                 },
 
@@ -305,8 +304,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 1, Name = "Ain Ben Tili", Latitude = "25.99444444", Longitude = "-9.55333333" },
                         new() { Id = 2, Name = "Chegga", Latitude = "25.37194444", Longitude = "-5.78666667" },
                         new() { Id = 3, Name = "Fderîck", Latitude = "22.67777778", Longitude = "-12.70750000" },
-                        new() { Id = 4, Name = "Zouérat", Latitude = "22.73444444", Longitude = "-12.47250000" },
-                        new() { Id = 5, Name = "Zouerate", Latitude = "22.73542000", Longitude = "-12.47134000" }
+                        new() { Id = 4, Name = "Zouérat", Latitude = "22.73542000", Longitude = "-12.47134000" }
                     }
                 },
 
