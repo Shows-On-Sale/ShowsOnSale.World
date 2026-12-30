@@ -55,7 +55,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ru"] = "Вануату",
                 ["uk"] = "Вануату",
                 ["pl"] = "Vanuatu",
-                ["hi"] = "वानुअतु",
+                ["hi"] = "वनुआतू",
                 ["ar"] = "فانواتو"
             },
             States = new()
@@ -90,6 +90,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "province",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Saratamata", Latitude = "-15.28625000", Longitude = "167.99125000" }
                     }
                 },
 

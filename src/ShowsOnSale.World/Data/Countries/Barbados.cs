@@ -131,8 +131,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "05",
                     Iso3166_2 = "BB-05",
                     TimeZoneId = "America/Barbados",
-                    Latitude = "13.18994630",
-                    Longitude = "-59.55921510",
+                    Latitude = "13.16666667",
+                    Longitude = "-59.48333333",
                     Type = "parish",
                     Cities = new()
                     {

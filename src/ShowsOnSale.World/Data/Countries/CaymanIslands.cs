@@ -34,7 +34,7 @@ namespace ShowsOnSale.World.Data.Countries
             EmojiU = "U+1F1F0 U+1F1FE",
             Timezones = new()
             {
-                new() { ZoneName = "America/Cayman", GmtOffset = -18000, GmtOffsetName = "UTC-05:00", Abbreviation = "EST", TzName = "Eastern Standard Time (North America" }
+                new() { ZoneName = "America/Cayman", GmtOffset = -18000, GmtOffsetName = "UTC-05:00", Abbreviation = "EST", TzName = "Eastern Standard Time (North America)" }
             },
             Translations = new()
             {
@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "ケイマン諸島",
                 ["it"] = "Isole Cayman",
                 ["zh-CN"] = "开曼群岛",
-                ["tr"] = "Cayman Adalari",
+                ["tr"] = "Cayman Adaları",
                 ["ru"] = "Каймановы острова",
                 ["uk"] = "Кайманові острови",
                 ["pl"] = "Kajmany",
@@ -73,7 +73,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Cayman Brac", Latitude = "19.71999700", Longitude = "-79.89072660" }
+                        new() { Id = 1, Name = "Cayman Brac", Latitude = "19.71388900", Longitude = "-79.80833300" }
                     }
                 },
 
@@ -89,10 +89,10 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Bodden Town", Latitude = "19.27966930", Longitude = "-81.27779990" },
+                        new() { Id = 1, Name = "Bodden Town", Latitude = "19.28040000", Longitude = "-81.25400000" },
                         new() { Id = 2, Name = "East End", Latitude = "19.29958980", Longitude = "-81.11961380" },
-                        new() { Id = 3, Name = "George Town", Latitude = "19.29023260", Longitude = "-81.44333720" },
-                        new() { Id = 4, Name = "North Side", Latitude = "19.33620470", Longitude = "-81.51398130" },
+                        new() { Id = 3, Name = "George Town", Latitude = "19.29638900", Longitude = "-81.38166700" },
+                        new() { Id = 4, Name = "North Side", Latitude = "19.35143000", Longitude = "-81.20851000" },
                         new() { Id = 5, Name = "West Bay", Latitude = "19.36651530", Longitude = "-81.43170260" }
                     }
                 },

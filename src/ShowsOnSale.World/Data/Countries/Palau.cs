@@ -17,7 +17,7 @@ namespace ShowsOnSale.World.Data.Countries
             Iso2 = "PW",
             NumericCode = "585",
             PhoneCode = "680",
-            Capital = "Melekeok",
+            Capital = "Ngerulmud",
             Currency = "USD",
             CurrencyName = "United States dollar",
             CurrencySymbol = "$",

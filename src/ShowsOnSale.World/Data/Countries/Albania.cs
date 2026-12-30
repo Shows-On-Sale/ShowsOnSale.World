@@ -27,7 +27,7 @@ namespace ShowsOnSale.World.Data.Countries
             RegionId = 4,
             Subregion = "Southern Europe",
             SubregionId = 16,
-            Nationality = "Albanian ",
+            Nationality = "Albanian",
             Latitude = "41.00000000",
             Longitude = "20.00000000",
             Emoji = "🇦🇱",
@@ -85,7 +85,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 10, Name = "Rrethi i Beratit", Latitude = "40.66667000", Longitude = "20.00000000" },
                         new() { Id = 11, Name = "Rrethi i Kuçovës", Latitude = "40.83333000", Longitude = "19.91667000" },
                         new() { Id = 12, Name = "Rrethi i Skraparit", Latitude = "40.55000000", Longitude = "20.26667000" },
-                        new() { Id = 13, Name = "Skrapar", Latitude = "40.54071390", Longitude = "20.10188400" },
+                        new() { Id = 13, Name = "Skrapar", Latitude = "40.55000000", Longitude = "20.25000000" },
                         new() { Id = 14, Name = "Ura Vajgurore", Latitude = "40.76889000", Longitude = "19.87778000" }
                     }
                 },
@@ -133,7 +133,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 1, Name = "Bashkia Durrës", Latitude = "41.42743000", Longitude = "19.48690000" },
                         new() { Id = 2, Name = "Bashkia Krujë", Latitude = "41.50091000", Longitude = "19.72571000" },
                         new() { Id = 3, Name = "Bashkia Shijak", Latitude = "41.33558000", Longitude = "19.58977000" },
-                        new() { Id = 4, Name = "Durrës", Latitude = "41.33139290", Longitude = "19.42515790" },
+                        new() { Id = 4, Name = "Durrës", Latitude = "41.31333300", Longitude = "19.44583300" },
                         new() { Id = 5, Name = "Durrës District", Latitude = "41.31660000", Longitude = "19.45000000" },
                         new() { Id = 6, Name = "Fushë-Krujë", Latitude = "41.47833000", Longitude = "19.71778000" },
                         new() { Id = 7, Name = "Krujë", Latitude = "41.50917000", Longitude = "19.79278000" },
@@ -155,9 +155,10 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "county",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Gramsh", Latitude = "40.86614460", Longitude = "20.17637010" },
-                        new() { Id = 2, Name = "Librazhd", Latitude = "41.18323980", Longitude = "20.30362480" },
-                        new() { Id = 3, Name = "Peqin", Latitude = "41.04641030", Longitude = "19.74050040" }
+                        new() { Id = 1, Name = "Elbasan", Latitude = "41.11138000", Longitude = "20.08224000" },
+                        new() { Id = 2, Name = "Gramsh", Latitude = "40.86614460", Longitude = "20.17637010" },
+                        new() { Id = 3, Name = "Librazhd", Latitude = "41.18323980", Longitude = "20.30362480" },
+                        new() { Id = 4, Name = "Peqin", Latitude = "41.04641030", Longitude = "19.74050040" }
                     }
                 },
 
@@ -182,7 +183,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 7, Name = "Fier", Latitude = "40.72389000", Longitude = "19.55611000" },
                         new() { Id = 8, Name = "Fier-Çifçi", Latitude = "40.71667000", Longitude = "19.56667000" },
                         new() { Id = 9, Name = "Lushnjë", Latitude = "40.94194000", Longitude = "19.70500000" },
-                        new() { Id = 10, Name = "Mallakastër", Latitude = "40.54335440", Longitude = "19.62480730" },
+                        new() { Id = 10, Name = "Mallakastër", Latitude = "40.58000000", Longitude = "19.80000000" },
                         new() { Id = 11, Name = "Patos", Latitude = "40.68333000", Longitude = "19.61944000" },
                         new() { Id = 12, Name = "Patos Fshat", Latitude = "40.64278000", Longitude = "19.65083000" },
                         new() { Id = 13, Name = "Roskovec", Latitude = "40.73750000", Longitude = "19.70222000" },
@@ -235,9 +236,9 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 2, Name = "Bashkia Kolonjë", Latitude = "40.31420000", Longitude = "20.61482000" },
                         new() { Id = 3, Name = "Bashkia Maliq", Latitude = "40.75508000", Longitude = "20.60748000" },
                         new() { Id = 4, Name = "Bilisht", Latitude = "40.62750000", Longitude = "20.99000000" },
-                        new() { Id = 5, Name = "Devoll", Latitude = "40.58998300", Longitude = "20.74813130" },
+                        new() { Id = 5, Name = "Devoll", Latitude = "40.59260000", Longitude = "20.93660000" },
                         new() { Id = 6, Name = "Ersekë", Latitude = "40.33778000", Longitude = "20.67889000" },
-                        new() { Id = 7, Name = "Kolonjë", Latitude = "40.28305450", Longitude = "20.45647260" },
+                        new() { Id = 7, Name = "Kolonjë", Latitude = "40.33330000", Longitude = "20.68330000" },
                         new() { Id = 8, Name = "Korçë", Latitude = "40.61861000", Longitude = "20.78083000" },
                         new() { Id = 9, Name = "Leskovik", Latitude = "40.15139000", Longitude = "20.59722000" },
                         new() { Id = 10, Name = "Libonik", Latitude = "40.70444000", Longitude = "20.70861000" },
@@ -269,7 +270,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 3, Name = "Kukës", Latitude = "42.07694000", Longitude = "20.42194000" },
                         new() { Id = 4, Name = "Rrethi i Hasit", Latitude = "42.16667000", Longitude = "20.33333000" },
                         new() { Id = 5, Name = "Rrethi i Kukësit", Latitude = "42.00000000", Longitude = "20.33333000" },
-                        new() { Id = 6, Name = "Tropojë", Latitude = "42.37624000", Longitude = "19.74539290" }
+                        new() { Id = 6, Name = "Tropojë", Latitude = "42.40086000", Longitude = "20.16749000" }
                     }
                 },
 
@@ -319,7 +320,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 3, Name = "Bashkia Vau i Dejës", Latitude = "42.04834000", Longitude = "19.69999000" },
                         new() { Id = 4, Name = "Fushë-Arrëz", Latitude = "42.06222000", Longitude = "20.01667000" },
                         new() { Id = 5, Name = "Koplik", Latitude = "42.21361000", Longitude = "19.43639000" },
-                        new() { Id = 6, Name = "Malësi e Madhe", Latitude = "42.39016310", Longitude = "19.19918420" },
+                        new() { Id = 6, Name = "Malësi e Madhe", Latitude = "42.35000000", Longitude = "19.53333300" },
                         new() { Id = 7, Name = "Pukë", Latitude = "42.04444000", Longitude = "19.89972000" },
                         new() { Id = 8, Name = "Rrethi i Malësia e Madhe", Latitude = "42.33333000", Longitude = "19.58333000" },
                         new() { Id = 9, Name = "Rrethi i Shkodrës", Latitude = "42.06917000", Longitude = "19.53506000" },

@@ -20,7 +20,7 @@ namespace ShowsOnSale.World.Data.Countries
             Capital = "Reykjavik",
             Currency = "ISK",
             CurrencyName = "Icelandic króna",
-            CurrencySymbol = "ko",
+            CurrencySymbol = "kr",
             Tld = ".is",
             Native = "Ísland",
             Region = "Europe",
@@ -131,8 +131,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "ASA",
                     Iso3166_2 = "IS-ASA",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "63.95000000",
-                    Longitude = "-21.50000000",
+                    Latitude = "63.87589000",
+                    Longitude = "-20.59484000",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -260,8 +260,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "EOM",
                     Iso3166_2 = "IS-EOM",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "64.72000000",
-                    Longitude = "-22.65000000",
+                    Latitude = "64.83510000",
+                    Longitude = "-22.56240000",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -315,11 +315,10 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Breiðdalshreppur", Latitude = "64.83333000", Longitude = "-14.25000000" },
-                        new() { Id = 2, Name = "Egilsstaðir", Latitude = "65.26687000", Longitude = "-14.39485000" },
-                        new() { Id = 3, Name = "Eskifjörður", Latitude = "65.07306000", Longitude = "-14.01525000" },
-                        new() { Id = 4, Name = "Fjarðabyggð", Latitude = "65.08333000", Longitude = "-14.00000000" },
-                        new() { Id = 5, Name = "Neskaupstaður", Latitude = "65.14819000", Longitude = "-13.68368000" },
-                        new() { Id = 6, Name = "Reyðarfjörður", Latitude = "65.03164000", Longitude = "-14.21832000" }
+                        new() { Id = 2, Name = "Eskifjörður", Latitude = "65.07306000", Longitude = "-14.01525000" },
+                        new() { Id = 3, Name = "Fjarðabyggð", Latitude = "65.08333000", Longitude = "-14.00000000" },
+                        new() { Id = 4, Name = "Neskaupstaður", Latitude = "65.14819000", Longitude = "-13.68368000" },
+                        new() { Id = 5, Name = "Reyðarfjörður", Latitude = "65.03164000", Longitude = "-14.21832000" }
                     }
                 },
 
@@ -330,8 +329,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "FLR",
                     Iso3166_2 = "IS-FLR",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "65.25000000",
-                    Longitude = "-14.83000000",
+                    Latitude = "64.83000000",
+                    Longitude = "-15.50000000",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -426,8 +425,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "GRY",
                     Iso3166_2 = "IS-GRY",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "65.72000000",
-                    Longitude = "-17.57000000",
+                    Latitude = "65.94888889",
+                    Longitude = "-18.18138889",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -454,12 +453,12 @@ namespace ShowsOnSale.World.Data.Countries
                 new()
                 {
                     Id = 25,
-                    Name = "Hörðarsveit",
+                    Name = "Hörgársveit",
                     StateCode = "HRG",
                     Iso3166_2 = "IS-HRG",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "64.60000000",
-                    Longitude = "-21.15000000",
+                    Latitude = "65.64833333",
+                    Longitude = "-18.49611111",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -506,8 +505,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "HUG",
                     Iso3166_2 = "IS-HUG",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "65.75000000",
-                    Longitude = "-20.83000000",
+                    Latitude = "65.60820000",
+                    Longitude = "-20.24619000",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -521,8 +520,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "HUV",
                     Iso3166_2 = "IS-HUV",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "65.60000000",
-                    Longitude = "-21.25000000",
+                    Latitude = "65.39700000",
+                    Longitude = "-20.94200000",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -565,12 +564,12 @@ namespace ShowsOnSale.World.Data.Countries
                 new()
                 {
                     Id = 32,
-                    Name = "Ísafjörður",
+                    Name = "Ísafjarðarbær",
                     StateCode = "ISA",
                     Iso3166_2 = "IS-ISA",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "66.07000000",
-                    Longitude = "-23.13000000",
+                    Latitude = "66.07586000",
+                    Longitude = "-23.12794000",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -586,8 +585,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "KAL",
                     Iso3166_2 = "IS-KAL",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "65.97000000",
-                    Longitude = "-23.48000000",
+                    Latitude = "65.69027778",
+                    Longitude = "-21.44166667",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -601,8 +600,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "KJO",
                     Iso3166_2 = "IS-KJO",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "64.23000000",
-                    Longitude = "-21.47000000",
+                    Latitude = "64.30638889",
+                    Longitude = "-21.49916667",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -649,8 +648,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "MOS",
                     Iso3166_2 = "IS-MOS",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "64.17000000",
-                    Longitude = "-21.40000000",
+                    Latitude = "64.16863333",
+                    Longitude = "-21.71322500",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -670,7 +669,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Fljótsdalshérað", Latitude = "65.25020000", Longitude = "-15.37211000" }
+                        new() { Id = 1, Name = "Egilsstaðir", Latitude = "65.26687000", Longitude = "-14.39485000" },
+                        new() { Id = 2, Name = "Fljótsdalshérað", Latitude = "65.25020000", Longitude = "-15.37211000" }
                     }
                 },
 
@@ -743,8 +743,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "SOL",
                     Iso3166_2 = "IS-SOL",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "63.93000000",
-                    Longitude = "-21.07000000",
+                    Latitude = "63.93333333",
+                    Longitude = "-21.61666667",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -759,8 +759,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "RGE",
                     Iso3166_2 = "IS-RGE",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "63.88000000",
-                    Longitude = "-20.05000000",
+                    Latitude = "63.75000000",
+                    Longitude = "-20.23400000",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -779,6 +779,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Hella", Latitude = "63.83480000", Longitude = "-20.40084000" }
                     }
                 },
 
@@ -969,8 +970,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "8",
                     Iso3166_2 = "IS-8",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "63.94150140",
-                    Longitude = "-22.20186270",
+                    Latitude = "63.93305556",
+                    Longitude = "-20.99694444",
                     Type = "region",
                     Cities = new()
                     {
@@ -1015,8 +1016,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "STY",
                     Iso3166_2 = "IS-STY",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "65.08000000",
-                    Longitude = "-22.73000000",
+                    Latitude = "65.07500000",
+                    Longitude = "-22.72500000",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -1047,8 +1048,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "SDN",
                     Iso3166_2 = "IS-SDN",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "63.87000000",
-                    Longitude = "-22.08000000",
+                    Latitude = "64.05416700",
+                    Longitude = "-22.67500000",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -1058,12 +1059,12 @@ namespace ShowsOnSale.World.Data.Countries
                 new()
                 {
                     Id = 63,
-                    Name = "Svalbardsstrandarhreppur",
+                    Name = "Svalbarðsstrandarhreppur",
                     StateCode = "SBT",
                     Iso3166_2 = "IS-SBT",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "65.27000000",
-                    Longitude = "-21.17000000",
+                    Latitude = "65.74611111",
+                    Longitude = "-18.08111111",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -1158,8 +1159,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "VOP",
                     Iso3166_2 = "IS-VOP",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "65.75000000",
-                    Longitude = "-14.83000000",
+                    Latitude = "65.75639000",
+                    Longitude = "-14.82639000",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -1173,8 +1174,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "3",
                     Iso3166_2 = "IS-3",
                     TimeZoneId = "Atlantic/Reykjavik",
-                    Latitude = "52.62414960",
-                    Longitude = "-1.15375600",
+                    Latitude = "64.53333333",
+                    Longitude = "-21.91666667",
                     Type = "region",
                     Cities = new()
                     {

@@ -17,7 +17,7 @@ namespace ShowsOnSale.World.Data.Countries
             Iso2 = "GQ",
             NumericCode = "226",
             PhoneCode = "240",
-            Capital = "Malabo",
+            Capital = "Ciudad de la Paz",
             Currency = "XAF",
             CurrencyName = "Central African CFA franc",
             CurrencySymbol = "FCFA",
@@ -208,8 +208,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "C",
                     Iso3166_2 = "GQ-C",
                     TimeZoneId = "Africa/Malabo",
-                    Latitude = "1.05709510",
-                    Longitude = "9.65329170",
+                    Latitude = "1.50000000",
+                    Longitude = "10.50000000",
                     Type = "region",
                     Cities = new()
                     {
