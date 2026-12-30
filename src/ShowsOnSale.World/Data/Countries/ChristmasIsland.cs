@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "クリスマス島",
                 ["it"] = "Isola di Natale",
                 ["zh-CN"] = "圣诞岛",
-                ["tr"] = "Christmas Adasi",
+                ["tr"] = "Christmas Adası",
                 ["ru"] = "Остров Рождества",
                 ["uk"] = "Острів Різдва",
                 ["pl"] = "Wyspa Bożego Narodzenia",

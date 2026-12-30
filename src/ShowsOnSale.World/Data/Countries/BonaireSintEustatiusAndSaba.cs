@@ -21,7 +21,7 @@ namespace ShowsOnSale.World.Data.Countries
             Currency = "USD",
             CurrencyName = "United States dollar",
             CurrencySymbol = "$",
-            Tld = ".an",
+            Tld = ".bq",
             Native = "Caribisch Nederland",
             Region = "Americas",
             RegionId = 2,
@@ -34,25 +34,29 @@ namespace ShowsOnSale.World.Data.Countries
             EmojiU = "U+1F1E7 U+1F1F6",
             Timezones = new()
             {
-                new() { ZoneName = "America/Curacao", GmtOffset = -14400, GmtOffsetName = "UTC-04:00", Abbreviation = "AST", TzName = "Atlantic Standard Time" }
+                new() { ZoneName = "America/Kralendijk", GmtOffset = -14400, GmtOffsetName = "UTC-04:00", Abbreviation = "AST", TzName = "Atlantic Standard Time" }
             },
             Translations = new()
             {
                 ["br"] = "Izelvroioù ar C'harib",
-                ["ko"] = "보네르 섬",
-                ["pt-BR"] = "Bonaire",
-                ["pt"] = "Bonaire",
-                ["fa"] = "بونیر",
+                ["ko"] = "네덜란드령 카리브",
+                ["pt-BR"] = "Países Baixos Caribenhos",
+                ["pt"] = "Países Baixos Caribenhos",
+                ["fa"] = "جزایر کارائیب هلند",
                 ["de"] = "Bonaire, Sint Eustatius und Saba",
                 ["fr"] = "Bonaire, Saint-Eustache et Saba",
                 ["it"] = "Bonaire, Saint-Eustache e Saba",
                 ["zh-CN"] = "博内尔岛、圣尤斯特歇斯和萨巴岛",
-                ["tr"] = "Karayip Hollandasi",
+                ["tr"] = "Karayip Hollandası",
                 ["ru"] = "Бонайре, Синт-Эстатиус и Саба",
                 ["uk"] = "Бонайре, Сент-Естатіус і Саба",
                 ["pl"] = "Bonaire, Sint Eustatius i Saba",
                 ["hi"] = "बोनेयर, सिंट यूस्टैटियस और सबा",
-                ["ar"] = "بونير، سينت أوستاتيوس وسابا"
+                ["ar"] = "بونير، سينت أوستاتيوس وسابا",
+                ["nl"] = "Caribisch Nederland",
+                ["hr"] = "Karipski otoci Nizozemske",
+                ["es"] = "Caribe neerlandés",
+                ["ja"] = "オランダ領カリブ"
             },
             States = new()
             {
@@ -62,8 +66,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Id = 1,
                     Name = "Bonaire",
                     StateCode = "BQ1",
-                    Iso3166_2 = "BQ-BQ1",
-                    TimeZoneId = "America/Curacao",
+                    Iso3166_2 = "BQ-BO",
+                    TimeZoneId = "America/Kralendijk",
                     Latitude = "12.20189020",
                     Longitude = "-68.26238220",
                     Type = "special municipality",
@@ -71,12 +75,7 @@ namespace ShowsOnSale.World.Data.Countries
                     {
                         new() { Id = 1, Name = "Boven Bolivia", Latitude = "12.18190000", Longitude = "-68.21810000" },
                         new() { Id = 2, Name = "Dorp Tera Kora", Latitude = "12.13333000", Longitude = "-68.26667000" },
-                        new() { Id = 3, Name = "Oranjestad", Latitude = "17.48333333", Longitude = "-62.98333333" },
-                        new() { Id = 4, Name = "Rincon", Latitude = "12.23833333", Longitude = "-68.33250000" },
-                        new() { Id = 5, Name = "St. Johns", Latitude = "17.62100750", Longitude = "-63.24316830" },
-                        new() { Id = 6, Name = "The Bottom", Latitude = "17.62611111", Longitude = "-63.24916667" },
-                        new() { Id = 7, Name = "Windwardside", Latitude = "17.62864000", Longitude = "-63.23136000" },
-                        new() { Id = 8, Name = "Zion's Hill", Latitude = "17.64300000", Longitude = "-63.22649000" }
+                        new() { Id = 3, Name = "Rincon", Latitude = "12.23833333", Longitude = "-68.33250000" }
                     }
                 },
 
@@ -85,13 +84,17 @@ namespace ShowsOnSale.World.Data.Countries
                     Id = 2,
                     Name = "Saba",
                     StateCode = "BQ2",
-                    Iso3166_2 = "BQ-BQ2",
-                    TimeZoneId = "America/Curacao",
+                    Iso3166_2 = "BQ-SA",
+                    TimeZoneId = "America/Kralendijk",
                     Latitude = "17.63546420",
                     Longitude = "-63.23267630",
                     Type = "special municipality",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "St. Johns", Latitude = "17.62100750", Longitude = "-63.24316830" },
+                        new() { Id = 2, Name = "The Bottom", Latitude = "17.62611111", Longitude = "-63.24916667" },
+                        new() { Id = 3, Name = "Windwardside", Latitude = "17.62864000", Longitude = "-63.23136000" },
+                        new() { Id = 4, Name = "Zion's Hill", Latitude = "17.64300000", Longitude = "-63.22649000" }
                     }
                 },
 
@@ -100,13 +103,14 @@ namespace ShowsOnSale.World.Data.Countries
                     Id = 3,
                     Name = "Sint Eustatius",
                     StateCode = "BQ3",
-                    Iso3166_2 = "BQ-BQ3",
-                    TimeZoneId = "America/Curacao",
+                    Iso3166_2 = "BQ-SE",
+                    TimeZoneId = "America/Kralendijk",
                     Latitude = "17.48903060",
                     Longitude = "-62.97355500",
                     Type = "special municipality",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Oranjestad", Latitude = "17.48333333", Longitude = "-62.98333333" }
                     }
                 }
             }

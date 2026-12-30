@@ -46,7 +46,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["hr"] = "Brunej",
                 ["fa"] = "برونئی",
                 ["de"] = "Brunei",
-                ["es"] = "Brunei",
+                ["es"] = "Brunéi",
                 ["fr"] = "Brunei",
                 ["ja"] = "ブルネイ・ダルサラーム",
                 ["it"] = "Brunei",

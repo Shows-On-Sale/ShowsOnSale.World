@@ -90,10 +90,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Ansongo", Latitude = "15.65970000", Longitude = "0.50220000" },
-                        new() { Id = 2, Name = "Cercle de Bourem", Latitude = "17.71192000", Longitude = "-0.34284000" },
+                        new() { Id = 2, Name = "Bourem Cercle", Latitude = "17.71192000", Longitude = "-0.34284000" },
                         new() { Id = 3, Name = "Gao", Latitude = "16.27167000", Longitude = "-0.04472000" },
-                        new() { Id = 4, Name = "Gao Cercle", Latitude = "16.72237000", Longitude = "0.43984000" },
-                        new() { Id = 5, Name = "Inékar", Latitude = "15.95944000", Longitude = "3.14111000" }
+                        new() { Id = 4, Name = "Gao Cercle", Latitude = "16.72237000", Longitude = "0.43984000" }
                     }
                 },
 
@@ -113,7 +112,8 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 2, Name = "Kayes", Latitude = "14.44693000", Longitude = "-11.44448000" },
                         new() { Id = 3, Name = "Kita", Latitude = "13.03490000", Longitude = "-9.48950000" },
                         new() { Id = 4, Name = "Kokofata", Latitude = "12.88333000", Longitude = "-9.95000000" },
-                        new() { Id = 5, Name = "Sagalo", Latitude = "12.20000000", Longitude = "-10.70000000" }
+                        new() { Id = 5, Name = "Sagalo", Latitude = "12.20000000", Longitude = "-10.70000000" },
+                        new() { Id = 6, Name = "Yélimané", Latitude = "15.11868000", Longitude = "-10.57729000" }
                     }
                 },
 
@@ -148,10 +148,11 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Banamba", Latitude = "13.54773000", Longitude = "-7.44808000" },
-                        new() { Id = 2, Name = "Kangaba", Latitude = "11.93333000", Longitude = "-8.41667000" },
-                        new() { Id = 3, Name = "Kati", Latitude = "12.74409000", Longitude = "-8.07257000" },
-                        new() { Id = 4, Name = "Kolokani", Latitude = "13.57280000", Longitude = "-8.03390000" },
-                        new() { Id = 5, Name = "Koulikoro", Latitude = "12.86273000", Longitude = "-7.55985000" }
+                        new() { Id = 2, Name = "Fana", Latitude = "12.77870000", Longitude = "-6.95640000" },
+                        new() { Id = 3, Name = "Kangaba", Latitude = "11.93333000", Longitude = "-8.41667000" },
+                        new() { Id = 4, Name = "Kati", Latitude = "12.74409000", Longitude = "-8.07257000" },
+                        new() { Id = 5, Name = "Kolokani", Latitude = "13.57280000", Longitude = "-8.03390000" },
+                        new() { Id = 6, Name = "Koulikoro", Latitude = "12.86273000", Longitude = "-7.55985000" }
                     }
                 },
 
@@ -167,6 +168,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "region",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Inékar", Latitude = "15.95944000", Longitude = "3.14111000" }
                     }
                 },
 
@@ -177,17 +179,18 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "5",
                     Iso3166_2 = "ML-5",
                     TimeZoneId = "Africa/Bamako",
-                    Latitude = "14.51448900",
-                    Longitude = "-3.64645810",
+                    Latitude = "14.48430000",
+                    Longitude = "-4.18296000",
                     Type = "region",
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Bandiagara", Latitude = "14.35005000", Longitude = "-3.61038000" },
-                        new() { Id = 2, Name = "Djénné", Latitude = "13.90608000", Longitude = "-4.55332000" },
+                        new() { Id = 2, Name = "Djenné", Latitude = "13.90608000", Longitude = "-4.55332000" },
                         new() { Id = 3, Name = "Douentza", Latitude = "15.00155000", Longitude = "-2.94978000" },
                         new() { Id = 4, Name = "Douentza Cercle", Latitude = "15.06947000", Longitude = "-2.40875000" },
-                        new() { Id = 5, Name = "Mopti", Latitude = "14.48430000", Longitude = "-4.18296000" },
-                        new() { Id = 6, Name = "Ténenkou", Latitude = "14.45722000", Longitude = "-4.91690000" }
+                        new() { Id = 5, Name = "Koro", Latitude = "14.06400000", Longitude = "-3.07539000" },
+                        new() { Id = 6, Name = "Mopti", Latitude = "14.48430000", Longitude = "-4.18296000" },
+                        new() { Id = 7, Name = "Ténenkou", Latitude = "14.45722000", Longitude = "-4.91690000" }
                     }
                 },
 
@@ -204,11 +207,11 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Baroueli", Latitude = "13.07489000", Longitude = "-6.57171000" },
-                        new() { Id = 2, Name = "Cercle de San", Latitude = "13.17895000", Longitude = "-5.01617000" },
-                        new() { Id = 3, Name = "Ké-Macina", Latitude = "13.96410000", Longitude = "-5.35791000" },
-                        new() { Id = 4, Name = "Kinmparana", Latitude = "12.84217000", Longitude = "-4.92450000" },
-                        new() { Id = 5, Name = "Markala", Latitude = "13.70210000", Longitude = "-6.06590000" },
-                        new() { Id = 6, Name = "San", Latitude = "13.30335000", Longitude = "-4.89562000" },
+                        new() { Id = 2, Name = "Ké-Macina", Latitude = "13.96410000", Longitude = "-5.35791000" },
+                        new() { Id = 3, Name = "Kinmparana", Latitude = "12.84217000", Longitude = "-4.92450000" },
+                        new() { Id = 4, Name = "Markala", Latitude = "13.70210000", Longitude = "-6.06590000" },
+                        new() { Id = 5, Name = "San", Latitude = "13.30335000", Longitude = "-4.89562000" },
+                        new() { Id = 6, Name = "San Cercle", Latitude = "13.17895000", Longitude = "-5.01617000" },
                         new() { Id = 7, Name = "Ségou", Latitude = "13.43170000", Longitude = "-6.21570000" },
                         new() { Id = 8, Name = "Sokolo", Latitude = "14.73280000", Longitude = "-6.12190000" }
                     }
@@ -221,8 +224,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "3",
                     Iso3166_2 = "ML-3",
                     TimeZoneId = "Africa/Bamako",
-                    Latitude = "11.52968400",
-                    Longitude = "-6.86632590",
+                    Latitude = "11.30000000",
+                    Longitude = "-6.20000000",
                     Type = "region",
                     Cities = new()
                     {
@@ -248,6 +251,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "region",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Araouane", Latitude = "18.90476000", Longitude = "-3.52649000" }
                     }
                 },
 
@@ -263,13 +267,12 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Araouane", Latitude = "18.90476000", Longitude = "-3.52649000" },
-                        new() { Id = 2, Name = "Cercle de Goundam", Latitude = "18.60035000", Longitude = "-4.99306000" },
-                        new() { Id = 3, Name = "Dire", Latitude = "16.28017000", Longitude = "-3.31302000" },
-                        new() { Id = 4, Name = "Goundam", Latitude = "16.41453000", Longitude = "-3.67075000" },
-                        new() { Id = 5, Name = "Gourma-Rharous Cercle", Latitude = "16.07979000", Longitude = "-1.76981000" },
-                        new() { Id = 6, Name = "Niafunké", Latitude = "15.93220000", Longitude = "-3.99060000" },
-                        new() { Id = 7, Name = "Timbuktu", Latitude = "16.77348000", Longitude = "-3.00742000" }
+                        new() { Id = 1, Name = "Dire", Latitude = "16.28017000", Longitude = "-3.31302000" },
+                        new() { Id = 2, Name = "Goundam", Latitude = "16.41453000", Longitude = "-3.67075000" },
+                        new() { Id = 3, Name = "Goundam Cercle", Latitude = "18.60035000", Longitude = "-4.99306000" },
+                        new() { Id = 4, Name = "Gourma-Rharous Cercle", Latitude = "16.07979000", Longitude = "-1.76981000" },
+                        new() { Id = 5, Name = "Niafunké", Latitude = "15.93220000", Longitude = "-3.99060000" },
+                        new() { Id = 6, Name = "Timbuktu", Latitude = "16.77348000", Longitude = "-3.00742000" }
                     }
                 }
             }

@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "ココス（キーリング）諸島",
                 ["it"] = "Isole Cocos e Keeling",
                 ["zh-CN"] = "科科斯（基林）群岛",
-                ["tr"] = "Cocos Adalari",
+                ["tr"] = "Cocos Adaları",
                 ["ru"] = "Кокосовые (Килинг) острова",
                 ["uk"] = "Кокосові (Кілінг) острови",
                 ["pl"] = "Wyspy Kokosowe (Keelinga)",

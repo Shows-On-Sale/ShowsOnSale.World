@@ -20,7 +20,7 @@ namespace ShowsOnSale.World.Data.Countries
             Capital = "Kuwait City",
             Currency = "KWD",
             CurrencyName = "Kuwaiti dinar",
-            CurrencySymbol = "ك.د",
+            CurrencySymbol = "د.ك",
             Tld = ".kw",
             Native = "الكويت",
             Region = "Asia",
@@ -55,7 +55,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ru"] = "Кувейт",
                 ["uk"] = "Кувейт",
                 ["pl"] = "Kuwejt",
-                ["hi"] = "कुवैट",
+                ["hi"] = "कुवैत",
                 ["ar"] = "الكويت"
             },
             States = new()
