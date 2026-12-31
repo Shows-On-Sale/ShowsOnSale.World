@@ -50,7 +50,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["fr"] = "Dominique",
                 ["ja"] = "ドミニカ国",
                 ["it"] = "Dominica",
-                ["zh-CN"] = "多米尼加",
+                ["zh-CN"] = "多米尼克",
                 ["tr"] = "Dominika",
                 ["ru"] = "Доминика",
                 ["uk"] = "Домініка",
@@ -68,8 +68,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "02",
                     Iso3166_2 = "DM-02",
                     TimeZoneId = "America/Dominica",
-                    Latitude = "15.42385390",
-                    Longitude = "-61.34165130",
+                    Latitude = "15.56333333",
+                    Longitude = "-61.31166667",
                     Type = "parish",
                     Cities = new()
                     {
@@ -87,8 +87,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "03",
                     Iso3166_2 = "DM-03",
                     TimeZoneId = "America/Dominica",
-                    Latitude = "15.42385390",
-                    Longitude = "-61.34165130",
+                    Latitude = "15.36666667",
+                    Longitude = "-61.26666667",
                     Type = "parish",
                     Cities = new()
                     {

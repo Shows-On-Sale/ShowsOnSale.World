@@ -55,7 +55,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ru"] = "Майотта",
                 ["uk"] = "Майотта",
                 ["pl"] = "Majotta",
-                ["hi"] = "मैयट",
+                ["hi"] = "मायोते",
                 ["ar"] = "مايوت"
             },
             States = new()
@@ -120,7 +120,7 @@ namespace ShowsOnSale.World.Data.Countries
                 new()
                 {
                     Id = 4,
-                    Name = "Boueni",
+                    Name = "Bouéni",
                     StateCode = "07",
                     Iso3166_2 = "YT-07",
                     TimeZoneId = "Indian/Mayotte",
@@ -212,7 +212,7 @@ namespace ShowsOnSale.World.Data.Countries
                 new()
                 {
                     Id = 9,
-                    Name = "Kani Keli",
+                    Name = "Kani-Kéli",
                     StateCode = "06",
                     Iso3166_2 = "YT-06",
                     TimeZoneId = "Indian/Mayotte",

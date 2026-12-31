@@ -22,7 +22,7 @@ namespace ShowsOnSale.World.Data.Countries
             CurrencyName = "Bhutanese ngultrum",
             CurrencySymbol = "Nu.",
             Tld = ".bt",
-            Native = "ʼbrug-yul",
+            Native = "འབྲུག་ཡུལ",
             Region = "Asia",
             RegionId = 3,
             Subregion = "Southern Asia",
@@ -314,8 +314,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "TY",
                     Iso3166_2 = "BT-TY",
                     TimeZoneId = "Asia/Thimphu",
-                    Latitude = "27.71758500",
-                    Longitude = "91.19811020",
+                    Latitude = "27.66666667",
+                    Longitude = "91.41666667",
                     Type = "district",
                     Cities = new()
                     {

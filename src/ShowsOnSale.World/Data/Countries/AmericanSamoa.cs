@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "アメリカ領サモア",
                 ["it"] = "Samoa Americane",
                 ["zh-CN"] = "美属萨摩亚",
-                ["tr"] = "Amerikan Samoasi",
+                ["tr"] = "Amerikan Samoası",
                 ["ru"] = "Американское Самоа",
                 ["uk"] = "Американське Самоа",
                 ["pl"] = "Samoa Amerykańskie",
@@ -93,10 +93,10 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Faleasao", Latitude = "-14.20385490", Longitude = "-169.54907370" },
-                        new() { Id = 2, Name = "Fitiuta", Latitude = "-14.20386340", Longitude = "-169.51690440" },
-                        new() { Id = 3, Name = "Ofu", Latitude = "-14.17135950", Longitude = "-169.71939120" },
-                        new() { Id = 4, Name = "Olosega", Latitude = "-14.17422270", Longitude = "-169.63981240" },
+                        new() { Id = 1, Name = "Faleasao", Latitude = "-14.22666700", Longitude = "-169.51222200" },
+                        new() { Id = 2, Name = "Fitiuta", Latitude = "-14.21560000", Longitude = "-169.42690000" },
+                        new() { Id = 3, Name = "Ofu", Latitude = "-14.17430100", Longitude = "-169.66712500" },
+                        new() { Id = 4, Name = "Olosega", Latitude = "-14.17423400", Longitude = "-169.61869200" },
                         new() { Id = 5, Name = "Tau", Latitude = "-14.24215010", Longitude = "-169.55101650" }
                     }
                 },
@@ -143,10 +143,10 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "district",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Lealataua", Latitude = "-14.32261520", Longitude = "-170.90849930" },
-                        new() { Id = 2, Name = "Leasina", Latitude = "-14.29581640", Longitude = "-170.80459320" },
+                        new() { Id = 1, Name = "Lealataua", Latitude = "-14.31837000", Longitude = "-170.82890000" },
+                        new() { Id = 2, Name = "Leasina", Latitude = "-14.29840300", Longitude = "-170.77478200" },
                         new() { Id = 3, Name = "Tualatai", Latitude = "-14.37923540", Longitude = "-170.81033120" },
-                        new() { Id = 4, Name = "Tualauta", Latitude = "-14.35876890", Longitude = "-170.75583320" }
+                        new() { Id = 4, Name = "Tualauta", Latitude = "-14.36240000", Longitude = "-170.72267000" }
                     }
                 }
             }

@@ -16,11 +16,11 @@ namespace ShowsOnSale.World.Data.Countries
             Iso3 = "SXM",
             Iso2 = "SX",
             NumericCode = "534",
-            PhoneCode = "1721",
+            PhoneCode = "1",
             Capital = "Philipsburg",
-            Currency = "ANG",
-            CurrencyName = "Netherlands Antillean guilder",
-            CurrencySymbol = "ƒ",
+            Currency = "XCG",
+            CurrencyName = "Caribbean guilder",
+            CurrencySymbol = "Cg",
             Tld = ".sx",
             Native = "Sint Maarten",
             Region = "Americas",
@@ -34,7 +34,7 @@ namespace ShowsOnSale.World.Data.Countries
             EmojiU = "U+1F1F8 U+1F1FD",
             Timezones = new()
             {
-                new() { ZoneName = "America/Anguilla", GmtOffset = -14400, GmtOffsetName = "UTC-04:00", Abbreviation = "AST", TzName = "Atlantic Standard Time" }
+                new() { ZoneName = "America/Lower_Princes", GmtOffset = -14400, GmtOffsetName = "UTC-04:00", Abbreviation = "AST", TzName = "Atlantic Standard Time" }
             },
             Translations = new()
             {
@@ -53,7 +53,10 @@ namespace ShowsOnSale.World.Data.Countries
                 ["uk"] = "Сінт-Мартен (голландська частина)",
                 ["pl"] = "Sint Maarten (część niderlandzka)",
                 ["hi"] = "सिंट मार्टेन (डच पार्ट)",
-                ["ar"] = "سينت مارتن (الجزء الهولندي)"
+                ["ar"] = "سينت مارتن (الجزء الهولندي)",
+                ["hr"] = "Sint Maarten",
+                ["es"] = "Sint Maarten",
+                ["ja"] = "シント・マールテン"
             },
             States = new()
             {

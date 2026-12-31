@@ -46,12 +46,12 @@ namespace ShowsOnSale.World.Data.Countries
                 ["hr"] = "Farski Otoci",
                 ["fa"] = "جزایر فارو",
                 ["de"] = "Färöer-Inseln",
-                ["es"] = "Islas Faroe",
+                ["es"] = "Islas Feroe",
                 ["fr"] = "Îles Féroé",
                 ["ja"] = "フェロー諸島",
                 ["it"] = "Isole Far Oer",
                 ["zh-CN"] = "法罗群岛",
-                ["tr"] = "Faroe Adalari",
+                ["tr"] = "Faroe Adaları",
                 ["ru"] = "Фарерские острова",
                 ["uk"] = "Фарерські острови",
                 ["pl"] = "Wyspy Owcze",
@@ -74,7 +74,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Eiði", Latitude = "62.27890000", Longitude = "-7.01230000" },
-                        new() { Id = 2, Name = "Eystur", Latitude = "62.15670000", Longitude = "-6.82330000" },
+                        new() { Id = 2, Name = "Eystur", Latitude = "62.20907000", Longitude = "-6.75247000" },
                         new() { Id = 3, Name = "Fuglafjørður", Latitude = "62.21010000", Longitude = "-6.81230000" },
                         new() { Id = 4, Name = "Nes", Latitude = "62.09870000", Longitude = "-6.76540000" },
                         new() { Id = 5, Name = "Runavík", Latitude = "62.13230000", Longitude = "-6.78900000" },
@@ -89,14 +89,14 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "NO",
                     Iso3166_2 = "FO-NO",
                     TimeZoneId = "Atlantic/Faroe",
-                    Latitude = "62.28056890",
-                    Longitude = "6.70170610",
+                    Latitude = "62.28200000",
+                    Longitude = "-6.54300000",
                     Type = "region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Hvannasund", Latitude = "62.34560000", Longitude = "-6.78900000" },
+                        new() { Id = 1, Name = "Hvannasund", Latitude = "62.29527778", Longitude = "-6.51611111" },
                         new() { Id = 2, Name = "Klaksvík", Latitude = "62.22100000", Longitude = "-6.58000000" },
-                        new() { Id = 3, Name = "Kunoy", Latitude = "62.34560000", Longitude = "-6.89010000" }
+                        new() { Id = 3, Name = "Kunoy", Latitude = "62.29361111", Longitude = "-6.66722222" }
                     }
                 },
 
@@ -115,7 +115,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 1, Name = "Húsavík", Latitude = "61.80964950", Longitude = "-6.67949560" },
                         new() { Id = 2, Name = "Sandur", Latitude = "61.83481550", Longitude = "-6.81758260" },
                         new() { Id = 3, Name = "Skálavík", Latitude = "61.83026760", Longitude = "-6.66403200" },
-                        new() { Id = 4, Name = "Skopun", Latitude = "62.01230000", Longitude = "-6.98760000" },
+                        new() { Id = 4, Name = "Skopun", Latitude = "61.90285000", Longitude = "-6.88234000" },
                         new() { Id = 5, Name = "Skúvoy", Latitude = "61.76644320", Longitude = "-6.82696200" }
                     }
                 },
@@ -132,9 +132,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Kvívík", Latitude = "62.14560000", Longitude = "-7.20980000" },
+                        new() { Id = 1, Name = "Kvívík", Latitude = "62.11731000", Longitude = "-7.07471000" },
                         new() { Id = 2, Name = "Sunda", Latitude = "62.13450000", Longitude = "-7.09870000" },
-                        new() { Id = 3, Name = "Tórshavn", Latitude = "62.00000000", Longitude = "-7.00000000" },
+                        new() { Id = 3, Name = "Tórshavn", Latitude = "62.00973000", Longitude = "-6.77164000" },
                         new() { Id = 4, Name = "Vestmanna", Latitude = "62.15670000", Longitude = "-7.23450000" }
                     }
                 },
@@ -154,7 +154,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 1, Name = "Fámjin", Latitude = "61.52468660", Longitude = "-6.87927050" },
                         new() { Id = 2, Name = "Hov", Latitude = "61.50693570", Longitude = "-6.75574220" },
                         new() { Id = 3, Name = "Hvalba", Latitude = "61.59870000", Longitude = "-6.98760000" },
-                        new() { Id = 4, Name = "Porkeri", Latitude = "61.54320000", Longitude = "-6.98760000" },
+                        new() { Id = 4, Name = "Porkeri", Latitude = "61.48305555", Longitude = "-6.74333333" },
                         new() { Id = 5, Name = "Sumba", Latitude = "61.40332670", Longitude = "-6.71173610" },
                         new() { Id = 6, Name = "Tvøroyri", Latitude = "61.56230000", Longitude = "-6.77800000" },
                         new() { Id = 7, Name = "Vágur", Latitude = "61.47890000", Longitude = "-6.81010000" }
