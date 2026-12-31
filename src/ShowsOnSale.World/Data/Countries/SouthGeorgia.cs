@@ -52,11 +52,11 @@ namespace ShowsOnSale.World.Data.Countries
                 ["it"] = "Georgia del Sud e Isole Sandwich Meridionali",
                 ["zh-CN"] = "南乔治亚",
                 ["tr"] = "Güney Georgia",
-                ["ru"] = "Южная Джорджия",
+                ["ru"] = "Южная Георгия и Южные Сандвичевы острова",
                 ["uk"] = "Південна Джорджія",
                 ["pl"] = "Południowa Georgia",
                 ["hi"] = "दक्षिण जॉर्जिया",
-                ["ar"] = "جنوب جورجيا"
+                ["ar"] = "جورجيا الجنوبية وجزر ساندويتش الجنوبية"
             },
             States = new()
             {

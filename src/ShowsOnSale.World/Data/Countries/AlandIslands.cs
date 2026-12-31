@@ -51,11 +51,11 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "オーランド諸島",
                 ["it"] = "Isole Aland",
                 ["zh-CN"] = "奥兰群岛",
-                ["tr"] = "Åland Adalari",
+                ["tr"] = "Åland Adaları",
                 ["ru"] = "Аландские острова",
                 ["uk"] = "Аландські острови",
                 ["pl"] = "Wyspy Alandzkie",
-                ["hi"] = "अलैंड आइलैंड्स",
+                ["hi"] = "एलैंड द्वीपसमूह",
                 ["ar"] = "جزر آلاند"
             },
             States = new()
@@ -103,6 +103,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Finström", Latitude = "60.26667000", Longitude = "19.93333000" },
+                        new() { Id = 2, Name = "Godby", Latitude = "60.22995000", Longitude = "19.98810000" },
+                        new() { Id = 3, Name = "Tjudö", Latitude = "60.33333000", Longitude = "19.95000000" }
                     }
                 },
 
@@ -148,6 +151,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Hammarland", Latitude = "60.21667000", Longitude = "19.75000000" }
                     }
                 },
 
@@ -163,17 +167,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Bomarsund", Latitude = "60.21234000", Longitude = "20.24023000" },
-                        new() { Id = 2, Name = "Finström", Latitude = "60.26667000", Longitude = "19.93333000" },
-                        new() { Id = 3, Name = "Godby", Latitude = "60.22995000", Longitude = "19.98810000" },
-                        new() { Id = 4, Name = "Hammarland", Latitude = "60.21667000", Longitude = "19.75000000" },
-                        new() { Id = 5, Name = "Jomala", Latitude = "60.14902000", Longitude = "19.95100000" },
-                        new() { Id = 6, Name = "Lemland", Latitude = "60.07178000", Longitude = "20.08472000" },
-                        new() { Id = 7, Name = "Saltvik", Latitude = "60.28333000", Longitude = "20.05000000" },
-                        new() { Id = 8, Name = "Sund", Latitude = "60.25000000", Longitude = "20.11667000" },
-                        new() { Id = 9, Name = "Tjudö", Latitude = "60.33333000", Longitude = "19.95000000" },
-                        new() { Id = 10, Name = "Yomala", Latitude = "60.16689000", Longitude = "19.93341000" },
-                        new() { Id = 11, Name = "Ytterby", Latitude = "60.16667000", Longitude = "20.01667000" }
+                        new() { Id = 1, Name = "Jomala", Latitude = "60.14902000", Longitude = "19.95100000" },
+                        new() { Id = 2, Name = "Yomala", Latitude = "60.16689000", Longitude = "19.93341000" },
+                        new() { Id = 3, Name = "Ytterby", Latitude = "60.16667000", Longitude = "20.01667000" }
                     }
                 },
 
@@ -219,6 +215,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Lemland", Latitude = "60.07178000", Longitude = "20.08472000" }
                     }
                 },
 
@@ -265,6 +262,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Saltvik", Latitude = "60.28333000", Longitude = "20.05000000" }
                     }
                 },
 
@@ -295,6 +293,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Bomarsund", Latitude = "60.21234000", Longitude = "20.24023000" },
+                        new() { Id = 2, Name = "Sund", Latitude = "60.25000000", Longitude = "20.11667000" }
                     }
                 },
 

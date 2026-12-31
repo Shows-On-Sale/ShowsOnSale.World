@@ -46,7 +46,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["hr"] = "Angvila",
                 ["fa"] = "آنگویلا",
                 ["de"] = "Anguilla",
-                ["es"] = "Anguilla",
+                ["es"] = "Anguila",
                 ["fr"] = "Anguilla",
                 ["ja"] = "アンギラ",
                 ["it"] = "Anguilla",
@@ -55,8 +55,8 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ru"] = "Ангилья",
                 ["uk"] = "Ангілья",
                 ["pl"] = "Anguilla",
-                ["hi"] = "एंगुइला",
-                ["ar"] = "أنغيلا"
+                ["hi"] = "एंग्विला",
+                ["ar"] = "أنغويلا"
             },
             States = new()
             {
