@@ -34,7 +34,7 @@ namespace ShowsOnSale.World.Data.Countries
             EmojiU = "U+1F1EC U+1F1FA",
             Timezones = new()
             {
-                new() { ZoneName = "Pacific/Guam", GmtOffset = 36000, GmtOffsetName = "UTC+10:00", Abbreviation = "CHST", TzName = "Chamorro Standard Time" }
+                new() { ZoneName = "Pacific/Guam", GmtOffset = 36000, GmtOffsetName = "UTC+10:00", Abbreviation = "ChST", TzName = "Chamorro Standard Time" }
             },
             Translations = new()
             {

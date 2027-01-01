@@ -55,7 +55,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ru"] = "Джибути",
                 ["uk"] = "Джибуті",
                 ["pl"] = "Dżibuti",
-                ["hi"] = "ज़िबूटी",
+                ["hi"] = "जिबूती",
                 ["ar"] = "جيبوتي"
             },
             States = new()
@@ -119,8 +119,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "DJ",
                     Iso3166_2 = "DJ-DJ",
                     TimeZoneId = "Africa/Djibouti",
-                    Latitude = "11.81459660",
-                    Longitude = "42.84530610",
+                    Latitude = "11.59500000",
+                    Longitude = "43.14805555",
                     Type = "city",
                     Cities = new()
                     {
@@ -159,7 +159,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Dorra", Latitude = "12.15028000", Longitude = "42.47624000" },
-                        new() { Id = 2, Name = "Tadjourah", Latitude = "11.78778000", Longitude = "42.88222000" }
+                        new() { Id = 2, Name = "Tadjoura", Latitude = "11.78778000", Longitude = "42.88222000" }
                     }
                 }
             }

@@ -44,13 +44,13 @@ namespace ShowsOnSale.World.Data.Countries
                 ["pt"] = "Macedónia do Norte",
                 ["nl"] = "Noord-Macedonië",
                 ["hr"] = "Sjeverna Makedonija",
-                ["fa"] = "ﻢﻗﺩﻮﻨﯿﻫ ﺶﻣﺎﻠﯾ",
+                ["fa"] = "مقدونیه شمالی",
                 ["de"] = "Nordmazedonien",
                 ["es"] = "Macedonia del Norte",
                 ["fr"] = "Macédoine du Nord",
                 ["ja"] = "北マケドニア",
                 ["it"] = "Macedonia del Nord",
-                ["zh-CN"] = "北馬其頓",
+                ["zh-CN"] = "北马其顿",
                 ["tr"] = "Kuzey Makedonya",
                 ["ru"] = "Северная Македония",
                 ["uk"] = "Північна Македонія",
@@ -314,7 +314,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Чучер - Сандево", Latitude = "42.10361000", Longitude = "21.38222000" }
+                        new() { Id = 1, Name = "Čučer-Sandevo", Latitude = "42.10361000", Longitude = "21.38222000" }
                     }
                 },
 
@@ -330,6 +330,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Debar", Latitude = "41.52286000", Longitude = "20.52198000" }
                     }
                 },
 
@@ -340,8 +341,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "304",
                     Iso3166_2 = "MK-304",
                     TimeZoneId = "Europe/Skopje",
-                    Latitude = "41.99643190",
-                    Longitude = "21.42394420",
+                    Latitude = "41.30000000",
+                    Longitude = "20.83000000",
                     Type = "municipality",
                     Cities = new()
                     {
@@ -448,7 +449,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Cresevo", Latitude = "42.05083000", Longitude = "21.50972000" }
+                        new() { Id = 1, Name = "Cresevo", Latitude = "42.05083000", Longitude = "21.50972000" },
+                        new() { Id = 2, Name = "Idrizovo", Latitude = "41.96083000", Longitude = "21.57556000" },
+                        new() { Id = 3, Name = "Jurumleri", Latitude = "41.96722000", Longitude = "21.55694000" }
                     }
                 },
 
@@ -537,9 +540,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 1, Name = "Ilinden", Latitude = "41.99451000", Longitude = "21.58002000" },
                         new() { Id = 2, Name = "Kadino", Latitude = "41.96889000", Longitude = "21.60139000" },
                         new() { Id = 3, Name = "Marino", Latitude = "41.98776000", Longitude = "21.59148000" },
-                        new() { Id = 4, Name = "Miladinovci", Latitude = "41.98029000", Longitude = "21.64982000" },
-                        new() { Id = 5, Name = "Идризово", Latitude = "41.96083000", Longitude = "21.57556000" },
-                        new() { Id = 6, Name = "Јурумлери", Latitude = "41.96722000", Longitude = "21.55694000" }
+                        new() { Id = 4, Name = "Miladinovci", Latitude = "41.98029000", Longitude = "21.64982000" }
                     }
                 },
 
@@ -726,8 +727,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Krivogashtani", Latitude = "41.33611000", Longitude = "21.33306000" },
-                        new() { Id = 2, Name = "Obršani", Latitude = "41.28168000", Longitude = "21.36150000" },
-                        new() { Id = 3, Name = "Клечовце", Latitude = "42.11611000", Longitude = "21.85722000" }
+                        new() { Id = 2, Name = "Obršani", Latitude = "41.28168000", Longitude = "21.36150000" }
                     }
                 },
 
@@ -761,8 +761,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Bedinje", Latitude = "42.14167000", Longitude = "21.69639000" },
-                        new() { Id = 2, Name = "Kumanovo", Latitude = "42.13222000", Longitude = "21.71444000" },
-                        new() { Id = 3, Name = "Romanovci", Latitude = "42.09472000", Longitude = "21.69306000" }
+                        new() { Id = 2, Name = "Klečevce", Latitude = "42.11611000", Longitude = "21.85722000" },
+                        new() { Id = 3, Name = "Kumanovo", Latitude = "42.13222000", Longitude = "21.71444000" },
+                        new() { Id = 4, Name = "Romanovci", Latitude = "42.09472000", Longitude = "21.69306000" }
                     }
                 },
 
@@ -783,8 +784,8 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 3, Name = "Lojane", Latitude = "42.23276000", Longitude = "21.66550000" },
                         new() { Id = 4, Name = "Matejce", Latitude = "42.12556000", Longitude = "21.59778000" },
                         new() { Id = 5, Name = "Otlja", Latitude = "42.14315000", Longitude = "21.58675000" },
-                        new() { Id = 6, Name = "Vaksince", Latitude = "42.20611000", Longitude = "21.66306000" },
-                        new() { Id = 7, Name = "Слупчане", Latitude = "42.17333000", Longitude = "21.62778000" }
+                        new() { Id = 6, Name = "Slupčane", Latitude = "42.17333000", Longitude = "21.62778000" },
+                        new() { Id = 7, Name = "Vaksince", Latitude = "42.20611000", Longitude = "21.66306000" }
                     }
                 },
 
@@ -840,7 +841,7 @@ namespace ShowsOnSale.World.Data.Countries
                 new()
                 {
                     Id = 46,
-                    Name = "Mavrovo and Rostuša",
+                    Name = "Mavrovo i Rostuše",
                     StateCode = "607",
                     Iso3166_2 = "MK-607",
                     TimeZoneId = "Europe/Skopje",
@@ -935,7 +936,7 @@ namespace ShowsOnSale.World.Data.Countries
                     {
                         new() { Id = 1, Name = "Kosel", Latitude = "41.17444000", Longitude = "20.83556000" },
                         new() { Id = 2, Name = "Ohrid", Latitude = "41.11722000", Longitude = "20.80194000" },
-                        new() { Id = 3, Name = "Ohrid Opština", Latitude = "41.16667000", Longitude = "20.83333000" }
+                        new() { Id = 3, Name = "Ohrid Municipality", Latitude = "41.16667000", Longitude = "20.83333000" }
                     }
                 },
 
@@ -967,7 +968,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Sredno Konjare", Latitude = "41.95743000", Longitude = "21.71494000" },
+                        new() { Id = 1, Name = "Sredno Konjari", Latitude = "41.95743000", Longitude = "21.71494000" },
                         new() { Id = 2, Name = "Петровец", Latitude = "41.93889000", Longitude = "21.61500000" }
                     }
                 },
@@ -1055,7 +1056,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Ранковце", Latitude = "42.16964000", Longitude = "22.11617000" }
+                        new() { Id = 1, Name = "Rankovce", Latitude = "42.16964000", Longitude = "22.11617000" }
                     }
                 },
 
@@ -1128,7 +1129,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Сопиште", Latitude = "41.95472000", Longitude = "21.42750000" }
+                        new() { Id = 1, Name = "Sopište", Latitude = "41.95472000", Longitude = "21.42750000" }
                     }
                 },
 
@@ -1221,7 +1222,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 1, Name = "Batinci", Latitude = "41.91909000", Longitude = "21.47978000" },
                         new() { Id = 2, Name = "Dolno Količani", Latitude = "41.88639000", Longitude = "21.48556000" },
                         new() { Id = 3, Name = "Morani", Latitude = "41.90978000", Longitude = "21.54997000" },
-                        new() { Id = 4, Name = "Studeničane", Latitude = "41.92208000", Longitude = "21.53483000" }
+                        new() { Id = 4, Name = "Studeničani", Latitude = "41.92208000", Longitude = "21.53483000" }
                     }
                 },
 

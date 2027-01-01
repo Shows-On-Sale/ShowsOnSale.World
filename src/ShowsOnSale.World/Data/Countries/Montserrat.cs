@@ -44,7 +44,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["pt"] = "Monserrate",
                 ["nl"] = "Montserrat",
                 ["hr"] = "Montserrat",
-                ["fa"] = "مایوت",
+                ["fa"] = "مونت‌سرات",
                 ["de"] = "Montserrat",
                 ["es"] = "Montserrat",
                 ["fr"] = "Montserrat",
@@ -55,7 +55,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ru"] = "Монтсеррат",
                 ["uk"] = "Монтсеррат",
                 ["pl"] = "Montserrat",
-                ["hi"] = "मोंटेसेराट",
+                ["hi"] = "मोंटसेरात",
                 ["ar"] = "مونتسيرات"
             },
             States = new()

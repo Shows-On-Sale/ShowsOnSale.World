@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "ジブラルタル",
                 ["it"] = "Gibilterra",
                 ["zh-CN"] = "直布罗陀",
-                ["tr"] = "Cebelitarik",
+                ["tr"] = "Cebelitarık",
                 ["ru"] = "Гибралтар",
                 ["uk"] = "Гібралтар",
                 ["pl"] = "Gibraltar",

@@ -52,7 +52,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "マーシャル諸島",
                 ["it"] = "Isole Marshall",
                 ["zh-CN"] = "马绍尔群岛",
-                ["tr"] = "Marşal Adalari",
+                ["tr"] = "Marshall Adaları",
                 ["ru"] = "Маршалловы острова",
                 ["uk"] = "Маршаллові острови",
                 ["pl"] = "Wyspy Marshalla",
@@ -68,7 +68,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Ailinglaplap",
                     StateCode = "ALL",
                     Iso3166_2 = "MH-ALL",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "7.50000000",
                     Longitude = "168.73333333",
                     Type = "municipality",
@@ -84,7 +84,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Ailuk",
                     StateCode = "ALK",
                     Iso3166_2 = "MH-ALK",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "10.31666667",
                     Longitude = "169.93333333",
                     Type = "municipality",
@@ -100,7 +100,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Arno",
                     StateCode = "ARN",
                     Iso3166_2 = "MH-ARN",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "7.08333333",
                     Longitude = "171.70000000",
                     Type = "municipality",
@@ -116,7 +116,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Aur",
                     StateCode = "AUR",
                     Iso3166_2 = "MH-AUR",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "8.20000000",
                     Longitude = "171.10000000",
                     Type = "municipality",
@@ -132,7 +132,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Bikini & Kili",
                     StateCode = "KIL",
                     Iso3166_2 = "MH-KIL",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "11.60000000",
                     Longitude = "165.40000000",
                     Type = "municipality",
@@ -149,7 +149,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Ebon",
                     StateCode = "EBO",
                     Iso3166_2 = "MH-EBO",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "4.63333333",
                     Longitude = "168.71666667",
                     Type = "municipality",
@@ -165,7 +165,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Enewetak & Ujelang",
                     StateCode = "ENI",
                     Iso3166_2 = "MH-ENI",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "11.50000000",
                     Longitude = "162.33333333",
                     Type = "municipality",
@@ -182,7 +182,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Jabat",
                     StateCode = "JAB",
                     Iso3166_2 = "MH-JAB",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "7.75000000",
                     Longitude = "168.96666667",
                     Type = "municipality",
@@ -198,7 +198,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Jaluit",
                     StateCode = "JAL",
                     Iso3166_2 = "MH-JAL",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "6.00000000",
                     Longitude = "169.56666667",
                     Type = "municipality",
@@ -220,7 +220,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Ebeye", Latitude = "41.08110000", Longitude = "-111.92000000" }
+                        new() { Id = 1, Name = "Ebeye", Latitude = "8.77889000", Longitude = "167.73806000" }
                     }
                 },
 
@@ -230,7 +230,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Lae",
                     StateCode = "LAE",
                     Iso3166_2 = "MH-LAE",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "8.93611111",
                     Longitude = "166.23750000",
                     Type = "municipality",
@@ -246,7 +246,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Lib",
                     StateCode = "LIB",
                     Iso3166_2 = "MH-LIB",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "8.31305556",
                     Longitude = "167.37777778",
                     Type = "municipality",
@@ -262,13 +262,13 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Likiep",
                     StateCode = "LIK",
                     Iso3166_2 = "MH-LIK",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "9.88498000",
                     Longitude = "169.14345000",
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Likiep", Latitude = "9.88498000", Longitude = "169.14345000" }
+                        new() { Id = 1, Name = "Likiep", Latitude = "9.82511000", Longitude = "169.31065000" }
                     }
                 },
 
@@ -278,7 +278,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Majuro",
                     StateCode = "MAJ",
                     Iso3166_2 = "MH-MAJ",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "7.09180000",
                     Longitude = "171.38020000",
                     Type = "municipality",
@@ -294,13 +294,13 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Maloelap",
                     StateCode = "MAL",
                     Iso3166_2 = "MH-MAL",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "8.75343611",
                     Longitude = "171.04888889",
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Taroa", Latitude = "48.00000000", Longitude = "33.41666667" }
+                        new() { Id = 1, Name = "Taroa", Latitude = "8.70576000", Longitude = "171.22750000" }
                     }
                 },
 
@@ -310,7 +310,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Mejit",
                     StateCode = "MEJ",
                     Iso3166_2 = "MH-MEJ",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "10.28333333",
                     Longitude = "170.88333333",
                     Type = "municipality",
@@ -326,7 +326,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Mili",
                     StateCode = "MIL",
                     Iso3166_2 = "MH-MIL",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "6.12621667",
                     Longitude = "171.97998056",
                     Type = "municipality",
@@ -342,7 +342,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Namdrik",
                     StateCode = "NMK",
                     Iso3166_2 = "MH-NMK",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "5.61666667",
                     Longitude = "168.11666667",
                     Type = "municipality",
@@ -358,7 +358,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Namu",
                     StateCode = "NMU",
                     Iso3166_2 = "MH-NMU",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "7.98333333",
                     Longitude = "168.17361111",
                     Type = "municipality",
@@ -374,7 +374,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Ralik",
                     StateCode = "L",
                     Iso3166_2 = "MH-L",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "8.23081700",
                     Longitude = "167.79532240",
                     Type = "chain",
@@ -389,7 +389,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Ratak",
                     StateCode = "T",
                     Iso3166_2 = "MH-T",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "8.61505500",
                     Longitude = "170.82055470",
                     Type = "chain",
@@ -404,7 +404,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Rongelap",
                     StateCode = "RON",
                     Iso3166_2 = "MH-RON",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "11.31666667",
                     Longitude = "166.78333333",
                     Type = "municipality",
@@ -420,7 +420,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Ujae",
                     StateCode = "UJA",
                     Iso3166_2 = "MH-UJA",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "9.05000000",
                     Longitude = "165.65000000",
                     Type = "municipality",
@@ -436,7 +436,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Utrik",
                     StateCode = "UTI",
                     Iso3166_2 = "MH-UTI",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "11.26730556",
                     Longitude = "169.78426111",
                     Type = "municipality",
@@ -452,7 +452,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Wotho",
                     StateCode = "WTH",
                     Iso3166_2 = "MH-WTH",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "10.10000000",
                     Longitude = "165.96666667",
                     Type = "municipality",
@@ -468,13 +468,13 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Wotje",
                     StateCode = "WTJ",
                     Iso3166_2 = "MH-WTJ",
-                    TimeZoneId = "Pacific/Kwajalein",
+                    TimeZoneId = "Pacific/Majuro",
                     Latitude = "9.43333333",
                     Longitude = "170.01666667",
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Wotje", Latitude = "9.43333333", Longitude = "170.01666667" }
+                        new() { Id = 1, Name = "Wotje", Latitude = "9.45222200", Longitude = "170.23722200" }
                     }
                 }
             }

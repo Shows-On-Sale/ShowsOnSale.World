@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "フォークランド（マルビナス）諸島",
                 ["it"] = "Isole Falkland o Isole Malvine",
                 ["zh-CN"] = "福克兰群岛",
-                ["tr"] = "Falkland Adalari",
+                ["tr"] = "Falkland Adaları",
                 ["ru"] = "Фолклендские острова",
                 ["uk"] = "Фолклендські острови",
                 ["pl"] = "Falklandy",

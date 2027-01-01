@@ -51,12 +51,12 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "クック諸島",
                 ["it"] = "Isole Cook",
                 ["zh-CN"] = "库克群岛",
-                ["tr"] = "Cook Adalari",
+                ["tr"] = "Cook Adaları",
                 ["ru"] = "Острова Кука",
                 ["uk"] = "Острови Кука",
                 ["pl"] = "Wyspy Cooka",
                 ["hi"] = "कुक आइलैंड्स",
-                ["ar"] = "كوك جزر"
+                ["ar"] = "جزر كوك"
             },
             States = new()
             {

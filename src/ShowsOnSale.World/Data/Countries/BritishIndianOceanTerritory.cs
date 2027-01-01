@@ -40,7 +40,7 @@ namespace ShowsOnSale.World.Data.Countries
             {
                 ["br"] = "Tiriad Meurvor Indez Breizh-Veur",
                 ["ko"] = "영국령 인도양 지역",
-                ["pt-BR"] = "Território Britânico do Oceano íÍdico",
+                ["pt-BR"] = "Território Britânico do Oceano Índico",
                 ["pt"] = "Território Britânico do Oceano Índico",
                 ["nl"] = "Britse Gebieden in de Indische Oceaan",
                 ["hr"] = "Britanski Indijskooceanski teritorij",
@@ -51,7 +51,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "イギリス領インド洋地域",
                 ["it"] = "Territorio britannico dell'oceano indiano",
                 ["zh-CN"] = "英属印度洋领地",
-                ["tr"] = "Britanya Hint Okyanusu Topraklari",
+                ["tr"] = "Britanya Hint Okyanusu Toprakları",
                 ["ru"] = "Британская территория в Индийском океане",
                 ["uk"] = "Британська територія в Індійському океані",
                 ["pl"] = "Brytyjskie Terytorium Oceanu Indyjskiego",

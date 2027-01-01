@@ -34,7 +34,7 @@ namespace ShowsOnSale.World.Data.Countries
             EmojiU = "U+1F1F9 U+1F1E8",
             Timezones = new()
             {
-                new() { ZoneName = "America/Grand_Turk", GmtOffset = -18000, GmtOffsetName = "UTC-05:00", Abbreviation = "EST", TzName = "Eastern Standard Time (North America" }
+                new() { ZoneName = "America/Grand_Turk", GmtOffset = -18000, GmtOffsetName = "UTC-05:00", Abbreviation = "EST", TzName = "Eastern Standard Time (North America)" }
             },
             Translations = new()
             {
@@ -46,17 +46,17 @@ namespace ShowsOnSale.World.Data.Countries
                 ["hr"] = "Otoci Turks i Caicos",
                 ["fa"] = "جزایر تورکس و کایکوس",
                 ["de"] = "Turks- und Caicosinseln",
-                ["es"] = "Islas Turks y Caicos",
+                ["es"] = "Islas Turcas y Caicos",
                 ["fr"] = "Îles Turques-et-Caïques",
                 ["ja"] = "タークス・カイコス諸島",
                 ["it"] = "Isole Turks e Caicos",
                 ["zh-CN"] = "特克斯和凯科斯群岛",
-                ["tr"] = "Turks Ve Caicos Adalari",
+                ["tr"] = "Turks ve Caicos Adaları",
                 ["ru"] = "Острова Теркс и Кайкос",
                 ["uk"] = "Острови Теркс і Кайкос",
                 ["pl"] = "Wyspy Turks i Caicos",
                 ["hi"] = "तुर्क और कैकोस द्वीप समूह",
-                ["ar"] = "جزر الأتراك وكايكوس"
+                ["ar"] = "جزر توركس وكايكوس"
             },
             States = new()
             {

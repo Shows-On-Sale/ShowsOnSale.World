@@ -22,7 +22,7 @@ namespace ShowsOnSale.World.Data.Countries
             CurrencyName = "Maldivian rufiyaa",
             CurrencySymbol = "Rf",
             Tld = ".mv",
-            Native = "Maldives",
+            Native = "ދިވެހިރާއްޖެ",
             Region = "Asia",
             RegionId = 3,
             Subregion = "Southern Asia",

@@ -20,7 +20,7 @@ namespace ShowsOnSale.World.Data.Countries
             Capital = "Vaduz",
             Currency = "CHF",
             CurrencyName = "Swiss franc",
-            CurrencySymbol = "CHf",
+            CurrencySymbol = "CHF",
             Tld = ".li",
             Native = "Liechtenstein",
             Region = "Europe",
@@ -55,7 +55,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ru"] = "Лихтенштейн",
                 ["uk"] = "Ліхтенштейн",
                 ["pl"] = "Liechtenstein",
-                ["hi"] = "लिकटेंस्टाइन",
+                ["hi"] = "लिचेंस्टीन",
                 ["ar"] = "ليختنشتاين"
             },
             States = new()

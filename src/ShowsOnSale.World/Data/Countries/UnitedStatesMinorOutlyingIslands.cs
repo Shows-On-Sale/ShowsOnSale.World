@@ -28,8 +28,8 @@ namespace ShowsOnSale.World.Data.Countries
             Subregion = "Northern America",
             SubregionId = 6,
             Nationality = "American",
-            Latitude = "0.00000000",
-            Longitude = "0.00000000",
+            Latitude = "19.30000000",
+            Longitude = "166.63333300",
             Emoji = "🇺🇲",
             EmojiU = "U+1F1FA U+1F1F2",
             Timezones = new()
@@ -52,12 +52,12 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "合衆国領有小離島",
                 ["it"] = "Isole minori esterne degli Stati Uniti d'America",
                 ["zh-CN"] = "美国本土外小岛屿",
-                ["tr"] = "Abd Küçük Harici Adalari",
+                ["tr"] = "ABD Küçük Harici Adaları",
                 ["ru"] = "Малые отдаленные острова Соединенных Штатов",
                 ["uk"] = "Малі віддалені острови Сполучених Штатів",
                 ["pl"] = "Mniejsze Wyspy Zewnętrzne Stanów Zjednoczonych",
-                ["hi"] = "यूनाइटेड स्टेट्स माइनर आउटिंग आइलैंड्स",
-                ["ar"] = "الولايات المتحدة الجزر البعيدة الصغرى"
+                ["hi"] = "संयुक्त राज्य अमेरिका के छोटे दूरस्थ द्वीपसमूह",
+                ["ar"] = "جزر الولايات المتحدة النائية"
             },
             States = new()
             {
@@ -188,7 +188,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Wake Island",
                     StateCode = "79",
                     Iso3166_2 = "UM-79",
-                    TimeZoneId = "Pacific/Midway",
+                    TimeZoneId = "Pacific/Wake",
                     Latitude = "19.27961900",
                     Longitude = "166.64993480",
                     Type = "island",

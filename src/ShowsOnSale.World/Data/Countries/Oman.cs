@@ -20,7 +20,7 @@ namespace ShowsOnSale.World.Data.Countries
             Capital = "Muscat",
             Currency = "OMR",
             CurrencyName = "Omani rial",
-            CurrencySymbol = ".ع.ر",
+            CurrencySymbol = "ر.ع",
             Tld = ".om",
             Native = "عمان",
             Region = "Asia",
@@ -49,7 +49,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["es"] = "Omán",
                 ["fr"] = "Oman",
                 ["ja"] = "オマーン",
-                ["it"] = "oman",
+                ["it"] = "Oman",
                 ["zh-CN"] = "阿曼",
                 ["tr"] = "Umman",
                 ["ru"] = "Оман",
@@ -225,8 +225,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "MU",
                     Iso3166_2 = "OM-MU",
                     TimeZoneId = "Asia/Muscat",
-                    Latitude = "26.15232150",
-                    Longitude = "56.32948950",
+                    Latitude = "26.00000000",
+                    Longitude = "56.30000000",
                     Type = "governorate",
                     Cities = new()
                     {

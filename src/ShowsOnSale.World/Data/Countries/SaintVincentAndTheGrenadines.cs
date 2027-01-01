@@ -46,17 +46,17 @@ namespace ShowsOnSale.World.Data.Countries
                 ["hr"] = "Sveti Vincent i Grenadini",
                 ["fa"] = "سنت وینسنت و گرنادین‌ها",
                 ["de"] = "Saint Vincent und die Grenadinen",
-                ["es"] = "San Vicente y Granadinas",
+                ["es"] = "San Vicente y las Granadinas",
                 ["fr"] = "Saint-Vincent-et-les-Grenadines",
                 ["ja"] = "セントビンセントおよびグレナディーン諸島",
                 ["it"] = "Saint Vincent e Grenadine",
                 ["zh-CN"] = "圣文森特和格林纳丁斯",
-                ["tr"] = "Saint Vincent Ve Grenadinler",
+                ["tr"] = "Saint Vincent ve Grenadinler",
                 ["ru"] = "Сент-Винсент и Гренадины",
                 ["uk"] = "Сент-Вінсент і Гренадини",
                 ["pl"] = "Saint Vincent i Grenadyny",
-                ["hi"] = "संत विंसेंट अँड थे ग्रेनडीनेस",
-                ["ar"] = "القديس فنسنت وجرينادين"
+                ["hi"] = "सेंट विंसेंट और ग्रेनाडाइंस",
+                ["ar"] = "سانت فنسنت وجزر غرينادين"
             },
             States = new()
             {
@@ -86,8 +86,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "06",
                     Iso3166_2 = "VC-06",
                     TimeZoneId = "America/St_Vincent",
-                    Latitude = "12.90447000",
-                    Longitude = "-61.27655690",
+                    Latitude = "13.01666667",
+                    Longitude = "-61.23333333",
                     Type = "parish",
                     Cities = new()
                     {
@@ -139,8 +139,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "parish",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Kingstown", Latitude = "13.15527000", Longitude = "-61.22742000" },
-                        new() { Id = 2, Name = "Kingstown Park", Latitude = "13.15924000", Longitude = "-61.23161000" }
+                        new() { Id = 1, Name = "Calliaqua", Latitude = "13.12867000", Longitude = "-61.19178000" },
+                        new() { Id = 2, Name = "Kingstown", Latitude = "13.15527000", Longitude = "-61.22742000" },
+                        new() { Id = 3, Name = "Kingstown Park", Latitude = "13.15924000", Longitude = "-61.23161000" }
                     }
                 },
 
