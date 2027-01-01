@@ -34,7 +34,7 @@ namespace ShowsOnSale.World.Data.Countries
             EmojiU = "U+1F1E8 U+1F1F7",
             Timezones = new()
             {
-                new() { ZoneName = "America/Costa_Rica", GmtOffset = -21600, GmtOffsetName = "UTC-06:00", Abbreviation = "CST", TzName = "Central Standard Time (North America" }
+                new() { ZoneName = "America/Costa_Rica", GmtOffset = -21600, GmtOffsetName = "UTC-06:00", Abbreviation = "CST", TzName = "Central Standard Time (North America)" }
             },
             Translations = new()
             {
@@ -83,24 +83,24 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 8, Name = "Guatuso", Latitude = "10.66667000", Longitude = "-84.83333000" },
                         new() { Id = 9, Name = "La Fortuna", Latitude = "10.47089000", Longitude = "-84.64535000" },
                         new() { Id = 10, Name = "Los Chiles", Latitude = "10.86667000", Longitude = "-84.66667000" },
-                        new() { Id = 11, Name = "Naranjo", Latitude = "10.11667000", Longitude = "-84.40000000" },
-                        new() { Id = 12, Name = "Orotina", Latitude = "9.90000000", Longitude = "-84.56667000" },
+                        new() { Id = 11, Name = "Naranjo", Latitude = "10.09866000", Longitude = "-84.37824000" },
+                        new() { Id = 12, Name = "Orotina", Latitude = "9.91193000", Longitude = "-84.52337000" },
                         new() { Id = 13, Name = "Palmares", Latitude = "10.03333000", Longitude = "-84.43333000" },
                         new() { Id = 14, Name = "Pital", Latitude = "10.45056000", Longitude = "-84.27406000" },
                         new() { Id = 15, Name = "Poás", Latitude = "10.08333000", Longitude = "-84.23333000" },
-                        new() { Id = 16, Name = "Pocosol", Latitude = "10.36667000", Longitude = "-84.61667000" },
+                        new() { Id = 16, Name = "Pocosol", Latitude = "10.75106340", Longitude = "-84.45564810" },
                         new() { Id = 17, Name = "Quesada", Latitude = "10.32381000", Longitude = "-84.42714000" },
                         new() { Id = 18, Name = "Río Segundo", Latitude = "10.24138000", Longitude = "-84.27933000" },
                         new() { Id = 19, Name = "Sabanilla", Latitude = "10.07404000", Longitude = "-84.21551000" },
                         new() { Id = 20, Name = "San Carlos", Latitude = "10.58333000", Longitude = "-84.41667000" },
                         new() { Id = 21, Name = "San José", Latitude = "10.95173000", Longitude = "-85.13610000" },
                         new() { Id = 22, Name = "San Juan", Latitude = "10.10248000", Longitude = "-84.31694000" },
-                        new() { Id = 23, Name = "San Mateo", Latitude = "9.95000000", Longitude = "-84.51667000" },
+                        new() { Id = 23, Name = "San Mateo", Latitude = "9.93635000", Longitude = "-84.52200000" },
                         new() { Id = 24, Name = "San Rafael", Latitude = "10.06403000", Longitude = "-84.47281000" },
                         new() { Id = 25, Name = "San Ramón", Latitude = "10.08718000", Longitude = "-84.47044000" },
                         new() { Id = 26, Name = "Santiago", Latitude = "10.02275000", Longitude = "-84.44420000" },
-                        new() { Id = 27, Name = "Upala", Latitude = "10.85000000", Longitude = "-85.16667000" },
-                        new() { Id = 28, Name = "Valverde Vega", Latitude = "10.18721000", Longitude = "-84.30290000" },
+                        new() { Id = 27, Name = "Sarchí", Latitude = "10.18721000", Longitude = "-84.30290000" },
+                        new() { Id = 28, Name = "Upala", Latitude = "10.89780000", Longitude = "-85.01310000" },
                         new() { Id = 29, Name = "Zarcero", Latitude = "10.20000000", Longitude = "-84.40000000" }
                     }
                 },
@@ -128,13 +128,13 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 9, Name = "Oreamuno", Latitude = "10.00000000", Longitude = "-83.83333000" },
                         new() { Id = 10, Name = "Orosí", Latitude = "9.79617000", Longitude = "-83.85383000" },
                         new() { Id = 11, Name = "Pacayas", Latitude = "9.80709000", Longitude = "-84.04764000" },
-                        new() { Id = 12, Name = "Paraíso", Latitude = "9.75000000", Longitude = "-83.80000000" },
+                        new() { Id = 12, Name = "Paraíso", Latitude = "9.83333333", Longitude = "-83.86666667" },
                         new() { Id = 13, Name = "Pejibaye", Latitude = "9.81135000", Longitude = "-83.70336000" },
                         new() { Id = 14, Name = "San Diego", Latitude = "9.89898000", Longitude = "-84.00287000" },
                         new() { Id = 15, Name = "Tobosi", Latitude = "9.83837000", Longitude = "-83.98391000" },
                         new() { Id = 16, Name = "Tres Ríos", Latitude = "9.90644000", Longitude = "-83.98760000" },
                         new() { Id = 17, Name = "Tucurrique", Latitude = "9.85336000", Longitude = "-83.72273000" },
-                        new() { Id = 18, Name = "Turrialba", Latitude = "9.80000000", Longitude = "-83.53333000" }
+                        new() { Id = 18, Name = "Turrialba", Latitude = "9.90000000", Longitude = "-83.68330000" }
                     }
                 },
 
@@ -151,7 +151,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Abangares", Latitude = "10.21667000", Longitude = "-85.00000000" },
-                        new() { Id = 2, Name = "Bagaces", Latitude = "10.50000000", Longitude = "-85.25000000" },
+                        new() { Id = 2, Name = "Bagaces", Latitude = "10.52541000", Longitude = "-85.25537000" },
                         new() { Id = 3, Name = "Belén", Latitude = "10.40789000", Longitude = "-85.58836000" },
                         new() { Id = 4, Name = "Cañas", Latitude = "10.48005000", Longitude = "-85.11349000" },
                         new() { Id = 5, Name = "Carrillo", Latitude = "10.41667000", Longitude = "-85.58333000" },
@@ -194,7 +194,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 11, Name = "San Isidro", Latitude = "10.03333000", Longitude = "-84.03333000" },
                         new() { Id = 12, Name = "San Josecito", Latitude = "10.01667000", Longitude = "-84.10000000" },
                         new() { Id = 13, Name = "San Pablo", Latitude = "10.00000000", Longitude = "-84.08333000" },
-                        new() { Id = 14, Name = "San Rafael", Latitude = "10.05000000", Longitude = "-84.06667000" },
+                        new() { Id = 14, Name = "San Rafael", Latitude = "10.01817000", Longitude = "-84.09465000" },
                         new() { Id = 15, Name = "Santa Bárbara", Latitude = "10.08333000", Longitude = "-84.15000000" },
                         new() { Id = 16, Name = "Santo Domingo", Latitude = "10.06389000", Longitude = "-84.15499000" },
                         new() { Id = 17, Name = "Sarapiquí", Latitude = "10.50000000", Longitude = "-84.00000000" }
@@ -217,11 +217,11 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 2, Name = "Guácimo", Latitude = "10.20000000", Longitude = "-83.66667000" },
                         new() { Id = 3, Name = "Guápiles", Latitude = "10.21682000", Longitude = "-83.78483000" },
                         new() { Id = 4, Name = "Limón", Latitude = "9.99074000", Longitude = "-83.03596000" },
-                        new() { Id = 5, Name = "Matina", Latitude = "10.00000000", Longitude = "-83.25000000" },
+                        new() { Id = 5, Name = "Matina", Latitude = "10.08550000", Longitude = "-83.28341667" },
                         new() { Id = 6, Name = "Pococí", Latitude = "10.50000000", Longitude = "-83.63333000" },
                         new() { Id = 7, Name = "Pocora", Latitude = "10.17185000", Longitude = "-83.60439000" },
                         new() { Id = 8, Name = "Roxana", Latitude = "10.26712000", Longitude = "-83.75110000" },
-                        new() { Id = 9, Name = "Siquirres", Latitude = "10.11667000", Longitude = "-83.50000000" },
+                        new() { Id = 9, Name = "Siquirres", Latitude = "10.09748000", Longitude = "-83.50659000" },
                         new() { Id = 10, Name = "Sixaola", Latitude = "9.52766000", Longitude = "-82.62185000" },
                         new() { Id = 11, Name = "Talamanca", Latitude = "9.50000000", Longitude = "-83.08333000" }
                     }
@@ -234,8 +234,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "P",
                     Iso3166_2 = "CR-P",
                     TimeZoneId = "America/Costa_Rica",
-                    Latitude = "9.09532790",
-                    Longitude = "-84.20030380",
+                    Latitude = "9.97794000",
+                    Longitude = "-84.83068000",
                     Type = "province",
                     Cities = new()
                     {

@@ -47,7 +47,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["fa"] = "گویان",
                 ["de"] = "Guyana",
                 ["es"] = "Guyana",
-                ["fr"] = "Guyane",
+                ["fr"] = "Guyana",
                 ["ja"] = "ガイアナ",
                 ["it"] = "Guyana",
                 ["zh-CN"] = "圭亚那",

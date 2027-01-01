@@ -46,7 +46,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["hr"] = "Grenada",
                 ["fa"] = "گرنادا",
                 ["de"] = "Grenada",
-                ["es"] = "Grenada",
+                ["es"] = "Granada",
                 ["fr"] = "Grenade",
                 ["ja"] = "グレナダ",
                 ["it"] = "Grenada",
@@ -64,7 +64,7 @@ namespace ShowsOnSale.World.Data.Countries
                 new()
                 {
                     Id = 1,
-                    Name = "Carriacou",
+                    Name = "Carriacou and Petite Martinique",
                     StateCode = "10",
                     Iso3166_2 = "GD-10",
                     TimeZoneId = "America/Grenada",

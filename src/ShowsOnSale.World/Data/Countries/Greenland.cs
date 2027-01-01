@@ -35,15 +35,15 @@ namespace ShowsOnSale.World.Data.Countries
             Timezones = new()
             {
                 new() { ZoneName = "America/Danmarkshavn", GmtOffset = 0, GmtOffsetName = "UTC±00", Abbreviation = "GMT", TzName = "Greenwich Mean Time" },
-                new() { ZoneName = "America/Nuuk", GmtOffset = -10800, GmtOffsetName = "UTC-03:00", Abbreviation = "WGT", TzName = "West Greenland Time" },
-                new() { ZoneName = "America/Scoresbysund", GmtOffset = -3600, GmtOffsetName = "UTC-01:00", Abbreviation = "EGT", TzName = "Eastern Greenland Time" },
+                new() { ZoneName = "America/Nuuk", GmtOffset = -7200, GmtOffsetName = "UTC-02:00", Abbreviation = "WGT", TzName = "West Greenland Time" },
+                new() { ZoneName = "America/Scoresbysund", GmtOffset = -7200, GmtOffsetName = "UTC-02:00", Abbreviation = "WGT", TzName = "West Greenland Time" },
                 new() { ZoneName = "America/Thule", GmtOffset = -14400, GmtOffsetName = "UTC-04:00", Abbreviation = "AST", TzName = "Atlantic Standard Time" }
             },
             Translations = new()
             {
                 ["br"] = "Greunland",
                 ["ko"] = "그린란드",
-                ["pt-BR"] = "Groelândia",
+                ["pt-BR"] = "Groenlândia",
                 ["pt"] = "Gronelândia",
                 ["nl"] = "Groenland",
                 ["hr"] = "Grenland",
@@ -96,7 +96,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Nanortalik", Latitude = "60.14308250", Longitude = "-45.25629050" },
-                        new() { Id = 2, Name = "Narsaq", Latitude = "60.91140780", Longitude = "-46.06857080" },
+                        new() { Id = 2, Name = "Narsaq", Latitude = "60.91222200", Longitude = "-46.04861100" },
                         new() { Id = 3, Name = "Qaqortoq", Latitude = "60.71959600", Longitude = "-46.05481630" }
                     }
                 },
@@ -107,16 +107,16 @@ namespace ShowsOnSale.World.Data.Countries
                     Name = "Qeqertalik",
                     StateCode = "QT",
                     Iso3166_2 = "GL-QT",
-                    TimeZoneId = "America/Danmarkshavn",
-                    Latitude = "68.82495530",
-                    Longitude = "-54.76224720",
+                    TimeZoneId = "America/Nuuk",
+                    Latitude = "68.70869000",
+                    Longitude = "-52.86366000",
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Aasiaat", Latitude = "68.70762800", Longitude = "-52.89951360" },
+                        new() { Id = 1, Name = "Aasiaat", Latitude = "68.70972200", Longitude = "-52.86944400" },
                         new() { Id = 2, Name = "Kangaatsiaq", Latitude = "68.30818450", Longitude = "-53.47685330" },
                         new() { Id = 3, Name = "Qasigiannguit", Latitude = "68.81986320", Longitude = "-51.20916370" },
-                        new() { Id = 4, Name = "Qeqertarsuaq", Latitude = "69.24430370", Longitude = "-53.56440060" }
+                        new() { Id = 4, Name = "Qeqertarsuaq", Latitude = "69.24722200", Longitude = "-53.53333300" }
                     }
                 },
 
@@ -133,7 +133,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Maniitsoq", Latitude = "65.40657990", Longitude = "-52.94225730" },
-                        new() { Id = 2, Name = "Sisimiut", Latitude = "66.93945740", Longitude = "-53.74567660" }
+                        new() { Id = 2, Name = "Sisimiut", Latitude = "66.93888900", Longitude = "-53.67222200" }
                     }
                 },
 
@@ -149,11 +149,11 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "municipality",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Ammassalik", Latitude = "65.61452670", Longitude = "-37.65014660" },
-                        new() { Id = 2, Name = "Ittoqqortoormiit", Latitude = "70.48634210", Longitude = "-21.97986600" },
-                        new() { Id = 3, Name = "Ivittuut", Latitude = "61.20651840", Longitude = "-48.18198510" },
-                        new() { Id = 4, Name = "Nuuk", Latitude = "64.17910090", Longitude = "-51.74800910" },
-                        new() { Id = 5, Name = "Paamiut", Latitude = "62.00259620", Longitude = "-49.70519590" }
+                        new() { Id = 1, Name = "Ittoqqortoormiit", Latitude = "70.48634210", Longitude = "-21.97986600" },
+                        new() { Id = 2, Name = "Ivittuut", Latitude = "61.20651840", Longitude = "-48.18198510" },
+                        new() { Id = 3, Name = "Nuuk", Latitude = "64.17910090", Longitude = "-51.74800910" },
+                        new() { Id = 4, Name = "Paamiut", Latitude = "61.99555600", Longitude = "-49.66361100" },
+                        new() { Id = 5, Name = "Tasiilaq", Latitude = "65.61452670", Longitude = "-37.65014660" }
                     }
                 }
             }

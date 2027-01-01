@@ -17,7 +17,7 @@ namespace ShowsOnSale.World.Data.Countries
             Iso2 = "IM",
             NumericCode = "833",
             PhoneCode = "44",
-            Capital = "Douglas, Isle of Man",
+            Capital = "Douglas",
             Currency = "GBP",
             CurrencyName = "British pound",
             CurrencySymbol = "£",
@@ -51,12 +51,12 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "マン島",
                 ["it"] = "Isola di Man",
                 ["zh-CN"] = "马恩岛",
-                ["tr"] = "Man Adasi",
-                ["ru"] = "Мэн (остров)",
-                ["uk"] = "Мен (острів Мен)",
-                ["pl"] = "Man (Wyspa)",
-                ["hi"] = "आदमी (आइल)",
-                ["ar"] = "رجل (جزيرة)"
+                ["tr"] = "Man Adası",
+                ["ru"] = "Остров Мэн",
+                ["uk"] = "Острів Мен",
+                ["pl"] = "Wyspa Man",
+                ["hi"] = "आइल ऑफ़ मैन",
+                ["ar"] = "جزيرة مان"
             },
             States = new()
             {
@@ -68,14 +68,14 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "01",
                     Iso3166_2 = "IM-01",
                     TimeZoneId = "Europe/Isle_of_Man",
-                    Latitude = "54.23592070",
-                    Longitude = "-4.51476690",
+                    Latitude = "54.32700000",
+                    Longitude = "-4.44400000",
                     Type = "sheadings",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Andreas", Latitude = "54.36841400", Longitude = "-4.52114630" },
-                        new() { Id = 2, Name = "Bride", Latitude = "54.38316570", Longitude = "-4.40803560" },
-                        new() { Id = 3, Name = "Lezayre", Latitude = "54.29621930", Longitude = "-4.53110150" }
+                        new() { Id = 1, Name = "Andreas", Latitude = "54.36694400", Longitude = "-4.44388900" },
+                        new() { Id = 2, Name = "Bride", Latitude = "54.38311000", Longitude = "-4.39088000" },
+                        new() { Id = 3, Name = "Lezayre", Latitude = "54.31734000", Longitude = "-4.41985000" }
                     }
                 },
 
@@ -86,14 +86,14 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "02",
                     Iso3166_2 = "IM-02",
                     TimeZoneId = "Europe/Isle_of_Man",
-                    Latitude = "54.23592070",
-                    Longitude = "-4.51476690",
+                    Latitude = "54.26100000",
+                    Longitude = "-4.39700000",
                     Type = "sheadings",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Lonan", Latitude = "54.22104520", Longitude = "-4.50103060" },
-                        new() { Id = 2, Name = "Maughold", Latitude = "54.25494540", Longitude = "-4.51223490" },
-                        new() { Id = 3, Name = "Onchan", Latitude = "54.19815080", Longitude = "-4.54908980" }
+                        new() { Id = 1, Name = "Lonan", Latitude = "54.21491000", Longitude = "-4.43264000" },
+                        new() { Id = 2, Name = "Maughold", Latitude = "54.29861000", Longitude = "-4.31761000" },
+                        new() { Id = 3, Name = "Onchan", Latitude = "54.17478000", Longitude = "-4.45521000" }
                     }
                 },
 
@@ -104,8 +104,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "03",
                     Iso3166_2 = "IM-03",
                     TimeZoneId = "Europe/Isle_of_Man",
-                    Latitude = "54.23592070",
-                    Longitude = "-4.51476690",
+                    Latitude = "54.21300000",
+                    Longitude = "-4.66000000",
                     Type = "sheadings",
                     Cities = new()
                     {
@@ -120,13 +120,13 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "04",
                     Iso3166_2 = "IM-04",
                     TimeZoneId = "Europe/Isle_of_Man",
-                    Latitude = "54.23592070",
-                    Longitude = "-4.51476690",
+                    Latitude = "54.27472222",
+                    Longitude = "-4.55027778",
                     Type = "sheadings",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Ballaugh", Latitude = "54.30481210", Longitude = "-4.62075260" },
-                        new() { Id = 2, Name = "Jurby", Latitude = "54.35905280", Longitude = "-4.54065860" },
+                        new() { Id = 1, Name = "Ballaugh", Latitude = "54.31000000", Longitude = "-4.54200000" },
+                        new() { Id = 2, Name = "Jurby", Latitude = "54.36276000", Longitude = "-4.51838000" },
                         new() { Id = 3, Name = "Michael", Latitude = "54.27427780", Longitude = "-4.64273250" }
                     }
                 },
@@ -144,8 +144,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Braddan", Latitude = "54.16328280", Longitude = "-4.52585060" },
-                        new() { Id = 2, Name = "Marown", Latitude = "54.18462420", Longitude = "-4.64952180" },
-                        new() { Id = 3, Name = "Santon", Latitude = "54.12054890", Longitude = "-4.64937750" }
+                        new() { Id = 2, Name = "Marown", Latitude = "54.17777800", Longitude = "-4.56444400" },
+                        new() { Id = 3, Name = "Santon", Latitude = "54.12100000", Longitude = "-4.58100000" }
                     }
                 },
 
@@ -156,13 +156,13 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "06",
                     Iso3166_2 = "IM-06",
                     TimeZoneId = "Europe/Isle_of_Man",
-                    Latitude = "54.23592070",
-                    Longitude = "-4.51476690",
+                    Latitude = "54.11694444",
+                    Longitude = "-4.67888889",
                     Type = "sheadings",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Arbory", Latitude = "54.10878070", Longitude = "-4.83564540" },
-                        new() { Id = 2, Name = "Malew", Latitude = "54.11180490", Longitude = "-4.80138270" },
+                        new() { Id = 1, Name = "Arbory", Latitude = "54.10800000", Longitude = "-4.69400000" },
+                        new() { Id = 2, Name = "Malew", Latitude = "54.10055600", Longitude = "-4.63750000" },
                         new() { Id = 3, Name = "Rushen", Latitude = "54.09084920", Longitude = "-4.84149820" }
                     }
                 }

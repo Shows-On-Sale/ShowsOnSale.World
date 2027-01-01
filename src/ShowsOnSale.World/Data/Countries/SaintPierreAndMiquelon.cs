@@ -34,7 +34,7 @@ namespace ShowsOnSale.World.Data.Countries
             EmojiU = "U+1F1F5 U+1F1F2",
             Timezones = new()
             {
-                new() { ZoneName = "America/Miquelon", GmtOffset = -10800, GmtOffsetName = "UTC-03:00", Abbreviation = "PMDT", TzName = "Pierre & Miquelon Daylight Time" }
+                new() { ZoneName = "America/Miquelon", GmtOffset = -10800, GmtOffsetName = "UTC-03:00", Abbreviation = "PMST", TzName = "Saint Pierre & Miquelon Standard Time" }
             },
             Translations = new()
             {
@@ -51,15 +51,32 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "サンピエール島・ミクロン島",
                 ["it"] = "Saint-Pierre e Miquelon",
                 ["zh-CN"] = "圣皮埃尔和密克隆",
-                ["tr"] = "Saint Pierre Ve Miquelon",
+                ["tr"] = "Saint Pierre ve Miquelon",
                 ["ru"] = "Сен-Пьер и Микелон",
                 ["uk"] = "Сен-П'єр і Мікелон",
                 ["pl"] = "Saint-Pierre i Miquelon",
                 ["hi"] = "सेंट पियरे और मिकेलोन",
-                ["ar"] = "القديس بيير وميكلون"
+                ["ar"] = "سان بيير وميكلون"
             },
             States = new()
             {
+
+                new()
+                {
+                    Id = 1,
+                    Name = "Saint-Pierre and Miquelon",
+                    StateCode = "01",
+                    Iso3166_2 = "FR-PM",
+                    TimeZoneId = "America/Miquelon",
+                    Latitude = "46.83333333",
+                    Longitude = "-56.33333333",
+                    Type = "overseas collectivity",
+                    Cities = new()
+                    {
+                        new() { Id = 1, Name = "Miquelon-Langlade", Latitude = "47.09722222", Longitude = "-56.38138889" },
+                        new() { Id = 2, Name = "Saint-Pierre", Latitude = "46.77833333", Longitude = "-56.17750000" }
+                    }
+                }
             }
         };
     }

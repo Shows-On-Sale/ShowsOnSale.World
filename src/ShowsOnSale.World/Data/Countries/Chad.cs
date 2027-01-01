@@ -53,7 +53,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["zh-CN"] = "乍得",
                 ["tr"] = "Çad",
                 ["ru"] = "Чад",
-                ["uk"] = "Чад.",
+                ["uk"] = "Чад",
                 ["pl"] = "Czad",
                 ["hi"] = "चाड",
                 ["ar"] = "تشاد"
@@ -124,11 +124,10 @@ namespace ShowsOnSale.World.Data.Countries
                     {
                         new() { Id = 1, Name = "Baguirmi Department", Latitude = "11.39833333", Longitude = "16.16750000" },
                         new() { Id = 2, Name = "Bousso", Latitude = "10.48250000", Longitude = "16.71611111" },
-                        new() { Id = 3, Name = "Dababa", Latitude = "12.38000000", Longitude = "17.06000000" },
-                        new() { Id = 4, Name = "Gaoui", Latitude = "12.18070000", Longitude = "15.14760000" },
-                        new() { Id = 5, Name = "Linia", Latitude = "12.05621410", Longitude = "15.30379870" },
-                        new() { Id = 6, Name = "Mandjafa", Latitude = "11.19861111", Longitude = "15.36111111" },
-                        new() { Id = 7, Name = "Massenya", Latitude = "11.40277778", Longitude = "16.17000000" }
+                        new() { Id = 3, Name = "Gaoui", Latitude = "12.18070000", Longitude = "15.14760000" },
+                        new() { Id = 4, Name = "Linia", Latitude = "12.05621410", Longitude = "15.30379870" },
+                        new() { Id = 5, Name = "Mandjafa", Latitude = "11.19861111", Longitude = "15.36111111" },
+                        new() { Id = 6, Name = "Massenya", Latitude = "11.40277778", Longitude = "16.17000000" }
                     }
                 },
 
@@ -194,8 +193,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Bokoro", Latitude = "12.37813000", Longitude = "17.05876000" },
-                        new() { Id = 2, Name = "Massaguet", Latitude = "12.47554000", Longitude = "15.43647000" },
-                        new() { Id = 3, Name = "Massakory", Latitude = "12.99600000", Longitude = "15.72927000" }
+                        new() { Id = 2, Name = "Dababa", Latitude = "12.38000000", Longitude = "17.06000000" },
+                        new() { Id = 3, Name = "Massaguet", Latitude = "12.47554000", Longitude = "15.43647000" },
+                        new() { Id = 4, Name = "Massakory", Latitude = "12.99600000", Longitude = "15.72927000" }
                     }
                 },
 
@@ -299,8 +299,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Bongor", Latitude = "10.28056000", Longitude = "15.37222000" },
-                        new() { Id = 2, Name = "Gounou Gaya", Latitude = "9.62940000", Longitude = "15.51320000" },
-                        new() { Id = 3, Name = "Guelendeng", Latitude = "10.91762000", Longitude = "15.55011000" }
+                        new() { Id = 2, Name = "Fianga", Latitude = "9.91460000", Longitude = "15.13990000" },
+                        new() { Id = 3, Name = "Gounou Gaya", Latitude = "9.62940000", Longitude = "15.51320000" },
+                        new() { Id = 4, Name = "Guelendeng", Latitude = "10.91762000", Longitude = "15.55011000" }
                     }
                 },
 
@@ -434,7 +435,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "province",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Aozou", Latitude = "21.83750000", Longitude = "17.42750000" }
+                        new() { Id = 1, Name = "Aozou", Latitude = "21.83750000", Longitude = "17.42750000" },
+                        new() { Id = 2, Name = "Bardaï", Latitude = "21.35468000", Longitude = "17.00158000" }
                     }
                 },
 

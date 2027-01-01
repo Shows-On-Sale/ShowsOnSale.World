@@ -223,8 +223,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "EX",
                     Iso3166_2 = "BS-EX",
                     TimeZoneId = "America/Nassau",
-                    Latitude = "23.96850000",
-                    Longitude = "-76.17990490",
+                    Latitude = "23.51616000",
+                    Longitude = "-75.78665000",
                     Type = "district",
                     Cities = new()
                     {
@@ -365,8 +365,8 @@ namespace ShowsOnSale.World.Data.Countries
                     StateCode = "MI",
                     Iso3166_2 = "BS-MI",
                     TimeZoneId = "America/Nassau",
-                    Latitude = "25.86666700",
-                    Longitude = "-77.96666700",
+                    Latitude = "26.30000000",
+                    Longitude = "-77.55000000",
                     Type = "district",
                     Cities = new()
                     {

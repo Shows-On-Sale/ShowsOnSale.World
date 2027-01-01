@@ -49,17 +49,33 @@ namespace ShowsOnSale.World.Data.Countries
                 ["es"] = "San Bartolomé",
                 ["fr"] = "Saint-Barthélemy",
                 ["ja"] = "サン・バルテルミー",
-                ["it"] = "Antille Francesi",
+                ["it"] = "Saint-Barthélemy",
                 ["zh-CN"] = "圣巴泰勒米",
                 ["tr"] = "Saint Barthélemy",
                 ["ru"] = "Сен-Бартелеми",
                 ["uk"] = "Сен-Бартелемі",
-                ["pl"] = "Saint-Barthelemy",
+                ["pl"] = "Saint-Barthélemy",
                 ["hi"] = "सेंट बार्थेलेमी",
                 ["ar"] = "سان بارثيليمي"
             },
             States = new()
             {
+
+                new()
+                {
+                    Id = 1,
+                    Name = "Saint-Barthélemy",
+                    StateCode = "01",
+                    Iso3166_2 = "FR-BL",
+                    TimeZoneId = "America/St_Barthelemy",
+                    Latitude = "17.90000000",
+                    Longitude = "-62.83333333",
+                    Type = "overseas collectivity",
+                    Cities = new()
+                    {
+                        new() { Id = 1, Name = "Gustavia", Latitude = "17.89790833", Longitude = "-62.85055556" }
+                    }
+                }
             }
         };
     }

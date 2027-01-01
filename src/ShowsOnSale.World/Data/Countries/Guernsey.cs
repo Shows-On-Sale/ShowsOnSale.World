@@ -39,7 +39,7 @@ namespace ShowsOnSale.World.Data.Countries
             Translations = new()
             {
                 ["br"] = "Gwernenez",
-                ["ko"] = "건지, 올더니",
+                ["ko"] = "건지",
                 ["pt-BR"] = "Guernsey",
                 ["pt"] = "Guernsey",
                 ["nl"] = "Guernsey",
@@ -51,10 +51,10 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "ガーンジー",
                 ["it"] = "Guernsey",
                 ["zh-CN"] = "根西岛",
-                ["tr"] = "Alderney",
-                ["ru"] = "Гернси и Олдерни",
-                ["uk"] = "Гернсі та Олдерні",
-                ["pl"] = "Guernsey i Alderney",
+                ["tr"] = "Guernsey",
+                ["ru"] = "Гернси",
+                ["uk"] = "Гернсі",
+                ["pl"] = "Guernsey",
                 ["hi"] = "ग्वेर्नसे",
                 ["ar"] = "غيرنسي"
             },

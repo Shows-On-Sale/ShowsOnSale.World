@@ -50,7 +50,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["fr"] = "République dominicaine",
                 ["ja"] = "ドミニカ共和国",
                 ["it"] = "Repubblica Dominicana",
-                ["zh-CN"] = "多明尼加共和国",
+                ["zh-CN"] = "多米尼加共和国",
                 ["tr"] = "Dominik Cumhuriyeti",
                 ["ru"] = "Доминиканская Республика",
                 ["uk"] = "Домініканська Республіка",
@@ -105,7 +105,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 3, Name = "La Uvilla", Latitude = "18.36186000", Longitude = "-71.21046000" },
                         new() { Id = 4, Name = "Los Ríos", Latitude = "18.52131000", Longitude = "-71.59106000" },
                         new() { Id = 5, Name = "Neiba", Latitude = "18.48137000", Longitude = "-71.41965000" },
-                        new() { Id = 6, Name = "Tamayo", Latitude = "18.50000000", Longitude = "-71.16667000" },
+                        new() { Id = 6, Name = "Tamayo", Latitude = "18.39470000", Longitude = "-71.20290000" },
                         new() { Id = 7, Name = "Villa Jaragua", Latitude = "18.49077000", Longitude = "-71.48377000" }
                     }
                 },
@@ -347,7 +347,7 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 3, Name = "Jamao al Norte", Latitude = "19.63552000", Longitude = "-70.44664000" },
                         new() { Id = 4, Name = "Joba Arriba", Latitude = "19.56667000", Longitude = "-70.26667000" },
                         new() { Id = 5, Name = "Juan López Abajo", Latitude = "19.43333000", Longitude = "-70.50000000" },
-                        new() { Id = 6, Name = "Moca", Latitude = "19.50000000", Longitude = "-70.50000000" },
+                        new() { Id = 6, Name = "Moca", Latitude = "19.38333333", Longitude = "-70.51666667" },
                         new() { Id = 7, Name = "San Víctor Arriba", Latitude = "19.47741000", Longitude = "-70.53585000" },
                         new() { Id = 8, Name = "Veragua Arriba", Latitude = "19.58333000", Longitude = "-70.33333000" }
                     }
@@ -607,7 +607,7 @@ namespace ShowsOnSale.World.Data.Countries
                     {
                         new() { Id = 1, Name = "Juancho", Latitude = "17.85782000", Longitude = "-71.29311000" },
                         new() { Id = 2, Name = "Oviedo", Latitude = "17.80136000", Longitude = "-71.40100000" },
-                        new() { Id = 3, Name = "Pedernales", Latitude = "18.08333000", Longitude = "-71.60000000" }
+                        new() { Id = 3, Name = "Pedernales", Latitude = "18.03838055", Longitude = "-71.74403055" }
                     }
                 },
 

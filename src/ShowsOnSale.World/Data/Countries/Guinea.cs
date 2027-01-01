@@ -73,6 +73,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Beyla", Latitude = "8.69011000", Longitude = "-8.64869000" }
                     }
                 },
 
@@ -88,6 +89,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Boffa", Latitude = "10.18416667", Longitude = "-14.04388889" }
                     }
                 },
 
@@ -103,17 +105,9 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "administrative region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Boffa", Latitude = "10.33333000", Longitude = "-14.16667000" },
-                        new() { Id = 2, Name = "Boké", Latitude = "10.93217000", Longitude = "-14.29055000" },
-                        new() { Id = 3, Name = "Boke Prefecture", Latitude = "11.08333000", Longitude = "-14.41667000" },
-                        new() { Id = 4, Name = "Fria", Latitude = "10.41667000", Longitude = "-13.58333000" },
-                        new() { Id = 5, Name = "Gaoual", Latitude = "11.75409600", Longitude = "-13.20033300" },
-                        new() { Id = 6, Name = "Gaoual Prefecture", Latitude = "11.72434350", Longitude = "-13.24778750" },
-                        new() { Id = 7, Name = "Kimbo", Latitude = "10.40000000", Longitude = "-13.55000000" },
-                        new() { Id = 8, Name = "Koundara", Latitude = "12.48333000", Longitude = "-13.30000000" },
-                        new() { Id = 9, Name = "Koundara Prefecture", Latitude = "12.41667000", Longitude = "-13.16667000" },
-                        new() { Id = 10, Name = "Sanguéya", Latitude = "10.70000000", Longitude = "-14.36667000" },
-                        new() { Id = 11, Name = "Youkounkoun", Latitude = "12.53110000", Longitude = "-13.12240000" }
+                        new() { Id = 1, Name = "Boke Prefecture", Latitude = "11.08333000", Longitude = "-14.41667000" },
+                        new() { Id = 2, Name = "Gaoual Prefecture", Latitude = "11.75027800", Longitude = "-13.20111100" },
+                        new() { Id = 3, Name = "Koundara Prefecture", Latitude = "12.41667000", Longitude = "-13.16667000" }
                     }
                 },
 
@@ -129,6 +123,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Boké", Latitude = "10.93217000", Longitude = "-14.29055000" },
+                        new() { Id = 2, Name = "Sanguéya", Latitude = "10.70000000", Longitude = "-14.36667000" }
                     }
                 },
 
@@ -176,6 +172,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Bissikrima", Latitude = "10.85000000", Longitude = "-10.93333000" },
+                        new() { Id = 2, Name = "Dabola", Latitude = "10.74330000", Longitude = "-11.10778000" }
                     }
                 },
 
@@ -191,6 +189,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Dalaba", Latitude = "10.69249000", Longitude = "-12.24967000" }
                     }
                 },
 
@@ -221,6 +220,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Dubréka", Latitude = "9.79111000", Longitude = "-13.52333000" },
+                        new() { Id = 2, Name = "Tondon", Latitude = "10.36667000", Longitude = "-13.35000000" }
                     }
                 },
 
@@ -251,6 +252,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Faranah", Latitude = "10.04036000", Longitude = "-10.74343000" }
                     }
                 },
 
@@ -266,6 +268,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Forécariah", Latitude = "9.43056000", Longitude = "-13.08806000" }
                     }
                 },
 
@@ -281,6 +284,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Fria", Latitude = "10.36676000", Longitude = "-13.58253000" },
+                        new() { Id = 2, Name = "Kimbo", Latitude = "10.40000000", Longitude = "-13.55000000" }
                     }
                 },
 
@@ -296,6 +301,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Gaoual", Latitude = "11.75409600", Longitude = "-13.20033300" }
                     }
                 },
 
@@ -311,6 +317,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Gueckedou", Latitude = "8.56744000", Longitude = "-10.13360000" }
                     }
                 },
 
@@ -326,6 +333,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Kankan", Latitude = "10.38542000", Longitude = "-9.30568000" },
+                        new() { Id = 2, Name = "Tokonou", Latitude = "9.65000000", Longitude = "-9.78333000" }
                     }
                 },
 
@@ -341,16 +350,10 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "administrative region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Kankan", Latitude = "10.38542000", Longitude = "-9.30568000" },
-                        new() { Id = 2, Name = "Kankan Prefecture", Latitude = "10.27100000", Longitude = "-9.17800000" },
-                        new() { Id = 3, Name = "Kérouané", Latitude = "9.26667000", Longitude = "-9.01667000" },
-                        new() { Id = 4, Name = "Kerouane Prefecture", Latitude = "9.16667000", Longitude = "-9.08333000" },
-                        new() { Id = 5, Name = "Kouroussa", Latitude = "10.66667000", Longitude = "-9.91667000" },
-                        new() { Id = 6, Name = "Mandiana", Latitude = "10.62577000", Longitude = "-8.69413000" },
-                        new() { Id = 7, Name = "Mandiana Prefecture", Latitude = "10.65800000", Longitude = "-8.61500000" },
-                        new() { Id = 8, Name = "Siguiri", Latitude = "11.42282000", Longitude = "-9.16852000" },
-                        new() { Id = 9, Name = "Siguiri Prefecture", Latitude = "11.66667000", Longitude = "-9.50000000" },
-                        new() { Id = 10, Name = "Tokonou", Latitude = "9.65000000", Longitude = "-9.78333000" }
+                        new() { Id = 1, Name = "Kankan Prefecture", Latitude = "10.27100000", Longitude = "-9.17800000" },
+                        new() { Id = 2, Name = "Kerouane Prefecture", Latitude = "9.16667000", Longitude = "-9.08333000" },
+                        new() { Id = 3, Name = "Mandiana Prefecture", Latitude = "10.65800000", Longitude = "-8.61500000" },
+                        new() { Id = 4, Name = "Siguiri Prefecture", Latitude = "11.66667000", Longitude = "-9.50000000" }
                     }
                 },
 
@@ -366,6 +369,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Kérouané", Latitude = "9.26667000", Longitude = "-9.01667000" }
                     }
                 },
 
@@ -382,14 +386,10 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Coyah", Latitude = "9.75000000", Longitude = "-13.41667000" },
-                        new() { Id = 2, Name = "Dubréka", Latitude = "9.79111000", Longitude = "-13.52333000" },
-                        new() { Id = 3, Name = "Forécariah", Latitude = "9.43056000", Longitude = "-13.08806000" },
-                        new() { Id = 4, Name = "Kindia", Latitude = "10.08333000", Longitude = "-12.80000000" },
-                        new() { Id = 5, Name = "Préfecture de Dubréka", Latitude = "10.25000000", Longitude = "-13.41667000" },
-                        new() { Id = 6, Name = "Préfecture de Forécariah", Latitude = "9.43333000", Longitude = "-13.10000000" },
-                        new() { Id = 7, Name = "Télimélé", Latitude = "10.90000000", Longitude = "-13.03333000" },
-                        new() { Id = 8, Name = "Telimele Prefecture", Latitude = "10.91667000", Longitude = "-13.33333000" },
-                        new() { Id = 9, Name = "Tondon", Latitude = "10.36667000", Longitude = "-13.35000000" }
+                        new() { Id = 2, Name = "Kindia", Latitude = "10.08333000", Longitude = "-12.80000000" },
+                        new() { Id = 3, Name = "Préfecture de Dubréka", Latitude = "10.25000000", Longitude = "-13.41667000" },
+                        new() { Id = 4, Name = "Préfecture de Forécariah", Latitude = "9.43333000", Longitude = "-13.10000000" },
+                        new() { Id = 5, Name = "Telimele Prefecture", Latitude = "10.91667000", Longitude = "-13.33333000" }
                     }
                 },
 
@@ -420,6 +420,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Kissidougou", Latitude = "9.18480000", Longitude = "-10.09987000" }
                     }
                 },
 
@@ -435,6 +436,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Koubia", Latitude = "11.58632000", Longitude = "-11.89485000" }
                     }
                 },
 
@@ -450,6 +452,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Koundara", Latitude = "12.48333000", Longitude = "-13.30000000" },
+                        new() { Id = 2, Name = "Youkounkoun", Latitude = "12.53110000", Longitude = "-13.12240000" }
                     }
                 },
 
@@ -465,6 +469,8 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Douako", Latitude = "9.73333000", Longitude = "-10.18333000" },
+                        new() { Id = 2, Name = "Kouroussa", Latitude = "10.65000000", Longitude = "-9.88333000" }
                     }
                 },
 
@@ -480,6 +486,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Labé", Latitude = "11.31823000", Longitude = "-12.28332000" }
                     }
                 },
 
@@ -495,15 +502,10 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "administrative region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Koubia", Latitude = "11.58333000", Longitude = "-11.83333000" },
-                        new() { Id = 2, Name = "Labé", Latitude = "11.31823000", Longitude = "-12.28332000" },
-                        new() { Id = 3, Name = "Labe Prefecture", Latitude = "11.36600000", Longitude = "-12.30000000" },
-                        new() { Id = 4, Name = "Lélouma", Latitude = "11.42383000", Longitude = "-12.68183000" },
-                        new() { Id = 5, Name = "Lelouma Prefecture", Latitude = "11.41667000", Longitude = "-12.66667000" },
-                        new() { Id = 6, Name = "Mali", Latitude = "12.07900000", Longitude = "-12.29820000" },
-                        new() { Id = 7, Name = "Mali Prefecture", Latitude = "12.08333000", Longitude = "-12.08333000" },
-                        new() { Id = 8, Name = "Tougué", Latitude = "11.44503000", Longitude = "-11.66422000" },
-                        new() { Id = 9, Name = "Tougue Prefecture", Latitude = "11.46667000", Longitude = "-11.60000000" }
+                        new() { Id = 1, Name = "Labe Prefecture", Latitude = "11.36600000", Longitude = "-12.30000000" },
+                        new() { Id = 2, Name = "Lelouma Prefecture", Latitude = "11.41667000", Longitude = "-12.66667000" },
+                        new() { Id = 3, Name = "Mali Prefecture", Latitude = "12.08333000", Longitude = "-12.08333000" },
+                        new() { Id = 4, Name = "Tougue Prefecture", Latitude = "11.46667000", Longitude = "-11.60000000" }
                     }
                 },
 
@@ -519,6 +521,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Lélouma", Latitude = "11.42383000", Longitude = "-12.68183000" }
                     }
                 },
 
@@ -534,6 +537,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Lola", Latitude = "7.80000000", Longitude = "-8.53333000" }
                     }
                 },
 
@@ -564,6 +568,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Mali", Latitude = "12.07900000", Longitude = "-12.29820000" }
                     }
                 },
 
@@ -579,10 +584,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "administrative region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Dalaba", Latitude = "10.75000000", Longitude = "-12.30000000" },
-                        new() { Id = 2, Name = "Mamou", Latitude = "10.37546000", Longitude = "-12.09148000" },
-                        new() { Id = 3, Name = "Mamou Prefecture", Latitude = "10.45900000", Longitude = "-11.81500000" },
-                        new() { Id = 4, Name = "Pita", Latitude = "10.83333000", Longitude = "-12.58333000" }
+                        new() { Id = 1, Name = "Mamou Prefecture", Latitude = "10.45900000", Longitude = "-11.81500000" }
                     }
                 },
 
@@ -598,6 +600,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Mamou", Latitude = "10.37546000", Longitude = "-12.09148000" }
                     }
                 },
 
@@ -613,6 +616,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Mandiana", Latitude = "10.62577000", Longitude = "-8.69413000" }
                     }
                 },
 
@@ -628,15 +632,10 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "administrative region",
                     Cities = new()
                     {
-                        new() { Id = 1, Name = "Beyla", Latitude = "8.69011000", Longitude = "-8.64869000" },
-                        new() { Id = 2, Name = "Beyla Prefecture", Latitude = "8.91667000", Longitude = "-8.41667000" },
-                        new() { Id = 3, Name = "Gueckedou", Latitude = "8.56744000", Longitude = "-10.13360000" },
-                        new() { Id = 4, Name = "Lola", Latitude = "7.83333000", Longitude = "-8.33333000" },
-                        new() { Id = 5, Name = "Macenta", Latitude = "8.50000000", Longitude = "-9.41667000" },
-                        new() { Id = 6, Name = "Nzérékoré", Latitude = "7.75624000", Longitude = "-8.81790000" },
-                        new() { Id = 7, Name = "Nzerekore Prefecture", Latitude = "7.94500000", Longitude = "-8.78300000" },
-                        new() { Id = 8, Name = "Préfecture de Guékédou", Latitude = "8.66667000", Longitude = "-10.25000000" },
-                        new() { Id = 9, Name = "Yomou", Latitude = "7.50000000", Longitude = "-9.16667000" }
+                        new() { Id = 1, Name = "Beyla Prefecture", Latitude = "8.91667000", Longitude = "-8.41667000" },
+                        new() { Id = 2, Name = "Macenta", Latitude = "8.50000000", Longitude = "-9.41667000" },
+                        new() { Id = 3, Name = "Nzerekore Prefecture", Latitude = "7.94500000", Longitude = "-8.78300000" },
+                        new() { Id = 4, Name = "Préfecture de Guékédou", Latitude = "8.66667000", Longitude = "-10.25000000" }
                     }
                 },
 
@@ -652,6 +651,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Nzérékoré", Latitude = "7.75624000", Longitude = "-8.81790000" }
                     }
                 },
 
@@ -667,6 +667,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Pita", Latitude = "11.05880000", Longitude = "-12.39950000" }
                     }
                 },
 
@@ -682,6 +683,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Siguiri", Latitude = "11.42282000", Longitude = "-9.16852000" }
                     }
                 },
 
@@ -697,6 +699,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Télimélé", Latitude = "10.90000000", Longitude = "-13.03333000" }
                     }
                 },
 
@@ -712,6 +715,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Tougué", Latitude = "11.44503000", Longitude = "-11.66422000" }
                     }
                 },
 
@@ -727,6 +731,7 @@ namespace ShowsOnSale.World.Data.Countries
                     Type = "prefecture",
                     Cities = new()
                     {
+                        new() { Id = 1, Name = "Yomou", Latitude = "7.56748000", Longitude = "-9.26283000" }
                     }
                 }
             }

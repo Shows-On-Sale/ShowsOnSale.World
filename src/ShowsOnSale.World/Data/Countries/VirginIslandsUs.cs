@@ -42,7 +42,7 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ko"] = "미국령 버진아일랜드",
                 ["pt-BR"] = "Ilhas Virgens Americanas",
                 ["pt"] = "Ilhas Virgens Americanas",
-                ["nl"] = "Verenigde Staten Maagdeneilanden",
+                ["nl"] = "Amerikaanse Maagdeneilanden",
                 ["fa"] = "جزایر ویرجین آمریکا",
                 ["de"] = "Amerikanische Jungferninseln",
                 ["es"] = "Islas Vírgenes de los Estados Unidos",
@@ -50,12 +50,13 @@ namespace ShowsOnSale.World.Data.Countries
                 ["ja"] = "アメリカ領ヴァージン諸島",
                 ["it"] = "Isole Vergini americane",
                 ["zh-CN"] = "维尔京群岛（美国）",
-                ["tr"] = "Abd Virjin Adalari",
+                ["tr"] = "ABD Virjin Adaları",
                 ["ru"] = "Виргинские острова (США)",
                 ["uk"] = "Віргінські острови (США)",
                 ["pl"] = "Wyspy Dziewicze (USA)",
                 ["hi"] = "वर्जिन आइलैंड्स (यूएस)",
-                ["ar"] = "جزر فيرجن (الولايات المتحدة)"
+                ["ar"] = "جزر فيرجن (الولايات المتحدة)",
+                ["hr"] = "Američki Djevičanski Otoci"
             },
             States = new()
             {
@@ -75,12 +76,12 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 1, Name = "Christiansted", Latitude = "17.74403640", Longitude = "-64.71060860" },
                         new() { Id = 2, Name = "East End", Latitude = "17.75238820", Longitude = "-64.67030100" },
                         new() { Id = 3, Name = "Frederiksted", Latitude = "17.71246910", Longitude = "-64.88671920" },
-                        new() { Id = 4, Name = "Good Hope", Latitude = "17.72234420", Longitude = "-64.71724940" },
-                        new() { Id = 5, Name = "Northcentral", Latitude = "17.75011450", Longitude = "-64.82384910" },
-                        new() { Id = 6, Name = "Northwest", Latitude = "17.73827820", Longitude = "-64.89063470" },
-                        new() { Id = 7, Name = "Sion Farm", Latitude = "17.75432760", Longitude = "-64.77946110" },
+                        new() { Id = 4, Name = "Good Hope", Latitude = "17.69361111", Longitude = "-64.84861111" },
+                        new() { Id = 5, Name = "Northcentral", Latitude = "17.75330000", Longitude = "-64.79238000" },
+                        new() { Id = 6, Name = "Northwest", Latitude = "17.73732000", Longitude = "-64.85333000" },
+                        new() { Id = 7, Name = "Sion Farm", Latitude = "17.74111100", Longitude = "-64.74722200" },
                         new() { Id = 8, Name = "Southcentral", Latitude = "17.70649170", Longitude = "-64.81448650" },
-                        new() { Id = 9, Name = "Southwest", Latitude = "17.69177870", Longitude = "-64.93559390" }
+                        new() { Id = 9, Name = "Southwest", Latitude = "17.69317000", Longitude = "-64.85755000" }
                     }
                 },
 
@@ -120,8 +121,8 @@ namespace ShowsOnSale.World.Data.Countries
                         new() { Id = 3, Name = "Northside", Latitude = "18.37380810", Longitude = "-64.95589090" },
                         new() { Id = 4, Name = "Southside", Latitude = "18.30529120", Longitude = "-64.91724450" },
                         new() { Id = 5, Name = "Tutu", Latitude = "18.33884270", Longitude = "-64.89530720" },
-                        new() { Id = 6, Name = "Water Island", Latitude = "18.32086530", Longitude = "-64.96932630" },
-                        new() { Id = 7, Name = "West End", Latitude = "18.37243670", Longitude = "-65.06490130" }
+                        new() { Id = 6, Name = "Water Island", Latitude = "18.32078900", Longitude = "-64.95125700" },
+                        new() { Id = 7, Name = "West End", Latitude = "18.35527800", Longitude = "-65.01250000" }
                     }
                 }
             }

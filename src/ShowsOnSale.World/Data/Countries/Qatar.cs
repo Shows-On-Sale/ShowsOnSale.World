@@ -20,7 +20,7 @@ namespace ShowsOnSale.World.Data.Countries
             Capital = "Doha",
             Currency = "QAR",
             CurrencyName = "Qatari riyal",
-            CurrencySymbol = "ق.ر",
+            CurrencySymbol = "ر.ق",
             Tld = ".qa",
             Native = "قطر",
             Region = "Asia",
@@ -113,6 +113,24 @@ namespace ShowsOnSale.World.Data.Countries
                 new()
                 {
                     Id = 4,
+                    Name = "Al Shamal",
+                    StateCode = "MS",
+                    Iso3166_2 = "QA-MS",
+                    TimeZoneId = "Asia/Qatar",
+                    Latitude = "26.11827430",
+                    Longitude = "51.21572650",
+                    Type = "municipality",
+                    Cities = new()
+                    {
+                        new() { Id = 1, Name = "Ar Ruways", Latitude = "26.13978000", Longitude = "51.21493000" },
+                        new() { Id = 2, Name = "Fuwayriţ", Latitude = "26.02565000", Longitude = "51.36971000" },
+                        new() { Id = 3, Name = "Madīnat ash Shamāl", Latitude = "26.12933000", Longitude = "51.20090000" }
+                    }
+                },
+
+                new()
+                {
+                    Id = 5,
                     Name = "Al Wakrah",
                     StateCode = "WA",
                     Iso3166_2 = "QA-WA",
@@ -130,7 +148,7 @@ namespace ShowsOnSale.World.Data.Countries
 
                 new()
                 {
-                    Id = 5,
+                    Id = 6,
                     Name = "Al-Shahaniya",
                     StateCode = "SH",
                     Iso3166_2 = "QA-SH",
@@ -148,7 +166,7 @@ namespace ShowsOnSale.World.Data.Countries
 
                 new()
                 {
-                    Id = 6,
+                    Id = 7,
                     Name = "Doha",
                     StateCode = "DA",
                     Iso3166_2 = "QA-DA",
@@ -159,24 +177,6 @@ namespace ShowsOnSale.World.Data.Countries
                     Cities = new()
                     {
                         new() { Id = 1, Name = "Doha", Latitude = "25.28545000", Longitude = "51.53096000" }
-                    }
-                },
-
-                new()
-                {
-                    Id = 7,
-                    Name = "Madinat ash Shamal",
-                    StateCode = "MS",
-                    Iso3166_2 = "QA-MS",
-                    TimeZoneId = "Asia/Qatar",
-                    Latitude = "26.11827430",
-                    Longitude = "51.21572650",
-                    Type = "municipality",
-                    Cities = new()
-                    {
-                        new() { Id = 1, Name = "Ar Ruways", Latitude = "26.13978000", Longitude = "51.21493000" },
-                        new() { Id = 2, Name = "Fuwayriţ", Latitude = "26.02565000", Longitude = "51.36971000" },
-                        new() { Id = 3, Name = "Madīnat ash Shamāl", Latitude = "26.12933000", Longitude = "51.20090000" }
                     }
                 },
 
